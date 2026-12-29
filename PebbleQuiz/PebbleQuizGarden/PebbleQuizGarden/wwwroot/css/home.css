@@ -1,0 +1,71 @@
+/* Pages/Index */
+.title {
+    margin: auto 0;
+    padding-bottom: 8px;
+    max-width: 560px;
+    animation: rise 0.4s;
+}
+.title h1 {
+    margin: 0;
+    font-weight: 400;
+    line-height: 1.05;
+    font-size: clamp(38px, 8vw, 74px);
+    paint-order: stroke;
+    -webkit-text-stroke: 10px #fff;
+}
+.title h1 span {
+    display: block;
+    color: var(--coral);
+    font-size: 1.28em;
+}
+html:is(:lang(th), :lang(hi), :lang(ta), :lang(ar), :lang(ms-Arab)) .title h1 {
+    line-height: 1.3;
+    font-size: clamp(34px, 7vw, 60px);
+}
+.title p {
+    font-size: clamp(17px, 2.4vw, 24px);
+    margin: 12px 0 20px;
+}
+.title .b {
+    margin: 0 0 16px;
+    margin-inline-end: 10px;
+}
+.title .big {
+    font-size: clamp(30px, 5vw, 46px);
+    min-height: 84px;
+    padding: 10px 44px;
+    border-radius: 28px;
+    display: flex;
+}
+.lang {
+    flex-direction: column;
+    gap: 2px;
+    min-height: 112px;
+    font-size: clamp(20px, 3vw, 32px);
+}
+.lang small {
+    font-size: 16px;
+    opacity: 0.8;
+}
+@media (max-width: 700px) {
+    .title {
+        margin: 3vh 0 auto;
+    }
+    .lang {
+        min-height: 84px;
+    }
+}
+.first {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+}
+.title .tot {
+    min-height: 84px;
+    border-radius: 28px;
+    font-size: clamp(21px, 2.6vw, 25px);
+    margin-inline-end: 0;
+}
+.tot .pic {
+    font-size: 46px;
+}

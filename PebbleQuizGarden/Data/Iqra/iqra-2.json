@@ -1,0 +1,157 @@
+[
+  {
+    "howTo": {
+      "ms": "Huruf berubah bentuk apabila disambung, tetapi bunyinya sama.",
+      "en": "Letters change shape when they join, but the sound stays the same.",
+      "id": "Huruf berubah bentuk ketika disambung, tetapi bunyinya sama."
+    },
+    "cells": [
+      {
+        "arabic": "كَتَبَ",
+        "sound": "kataba"
+      },
+      {
+        "arabic": "ذَهَبَ",
+        "sound": "dzahaba"
+      },
+      {
+        "arabic": "جَلَسَ",
+        "sound": "jalasa"
+      },
+      {
+        "arabic": "فَتَحَ",
+        "sound": "fataha"
+      },
+      {
+        "arabic": "خَرَجَ",
+        "sound": "khoroja"
+      },
+      {
+        "arabic": "دَخَلَ",
+        "sound": "dakhola"
+      },
+      {
+        "arabic": "رَسَمَ",
+        "sound": "rosama"
+      },
+      {
+        "arabic": "زَرَعَ",
+        "sound": "zaro'a"
+      },
+      {
+        "arabic": "سَجَدَ",
+        "sound": "sajada"
+      },
+      {
+        "arabic": "شَكَرَ",
+        "sound": "syakaro"
+      },
+      {
+        "arabic": "طَبَخَ",
+        "sound": "thobakho"
+      },
+      {
+        "arabic": "غَسَلَ",
+        "sound": "ghosala"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Jika ada alif selepas fathah, panjangkan dua harakat.",
+      "en": "When alif comes after fathah, stretch the sound for two counts.",
+      "id": "Jika ada alif setelah fathah, panjangkan dua harakat."
+    },
+    "cells": [
+      {
+        "arabic": "بَا",
+        "sound": "baa"
+      },
+      {
+        "arabic": "تَا",
+        "sound": "taa"
+      },
+      {
+        "arabic": "جَا",
+        "sound": "jaa"
+      },
+      {
+        "arabic": "دَا",
+        "sound": "daa"
+      },
+      {
+        "arabic": "رَا",
+        "sound": "roo"
+      },
+      {
+        "arabic": "سَا",
+        "sound": "saa"
+      },
+      {
+        "arabic": "طَا",
+        "sound": "thoo"
+      },
+      {
+        "arabic": "عَا",
+        "sound": "'aa"
+      },
+      {
+        "arabic": "فَا",
+        "sound": "faa"
+      },
+      {
+        "arabic": "كَا",
+        "sound": "kaa"
+      },
+      {
+        "arabic": "مَا",
+        "sound": "maa"
+      },
+      {
+        "arabic": "نَا",
+        "sound": "naa"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Sekarang campur bunyi pendek dan bunyi panjang.",
+      "en": "Now mix the short sounds and the long sounds.",
+      "id": "Sekarang campurkan bunyi pendek dan bunyi panjang."
+    },
+    "cells": [
+      {
+        "arabic": "قَالَ",
+        "sound": "qoola"
+      },
+      {
+        "arabic": "كَانَ",
+        "sound": "kaana"
+      },
+      {
+        "arabic": "نَامَ",
+        "sound": "naama"
+      },
+      {
+        "arabic": "صَامَ",
+        "sound": "shooma"
+      },
+      {
+        "arabic": "زَارَ",
+        "sound": "zaaro"
+      },
+      {
+        "arabic": "طَارَ",
+        "sound": "thooro"
+      },
+      {
+        "arabic": "سَافَرَ",
+        "sound": "saafaro"
+      },
+      {
+        "arabic": "شَاهَدَ",
+        "sound": "syaahada"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2262 @@
+{
+  "animals": [
+    {
+      "level": 1,
+      "text": "哪种动物会“哞哞”叫？",
+      "picture": "-",
+      "answer": ":cow-face",
+      "wrong1": ":duck",
+      "wrong2": ":cat-face",
+      "wrong3": ":pig-face",
+      "fact": "牛用叫声和朋友说话。"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物会飞？",
+      "picture": "-",
+      "answer": ":owl",
+      "wrong1": ":turtle",
+      "wrong2": ":pig",
+      "wrong3": ":rabbit",
+      "fact": "猫头鹰的羽毛很软，所以飞起来静悄悄的。"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物住在海里？",
+      "picture": "-",
+      "answer": ":octopus",
+      "wrong1": ":lion",
+      "wrong2": ":horse",
+      "wrong3": ":chicken",
+      "fact": "章鱼有八条腕和三颗心脏！"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物的脖子特别长？",
+      "picture": "-",
+      "answer": ":giraffe",
+      "wrong1": ":hedgehog",
+      "wrong2": ":frog",
+      "wrong3": ":pig",
+      "fact": "长颈鹿是陆地上最高的动物。"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物有长长的鼻子？",
+      "picture": "-",
+      "answer": ":elephant",
+      "wrong1": ":tiger",
+      "wrong2": ":zebra",
+      "wrong3": ":monkey",
+      "fact": "大象用鼻子喝水、闻气味和拿东西。"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物身上有黑白条纹？",
+      "picture": "-",
+      "answer": ":zebra",
+      "wrong1": ":giraffe",
+      "wrong2": ":camel",
+      "wrong3": ":elephant",
+      "fact": "每匹斑马的条纹都不一样。"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物会“嘎嘎”叫？",
+      "picture": "-",
+      "answer": ":duck",
+      "wrong1": ":dog-face",
+      "wrong2": ":frog",
+      "wrong3": ":horse",
+      "fact": "鸭子喜欢在池塘里游泳。"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物背着壳？",
+      "picture": "-",
+      "answer": ":turtle",
+      "wrong1": ":rabbit",
+      "wrong2": ":fox",
+      "wrong3": ":owl",
+      "fact": "龟壳是龟身体的一部分，永远脱不下来。"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物会跳，还有长耳朵？",
+      "picture": "-",
+      "answer": ":rabbit",
+      "wrong1": ":snake",
+      "wrong2": ":elephant",
+      "wrong3": ":penguin",
+      "fact": "兔子开心的时候会高高跳起。"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物会“汪汪”叫？",
+      "picture": "-",
+      "answer": ":dog-face",
+      "wrong1": ":cow-face",
+      "wrong2": ":chicken",
+      "wrong3": ":monkey-face",
+      "fact": "狗的鼻子比人灵敏得多。"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物会酿蜜？",
+      "picture": "-",
+      "answer": ":honeybee",
+      "wrong1": ":butterfly",
+      "wrong2": ":ant",
+      "wrong3": ":lady-beetle",
+      "fact": "蜜蜂用甜甜的花蜜来酿蜂蜜。"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物没有脚？",
+      "picture": "-",
+      "answer": ":snake",
+      "wrong1": ":dog-face",
+      "wrong2": ":frog",
+      "wrong3": ":cat-face",
+      "fact": "蛇用肚子贴着地面爬行。"
+    },
+    {
+      "level": 1,
+      "text": "我们常吃哪种动物下的蛋？",
+      "picture": "-",
+      "answer": ":chicken",
+      "wrong1": ":cow",
+      "wrong2": ":pig",
+      "wrong3": ":horse",
+      "fact": "鸡宝宝叫小鸡。"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物喜欢爬树和荡来荡去？",
+      "picture": "-",
+      "answer": ":monkey",
+      "wrong1": ":cow",
+      "wrong2": ":penguin",
+      "wrong3": ":fish",
+      "fact": "很多猴子用尾巴保持平衡。"
+    },
+    {
+      "level": 1,
+      "text": "哪种动物是橙色的，还有黑条纹？",
+      "picture": "-",
+      "answer": ":tiger",
+      "wrong1": ":lion",
+      "wrong2": ":elephant",
+      "wrong3": ":panda",
+      "fact": "老虎是猫科动物，却很喜欢游泳。"
+    },
+    {
+      "level": 2,
+      "text": "狗最常用什么来找东西？",
+      "picture": ":dog-face",
+      "answer": "鼻子",
+      "wrong1": "尾巴",
+      "wrong2": "爪子",
+      "wrong3": "牙齿",
+      "fact": "狗的嗅觉比我们灵敏得多。"
+    },
+    {
+      "level": 2,
+      "text": "什么帮助猫在黑暗中探路？",
+      "picture": ":cat-face",
+      "answer": "胡须",
+      "wrong1": "尾巴",
+      "wrong2": "爪子",
+      "wrong3": "牙齿",
+      "fact": "胡须能告诉猫，一个缝隙够不够宽。"
+    },
+    {
+      "level": 2,
+      "text": "毛毛虫长大后会变成什么？",
+      "picture": ":bug",
+      "answer": "蝴蝶或飞蛾",
+      "wrong1": "小鸟",
+      "wrong2": "蜘蛛",
+      "wrong3": "青蛙",
+      "fact": "这种变化叫作变态发育。"
+    },
+    {
+      "level": 2,
+      "text": "蜘蛛有几条腿？",
+      "picture": ":spider",
+      "answer": "8",
+      "wrong1": "6",
+      "wrong2": "4",
+      "wrong3": "10",
+      "fact": "蜘蛛有8条腿，昆虫有6条腿。"
+    },
+    {
+      "level": 2,
+      "text": "熊猫最爱吃什么？",
+      "picture": ":panda",
+      "answer": "竹子",
+      "wrong1": "鱼",
+      "wrong2": "蜂蜜",
+      "wrong3": "胡萝卜",
+      "fact": "熊猫一天可以吃十多个小时的竹子。"
+    },
+    {
+      "level": 2,
+      "text": "企鹅大多住在哪里？",
+      "picture": ":penguin",
+      "answer": "地球的南边",
+      "wrong1": "北极",
+      "wrong2": "高高的树上",
+      "wrong3": "深深的山洞里",
+      "fact": "野生的北极熊和企鹅从不见面，因为它们住在地球的两端。"
+    },
+    {
+      "level": 2,
+      "text": "青蛙小时候在水里游，叫什么？",
+      "picture": ":frog",
+      "answer": "蝌蚪",
+      "wrong1": "小鸭",
+      "wrong2": "小鸡",
+      "wrong3": "毛毛虫",
+      "fact": "蝌蚪会长出腿，尾巴会慢慢消失。"
+    },
+    {
+      "level": 2,
+      "text": "哪种鸟不会飞？",
+      "picture": "-",
+      "answer": ":penguin",
+      "wrong1": ":owl",
+      "wrong2": ":duck",
+      "wrong3": ":eagle",
+      "fact": "企鹅不会飞，却是游泳高手。"
+    },
+    {
+      "level": 2,
+      "text": "奶牛给我们什么喝的？",
+      "picture": ":cow",
+      "answer": "牛奶",
+      "wrong1": "果汁",
+      "wrong2": "茶",
+      "wrong3": "蜂蜜",
+      "fact": "奶酪、黄油和酸奶都可以用牛奶做。"
+    },
+    {
+      "level": 2,
+      "text": "牛最常吃什么？",
+      "picture": ":cow",
+      "answer": "草",
+      "wrong1": "肉",
+      "wrong2": "鱼",
+      "wrong3": "鸡蛋",
+      "fact": "牛会把食物反复咀嚼很多次。"
+    },
+    {
+      "level": 2,
+      "text": "骆驼的驼峰里装的是什么？",
+      "picture": ":camel",
+      "answer": "脂肪",
+      "wrong1": "水",
+      "wrong2": "沙子",
+      "wrong3": "空气",
+      "fact": "没有食物时，驼峰里的脂肪给骆驼能量。"
+    },
+    {
+      "level": 2,
+      "text": "哪种动物晚上不睡觉？",
+      "picture": "-",
+      "answer": ":owl",
+      "wrong1": ":chicken",
+      "wrong2": ":butterfly",
+      "wrong3": ":rooster",
+      "fact": "晚上活动的动物叫夜行动物。"
+    },
+    {
+      "level": 2,
+      "text": "昆虫有几条腿？",
+      "picture": ":ant",
+      "answer": "6",
+      "wrong1": "8",
+      "wrong2": "4",
+      "wrong3": "2",
+      "fact": "蚂蚁、蜜蜂和蝴蝶都是昆虫。"
+    },
+    {
+      "level": 2,
+      "text": "鱼用什么呼吸？",
+      "picture": ":fish",
+      "answer": "鳃",
+      "wrong1": "肺",
+      "wrong2": "尾巴",
+      "wrong3": "鱼鳍",
+      "fact": "鳃能从水里吸取氧气。"
+    },
+    {
+      "level": 2,
+      "text": "袋鼠的袋子里装着什么？",
+      "picture": ":kangaroo",
+      "answer": "袋鼠宝宝",
+      "wrong1": "食物",
+      "wrong2": "玩具",
+      "wrong3": "水",
+      "fact": "袋鼠宝宝刚出生时非常小。"
+    },
+    {
+      "level": 3,
+      "text": "世界上最大的动物是什么？",
+      "picture": ":whale",
+      "answer": "蓝鲸",
+      "wrong1": "非洲象",
+      "wrong2": "大白鲨",
+      "wrong3": "长颈鹿",
+      "fact": "蓝鲸比两辆公共汽车还要长。"
+    },
+    {
+      "level": 3,
+      "text": "陆地上跑得最快的动物是什么？",
+      "picture": "-",
+      "answer": "猎豹",
+      "wrong1": "狮子",
+      "wrong2": "马",
+      "wrong3": "袋鼠",
+      "fact": "猎豹跑起来差不多和高速公路上的汽车一样快。"
+    },
+    {
+      "level": 3,
+      "text": "只吃植物的动物叫什么？",
+      "picture": ":cow",
+      "answer": "草食动物",
+      "wrong1": "肉食动物",
+      "wrong2": "杂食动物",
+      "wrong3": "昆虫",
+      "fact": "牛、兔子和大象都是草食动物。"
+    },
+    {
+      "level": 3,
+      "text": "只吃肉的动物叫什么？",
+      "picture": ":lion",
+      "answer": "肉食动物",
+      "wrong1": "草食动物",
+      "wrong2": "杂食动物",
+      "wrong3": "哺乳动物",
+      "fact": "狮子是肉食动物，牙齿很锋利。"
+    },
+    {
+      "level": 3,
+      "text": "哪一个是哺乳动物？",
+      "picture": "-",
+      "answer": ":dolphin",
+      "wrong1": ":shark",
+      "wrong2": ":fish",
+      "wrong3": ":octopus",
+      "fact": "海豚用肺呼吸空气，还会给宝宝喂奶。"
+    },
+    {
+      "level": 3,
+      "text": "哪一个是爬行动物？",
+      "picture": "-",
+      "answer": ":crocodile",
+      "wrong1": ":frog",
+      "wrong2": ":dolphin",
+      "wrong3": ":penguin",
+      "fact": "爬行动物的皮肤有鳞片，大多数会下蛋。"
+    },
+    {
+      "level": 3,
+      "text": "哪一个是两栖动物？",
+      "picture": "-",
+      "answer": ":frog",
+      "wrong1": ":snake",
+      "wrong2": ":turtle",
+      "wrong3": ":fish",
+      "fact": "两栖动物小时候住在水里，长大后可以住在陆地上。"
+    },
+    {
+      "level": 3,
+      "text": "哪种狮子有浓密的鬃毛？",
+      "picture": ":lion",
+      "answer": "公狮",
+      "wrong1": "母狮",
+      "wrong2": "小狮子",
+      "wrong3": "所有狮子",
+      "fact": "狮子住在大家庭里。"
+    },
+    {
+      "level": 3,
+      "text": "鱼的身上盖着什么？",
+      "picture": ":tropical-fish",
+      "answer": "鳞片",
+      "wrong1": "羽毛",
+      "wrong2": "羊毛",
+      "wrong3": "头发",
+      "fact": "鳞片像盔甲一样保护鱼。"
+    },
+    {
+      "level": 3,
+      "text": "蝙蝠在黑暗中怎样找路？",
+      "picture": ":bat",
+      "answer": "听回声",
+      "wrong1": "用手电筒",
+      "wrong2": "看星星",
+      "wrong3": "用脚摸",
+      "fact": "蝙蝠会发出叫声，再听声音弹回来。"
+    },
+    {
+      "level": 3,
+      "text": "章鱼有几颗心脏？",
+      "picture": ":octopus",
+      "answer": "3",
+      "wrong1": "1",
+      "wrong2": "2",
+      "wrong3": "8",
+      "fact": "章鱼的血还是蓝色的呢！"
+    },
+    {
+      "level": 3,
+      "text": "恐龙属于哪一类动物？",
+      "picture": ":t-rex",
+      "answer": "脊椎动物",
+      "wrong1": "昆虫",
+      "wrong2": "贝类",
+      "wrong3": "蠕虫",
+      "fact": "你也有脊椎骨，所以你也是脊椎动物。"
+    },
+    {
+      "level": 3,
+      "text": "哪种动物会变颜色？",
+      "picture": "-",
+      "answer": "变色龙",
+      "wrong1": "金鱼",
+      "wrong2": "兔子",
+      "wrong3": "企鹅",
+      "fact": "变色龙变颜色来表达心情，也用来调节体温。"
+    },
+    {
+      "level": 3,
+      "text": "“灭绝”是什么意思？",
+      "picture": ":sauropod",
+      "answer": "一只也没有了",
+      "wrong1": "个子很大",
+      "wrong2": "整个冬天都在睡觉",
+      "wrong3": "住在海里",
+      "fact": "大多数恐龙在大约6600万年前灭绝了。"
+    },
+    {
+      "level": 3,
+      "text": "动物睡过整个冬天叫什么？",
+      "picture": ":hedgehog",
+      "answer": "冬眠",
+      "wrong1": "迁徙",
+      "wrong2": "放假",
+      "wrong3": "授粉",
+      "fact": "寒冷国家的刺猬会一直冬眠到春天。"
+    }
+  ],
+  "body": [
+    {
+      "level": 1,
+      "text": "我们用什么看东西？",
+      "picture": "-",
+      "answer": ":eye",
+      "wrong1": ":ear",
+      "wrong2": ":nose",
+      "wrong3": ":foot",
+      "fact": "你每天要眨几千次眼睛。"
+    },
+    {
+      "level": 1,
+      "text": "我们用什么听声音？",
+      "picture": "-",
+      "answer": ":ear",
+      "wrong1": ":eye",
+      "wrong2": ":tongue",
+      "wrong3": ":hand-with-fingers-splayed",
+      "fact": "耳朵还能帮助你保持平衡。"
+    },
+    {
+      "level": 1,
+      "text": "我们用什么闻气味？",
+      "picture": "-",
+      "answer": ":nose",
+      "wrong1": ":ear",
+      "wrong2": ":foot",
+      "wrong3": ":eye",
+      "fact": "鼻子也能帮助你尝出味道。"
+    },
+    {
+      "level": 1,
+      "text": "我们用什么尝味道？",
+      "picture": "-",
+      "answer": ":tongue",
+      "wrong1": ":ear",
+      "wrong2": ":eye",
+      "wrong3": ":foot",
+      "fact": "舌头上有几千个味蕾。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是穿在脚上的？",
+      "picture": "-",
+      "answer": ":socks",
+      "wrong1": ":glasses",
+      "wrong2": ":top-hat",
+      "wrong3": ":gloves",
+      "fact": "袜子让脚又暖又干。"
+    },
+    {
+      "level": 1,
+      "text": "我们用什么刷牙？",
+      "picture": "-",
+      "answer": ":toothbrush",
+      "wrong1": ":hammer",
+      "wrong2": ":fork-and-knife",
+      "wrong3": ":pencil",
+      "fact": "每天刷牙两次，每次两分钟。"
+    },
+    {
+      "level": 1,
+      "text": "我们用什么洗手？",
+      "picture": "-",
+      "answer": ":soap",
+      "wrong1": ":pencil",
+      "wrong2": ":scissors",
+      "wrong3": ":key",
+      "fact": "洗手至少要洗20秒。"
+    },
+    {
+      "level": 1,
+      "text": "我们在哪里睡觉？",
+      "picture": "-",
+      "answer": ":bed",
+      "wrong1": ":bathtub",
+      "wrong2": ":chair",
+      "wrong3": ":toilet",
+      "fact": "睡觉时，身体会长大，变得更强壮。"
+    },
+    {
+      "level": 1,
+      "text": "一只手有几根手指？",
+      "picture": ":hand-with-fingers-splayed",
+      "answer": "5",
+      "wrong1": "3",
+      "wrong2": "4",
+      "wrong3": "10",
+      "fact": "大拇指也算五根手指中的一根。"
+    },
+    {
+      "level": 1,
+      "text": "大多数人有几只眼睛？",
+      "picture": ":eyes",
+      "answer": "2",
+      "wrong1": "1",
+      "wrong2": "3",
+      "wrong3": "4",
+      "fact": "两只眼睛能帮助我们看出东西有多远。"
+    },
+    {
+      "level": 1,
+      "text": "我们用什么踢球？",
+      "picture": "-",
+      "answer": ":foot",
+      "wrong1": ":ear",
+      "wrong2": ":nose",
+      "wrong3": ":hand-with-fingers-splayed",
+      "fact": "踢球是很好的运动。"
+    },
+    {
+      "level": 1,
+      "text": "我们用什么咬东西？",
+      "picture": "-",
+      "answer": ":tooth",
+      "wrong1": ":ear",
+      "wrong2": ":foot",
+      "wrong3": ":eye",
+      "fact": "小朋友大约有20颗乳牙。"
+    },
+    {
+      "level": 1,
+      "text": "什么能帮助我们看得更清楚？",
+      "picture": "-",
+      "answer": ":glasses",
+      "wrong1": ":socks",
+      "wrong2": ":gloves",
+      "wrong3": ":crown",
+      "fact": "眼镜帮助眼睛看清楚。"
+    },
+    {
+      "level": 1,
+      "text": "哪张脸是开心的？",
+      "picture": "-",
+      "answer": ":grinning-face-with-big-eyes",
+      "wrong1": ":crying-face",
+      "wrong2": ":angry-face",
+      "wrong3": ":sleeping-face",
+      "fact": "你笑一笑，别人也会跟着笑。"
+    },
+    {
+      "level": 1,
+      "text": "哪张脸是难过的？",
+      "picture": "-",
+      "answer": ":crying-face",
+      "wrong1": ":grinning-face-with-big-eyes",
+      "wrong2": ":face-with-tears-of-joy",
+      "wrong3": ":sleeping-face",
+      "fact": "难过没关系，说给别人听会好一些。"
+    },
+    {
+      "level": 2,
+      "text": "心脏有什么用？",
+      "picture": ":anatomical-heart",
+      "answer": "输送血液",
+      "wrong1": "帮助看东西",
+      "wrong2": "消化食物",
+      "wrong3": "长头发",
+      "fact": "心脏每天大约跳10万次。"
+    },
+    {
+      "level": 2,
+      "text": "我们用什么呼吸？",
+      "picture": "-",
+      "answer": ":lungs",
+      "wrong1": ":bone",
+      "wrong2": ":brain",
+      "wrong3": ":foot",
+      "fact": "吸气时，肺会像气球一样鼓起来。"
+    },
+    {
+      "level": 2,
+      "text": "我们用什么思考？",
+      "picture": "-",
+      "answer": ":brain",
+      "wrong1": ":bone",
+      "wrong2": ":lungs",
+      "wrong3": ":tooth",
+      "fact": "你睡着了，大脑还在工作。"
+    },
+    {
+      "level": 2,
+      "text": "什么撑起我们的身体？",
+      "picture": ":bone",
+      "answer": "骨骼",
+      "wrong1": "头发",
+      "wrong2": "皮肤",
+      "wrong3": "血液",
+      "fact": "没有骨头，身体就会像果冻一样软。"
+    },
+    {
+      "level": 2,
+      "text": "我们常说人有几种感觉？",
+      "picture": ":ear",
+      "answer": "5",
+      "wrong1": "3",
+      "wrong2": "4",
+      "wrong3": "8",
+      "fact": "视觉、听觉、嗅觉、味觉和触觉。"
+    },
+    {
+      "level": 2,
+      "text": "食物咽下去以后到哪里？",
+      "picture": ":cooked-rice",
+      "answer": "胃",
+      "wrong1": "肺",
+      "wrong2": "大脑",
+      "wrong3": "心脏",
+      "fact": "胃会把食物搅拌、磨碎。"
+    },
+    {
+      "level": 2,
+      "text": "腿中间可以弯曲的地方叫什么？",
+      "picture": ":leg",
+      "answer": "膝盖",
+      "wrong1": "手肘",
+      "wrong2": "手腕",
+      "wrong3": "脖子",
+      "fact": "膝盖就像门上的合页。"
+    },
+    {
+      "level": 2,
+      "text": "手臂中间可以弯曲的地方叫什么？",
+      "picture": ":flexed-biceps",
+      "answer": "手肘",
+      "wrong1": "膝盖",
+      "wrong2": "脚踝",
+      "wrong3": "臀部",
+      "fact": "大多数人都舔不到自己的手肘！"
+    },
+    {
+      "level": 2,
+      "text": "吃东西前应该做什么？",
+      "picture": ":soap",
+      "answer": "洗手",
+      "wrong1": "睡觉",
+      "wrong2": "梳头",
+      "wrong3": "戴帽子",
+      "fact": "洗手能洗掉让人生病的细菌。"
+    },
+    {
+      "level": 2,
+      "text": "盖住整个身体外面的是什么？",
+      "picture": "-",
+      "answer": "皮肤",
+      "wrong1": "骨头",
+      "wrong2": "牙齿",
+      "wrong3": "肌肉",
+      "fact": "皮肤是人体最大的器官。"
+    },
+    {
+      "level": 2,
+      "text": "打喷嚏时应该怎么做？",
+      "picture": ":sneezing-face",
+      "answer": "遮住鼻子和嘴巴",
+      "wrong1": "捂住耳朵",
+      "wrong2": "跳来跳去",
+      "wrong3": "憋气",
+      "fact": "用纸巾或手肘遮住。"
+    },
+    {
+      "level": 2,
+      "text": "大多数人有几根脚趾？",
+      "picture": ":foot",
+      "answer": "10",
+      "wrong1": "5",
+      "wrong2": "8",
+      "wrong3": "12",
+      "fact": "脚趾帮助你走路时保持平衡。"
+    },
+    {
+      "level": 2,
+      "text": "乳牙最后会怎样？",
+      "picture": ":tooth",
+      "answer": "掉下来，长出新牙",
+      "wrong1": "变成骨头",
+      "wrong2": "永远不掉",
+      "wrong3": "越变越小",
+      "fact": "大多数孩子六岁左右掉第一颗牙。"
+    },
+    {
+      "level": 2,
+      "text": "口渴时喝什么最好？",
+      "picture": "-",
+      "answer": "白开水",
+      "wrong1": "汽水",
+      "wrong2": "咖啡",
+      "wrong3": "奶昔",
+      "fact": "我们的身体有一半以上是水。"
+    },
+    {
+      "level": 2,
+      "text": "骑自行车时，什么保护头部？",
+      "picture": ":bicycle",
+      "answer": "头盔",
+      "wrong1": "围巾",
+      "wrong2": "皇冠",
+      "wrong3": "丝带",
+      "fact": "一定要系好头盔的带子。"
+    },
+    {
+      "level": 3,
+      "text": "大人大约有几块骨头？",
+      "picture": ":bone",
+      "answer": "206",
+      "wrong1": "50",
+      "wrong2": "100",
+      "wrong3": "1,000",
+      "fact": "宝宝的骨头更多，长大后有些会连在一起。"
+    },
+    {
+      "level": 3,
+      "text": "身体里面最大的器官是什么？",
+      "picture": "-",
+      "answer": "肝脏",
+      "wrong1": "心脏",
+      "wrong2": "胃",
+      "wrong3": "大脑",
+      "fact": "肝脏帮助清洁血液。"
+    },
+    {
+      "level": 3,
+      "text": "什么把氧气送到全身？",
+      "picture": ":drop-of-blood",
+      "answer": "血液",
+      "wrong1": "头发",
+      "wrong2": "骨头",
+      "wrong3": "皮肤",
+      "fact": "红细胞在肺里装上氧气。"
+    },
+    {
+      "level": 3,
+      "text": "身体里最小的骨头在哪里？",
+      "picture": "-",
+      "answer": "耳朵里",
+      "wrong1": "脚趾里",
+      "wrong2": "手指里",
+      "wrong3": "鼻子里",
+      "fact": "它叫镫骨，比一粒米还小。"
+    },
+    {
+      "level": 3,
+      "text": "肌肉有什么用？",
+      "picture": ":flexed-biceps",
+      "answer": "帮助我们活动",
+      "wrong1": "帮助我们听",
+      "wrong2": "制造血液",
+      "wrong3": "消化食物",
+      "fact": "只是笑一笑，也要用到很多肌肉。"
+    },
+    {
+      "level": 3,
+      "text": "保护大脑的骨头叫什么？",
+      "picture": ":brain",
+      "answer": "头骨",
+      "wrong1": "肋骨",
+      "wrong2": "脊椎骨",
+      "wrong3": "髋骨",
+      "fact": "头骨就像天生的头盔。"
+    },
+    {
+      "level": 3,
+      "text": "哪种骨头保护心脏和肺？",
+      "picture": ":lungs",
+      "answer": "肋骨",
+      "wrong1": "指骨",
+      "wrong2": "膝盖骨",
+      "wrong3": "趾骨",
+      "fact": "大多数人有12对肋骨。"
+    },
+    {
+      "level": 3,
+      "text": "眼睛里黑色的圆圈叫什么？",
+      "picture": ":eye",
+      "answer": "瞳孔",
+      "wrong1": "晶状体",
+      "wrong2": "虹膜",
+      "wrong3": "睫毛",
+      "fact": "黑暗中瞳孔会变大，让更多光进来。"
+    },
+    {
+      "level": 3,
+      "text": "眼睛里有颜色的部分叫什么？",
+      "picture": ":eye",
+      "answer": "虹膜",
+      "wrong1": "瞳孔",
+      "wrong2": "眼皮",
+      "wrong3": "眼泪",
+      "fact": "每个人虹膜的花纹都不一样。"
+    },
+    {
+      "level": 3,
+      "text": "吃太多糖会让牙齿怎样？",
+      "picture": ":candy",
+      "answer": "长蛀牙",
+      "wrong1": "变长",
+      "wrong2": "变结实",
+      "wrong3": "变蓝",
+      "fact": "糖会养活伤害牙齿的细菌。"
+    },
+    {
+      "level": 3,
+      "text": "晒太阳时，皮肤会制造哪种维生素？",
+      "picture": ":sun",
+      "answer": "维生素D",
+      "wrong1": "维生素A",
+      "wrong2": "维生素C",
+      "wrong3": "维生素K",
+      "fact": "维生素D让骨头更结实。"
+    },
+    {
+      "level": 3,
+      "text": "身体用什么办法降温？",
+      "picture": ":hot-face",
+      "answer": "出汗",
+      "wrong1": "发抖",
+      "wrong2": "打喷嚏",
+      "wrong3": "打哈欠",
+      "fact": "汗水变干时会带走热量。"
+    },
+    {
+      "level": 3,
+      "text": "什么把大脑的信息传到身体？",
+      "picture": ":brain",
+      "answer": "神经",
+      "wrong1": "血管",
+      "wrong2": "牙齿",
+      "wrong3": "指甲",
+      "fact": "有些神经信号比赛车还快。"
+    },
+    {
+      "level": 3,
+      "text": "肾脏会制造什么？",
+      "picture": "-",
+      "answer": "尿液",
+      "wrong1": "血液",
+      "wrong2": "眼泪",
+      "wrong3": "口水",
+      "fact": "肾脏把废物和多余的水从血液里排出去。"
+    },
+    {
+      "level": 3,
+      "text": "正常体温大约是多少？",
+      "picture": ":thermometer",
+      "answer": "大约37°C",
+      "wrong1": "大约20°C",
+      "wrong2": "大约50°C",
+      "wrong3": "大约100°C",
+      "fact": "体温太高就是发烧。"
+    }
+  ],
+  "food": [
+    {
+      "level": 1,
+      "text": "哪一个是水果？",
+      "picture": "-",
+      "answer": ":banana",
+      "wrong1": ":bread",
+      "wrong2": ":cheese-wedge",
+      "wrong3": ":egg",
+      "fact": "香蕉一大串一大串地生长。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是胡萝卜？",
+      "picture": "-",
+      "answer": ":carrot",
+      "wrong1": ":tomato",
+      "wrong2": ":broccoli",
+      "wrong3": ":cucumber",
+      "fact": "我们吃的那部分胡萝卜长在土里。"
+    },
+    {
+      "level": 1,
+      "text": "哪种食物来自母鸡？",
+      "picture": ":chicken",
+      "answer": ":egg",
+      "wrong1": ":bread",
+      "wrong2": ":red-apple",
+      "wrong3": ":cheese-wedge",
+      "fact": "有些母鸡几乎每天下一个蛋。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个非常冰？",
+      "picture": "-",
+      "answer": ":ice-cream",
+      "wrong1": ":pizza",
+      "wrong2": ":steaming-bowl",
+      "wrong3": ":hot-beverage",
+      "fact": "冰淇淋遇到热就会融化。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个又黄又酸？",
+      "picture": "-",
+      "answer": ":lemon",
+      "wrong1": ":grapes",
+      "wrong2": ":strawberry",
+      "wrong3": ":watermelon",
+      "fact": "柠檬会酸得你挤眉弄眼！"
+    },
+    {
+      "level": 1,
+      "text": "兔子喜欢吃什么？",
+      "picture": ":rabbit",
+      "answer": ":leafy-green",
+      "wrong1": ":pizza",
+      "wrong2": ":doughnut",
+      "wrong3": ":cheese-wedge",
+      "fact": "兔子主要吃草和叶子。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是苹果？",
+      "picture": "-",
+      "answer": ":red-apple",
+      "wrong1": ":pineapple",
+      "wrong2": ":cherries",
+      "wrong3": ":grapes",
+      "fact": "苹果会浮在水面上。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个绿绿的，像小树？",
+      "picture": "-",
+      "answer": ":broccoli",
+      "wrong1": ":carrot",
+      "wrong2": ":tomato",
+      "wrong3": ":banana",
+      "fact": "西兰花其实是一大簇花蕾。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个要用勺子吃？",
+      "picture": "-",
+      "answer": ":bowl-with-spoon",
+      "wrong1": ":sandwich",
+      "wrong2": ":red-apple",
+      "wrong3": ":cookie",
+      "fact": "勺子适合吃有汤水的食物。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是比萨？",
+      "picture": "-",
+      "answer": ":pizza",
+      "wrong1": ":hamburger",
+      "wrong2": ":taco",
+      "wrong3": ":sandwich",
+      "fact": "比萨来自意大利。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是饮料？",
+      "picture": "-",
+      "answer": ":glass-of-milk",
+      "wrong1": ":bread",
+      "wrong2": ":carrot",
+      "wrong3": ":cheese-wedge",
+      "fact": "牛奶对骨头和牙齿很好。"
+    },
+    {
+      "level": 1,
+      "text": "哪种水果的小籽长在外面？",
+      "picture": "-",
+      "answer": ":strawberry",
+      "wrong1": ":red-apple",
+      "wrong2": ":watermelon",
+      "wrong3": ":cherries",
+      "fact": "一颗草莓大约有200粒籽。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个外面绿、里面红？",
+      "picture": "-",
+      "answer": ":watermelon",
+      "wrong1": ":banana",
+      "wrong2": ":carrot",
+      "wrong3": ":lemon",
+      "fact": "西瓜里大部分是水。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是过生日吃的？",
+      "picture": "-",
+      "answer": ":birthday-cake",
+      "wrong1": ":broccoli",
+      "wrong2": ":onion",
+      "wrong3": ":potato",
+      "fact": "大家吹蜡烛，许个愿。"
+    },
+    {
+      "level": 1,
+      "text": "哪种水果头上有尖尖的叶子？",
+      "picture": "-",
+      "answer": ":pineapple",
+      "wrong1": ":red-apple",
+      "wrong2": ":grapes",
+      "wrong3": ":peach",
+      "fact": "菠萝长在靠近地面的地方，不长在树上。"
+    },
+    {
+      "level": 2,
+      "text": "苹果长在哪里？",
+      "picture": ":red-apple",
+      "answer": "树上",
+      "wrong1": "土里",
+      "wrong2": "海里",
+      "wrong3": "藤上",
+      "fact": "苹果有好几千种。"
+    },
+    {
+      "level": 2,
+      "text": "土豆长在哪里？",
+      "picture": ":potato",
+      "answer": "土里",
+      "wrong1": "树上",
+      "wrong2": "海里",
+      "wrong3": "灌木上",
+      "fact": "薯条就是用土豆做的。"
+    },
+    {
+      "level": 2,
+      "text": "面包是用什么做的？",
+      "picture": ":bread",
+      "answer": "面粉",
+      "wrong1": "牛奶",
+      "wrong2": "大米",
+      "wrong3": "糖",
+      "fact": "把小麦等谷物磨碎，就成了面粉。"
+    },
+    {
+      "level": 2,
+      "text": "奶酪是用什么做的？",
+      "picture": ":cheese-wedge",
+      "answer": "奶",
+      "wrong1": "鸡蛋",
+      "wrong2": "面粉",
+      "wrong3": "蜂蜜",
+      "fact": "牛奶、羊奶都可以做奶酪。"
+    },
+    {
+      "level": 2,
+      "text": "薯条是用什么做的？",
+      "picture": ":french-fries",
+      "answer": "土豆",
+      "wrong1": "胡萝卜",
+      "wrong2": "面包",
+      "wrong3": "奶酪",
+      "fact": "全世界的人都爱吃薯条。"
+    },
+    {
+      "level": 2,
+      "text": "蜜蜂会制造哪种食物？",
+      "picture": ":honeybee",
+      "answer": "蜂蜜",
+      "wrong1": "果酱",
+      "wrong2": "糖",
+      "wrong3": "黄油",
+      "fact": "蜜蜂要采很多花，才能酿出一勺蜂蜜。"
+    },
+    {
+      "level": 2,
+      "text": "一天的第一顿饭叫什么？",
+      "picture": ":sunrise",
+      "answer": "早餐",
+      "wrong1": "午餐",
+      "wrong2": "晚餐",
+      "wrong3": "下午茶",
+      "fact": "早餐给你一上午的能量。"
+    },
+    {
+      "level": 2,
+      "text": "葡萄干是用什么做的？",
+      "picture": ":grapes",
+      "answer": "葡萄",
+      "wrong1": "李子",
+      "wrong2": "苹果",
+      "wrong3": "樱桃",
+      "fact": "葡萄晒干后就成了葡萄干。"
+    },
+    {
+      "level": 2,
+      "text": "切哪种蔬菜会让人流眼泪？",
+      "picture": "-",
+      "answer": ":onion",
+      "wrong1": ":carrot",
+      "wrong2": ":potato",
+      "wrong3": ":cucumber",
+      "fact": "洋葱会放出刺激眼睛的气体。"
+    },
+    {
+      "level": 2,
+      "text": "哪一个是蔬菜？",
+      "picture": "-",
+      "answer": ":carrot",
+      "wrong1": ":strawberry",
+      "wrong2": ":banana",
+      "wrong3": ":cherries",
+      "fact": "多吃各种颜色的水果和蔬菜对身体好。"
+    },
+    {
+      "level": 2,
+      "text": "爆米花是用什么做的？",
+      "picture": ":popcorn",
+      "answer": "玉米",
+      "wrong1": "大米",
+      "wrong2": "土豆",
+      "wrong3": "面包",
+      "fact": "玉米粒里的水变成蒸汽，就会“砰”地爆开。"
+    },
+    {
+      "level": 2,
+      "text": "巧克力是用什么做的？",
+      "picture": ":chocolate-bar",
+      "answer": "可可豆",
+      "wrong1": "咖啡豆",
+      "wrong2": "葡萄",
+      "wrong3": "黑面包",
+      "fact": "可可豆长在树上的大果荚里。"
+    },
+    {
+      "level": 2,
+      "text": "哪种食物让骨头更结实？",
+      "picture": ":bone",
+      "answer": "牛奶和奶酪",
+      "wrong1": "糖果",
+      "wrong2": "薯片",
+      "wrong3": "汽水",
+      "fact": "它们含有钙，能帮助骨头生长。"
+    },
+    {
+      "level": 2,
+      "text": "寿司用哪种谷物做？",
+      "picture": ":sushi",
+      "answer": "大米",
+      "wrong1": "玉米",
+      "wrong2": "燕麦",
+      "wrong3": "小麦",
+      "fact": "寿司来自日本。"
+    },
+    {
+      "level": 2,
+      "text": "在餐厅做饭的人叫什么？",
+      "picture": ":cook",
+      "answer": "厨师",
+      "wrong1": "飞行员",
+      "wrong2": "牙医",
+      "wrong3": "农民",
+      "fact": "很多厨师戴着高高的白帽子。"
+    },
+    {
+      "level": 3,
+      "text": "寿司来自哪个国家？",
+      "picture": ":sushi",
+      "answer": "日本",
+      "wrong1": "意大利",
+      "wrong2": "墨西哥",
+      "wrong3": "法国",
+      "fact": "寿司饭里会加一点醋。"
+    },
+    {
+      "level": 3,
+      "text": "比萨来自哪个国家？",
+      "picture": ":pizza",
+      "answer": "意大利",
+      "wrong1": "印度",
+      "wrong2": "日本",
+      "wrong3": "巴西",
+      "fact": "那不勒斯的比萨非常有名。"
+    },
+    {
+      "level": 3,
+      "text": "塔可（墨西哥卷饼）来自哪个国家？",
+      "picture": ":taco",
+      "answer": "墨西哥",
+      "wrong1": "中国",
+      "wrong2": "埃及",
+      "wrong3": "西班牙",
+      "fact": "它用一种叫玉米饼的薄饼做成。"
+    },
+    {
+      "level": 3,
+      "text": "橙子以哪种维生素出名？",
+      "picture": ":tangerine",
+      "answer": "维生素C",
+      "wrong1": "维生素D",
+      "wrong2": "维生素K",
+      "wrong3": "维生素B12",
+      "fact": "维生素C帮助伤口愈合。"
+    },
+    {
+      "level": 3,
+      "text": "从植物学来说，哪一个其实是果实？",
+      "picture": "-",
+      "answer": ":tomato",
+      "wrong1": ":carrot",
+      "wrong2": ":potato",
+      "wrong3": ":onion",
+      "fact": "果实由花长成，里面有种子。"
+    },
+    {
+      "level": 3,
+      "text": "我们通常吃胡萝卜的哪一部分？",
+      "picture": ":carrot",
+      "answer": "根",
+      "wrong1": "叶子",
+      "wrong2": "花",
+      "wrong3": "种子",
+      "fact": "萝卜和甜菜也是根。"
+    },
+    {
+      "level": 3,
+      "text": "植物用什么制造自己的食物？",
+      "picture": ":seedling",
+      "answer": "阳光、水和空气",
+      "wrong1": "只用泥土",
+      "wrong2": "糖和牛奶",
+      "wrong3": "月光",
+      "fact": "这叫作光合作用。"
+    },
+    {
+      "level": 3,
+      "text": "哪种食物的蛋白质最多？",
+      "picture": "-",
+      "answer": ":egg",
+      "wrong1": ":lemon",
+      "wrong2": ":cucumber",
+      "wrong3": ":lollipop",
+      "fact": "蛋白质帮助身体生长和修复。"
+    },
+    {
+      "level": 3,
+      "text": "什么让面团发起来？",
+      "picture": ":bread",
+      "answer": "酵母",
+      "wrong1": "盐",
+      "wrong2": "水",
+      "wrong3": "黄油",
+      "fact": "酵母是活的！它会在面团里产生小气泡。"
+    },
+    {
+      "level": 3,
+      "text": "豆腐是用什么做的？",
+      "picture": "-",
+      "answer": "黄豆",
+      "wrong1": "土豆",
+      "wrong2": "大米",
+      "wrong3": "鸡蛋",
+      "fact": "中国人吃豆腐大约有两千年了。"
+    },
+    {
+      "level": 3,
+      "text": "哪种食物含有辣椒素？",
+      "picture": "-",
+      "answer": ":hot-pepper",
+      "wrong1": ":cucumber",
+      "wrong2": ":banana",
+      "wrong3": ":grapes",
+      "fact": "小鸟尝不出辣椒的辣味。"
+    },
+    {
+      "level": 3,
+      "text": "吃素的人不吃什么？",
+      "picture": ":green-salad",
+      "answer": "肉",
+      "wrong1": "水果",
+      "wrong2": "面包",
+      "wrong3": "米饭",
+      "fact": "很多吃素的人还是会吃鸡蛋、喝牛奶。"
+    },
+    {
+      "level": 3,
+      "text": "糖可以用哪种植物做？",
+      "picture": "-",
+      "answer": "甘蔗",
+      "wrong1": "竹子",
+      "wrong2": "香蕉",
+      "wrong3": "菠菜",
+      "fact": "糖也可以用甜菜做。"
+    },
+    {
+      "level": 3,
+      "text": "不用人造化学品种出来的食物叫什么？",
+      "picture": ":leafy-green",
+      "answer": "有机食品",
+      "wrong1": "冷冻食品",
+      "wrong2": "方便食品",
+      "wrong3": "罐头食品",
+      "fact": "有机农民用天然的方法给土壤施肥。"
+    },
+    {
+      "level": 3,
+      "text": "为什么要把牛奶放进冰箱？",
+      "picture": ":glass-of-milk",
+      "answer": "低温让细菌长得慢",
+      "wrong1": "会变甜",
+      "wrong2": "会变稠",
+      "wrong3": "会变成奶酪",
+      "fact": "细菌在温热的食物里长得很快。"
+    }
+  ],
+  "shapes": [
+    {
+      "level": 1,
+      "text": "哪一个是圆形？",
+      "picture": "-",
+      "answer": ":s-circle",
+      "wrong1": ":s-square",
+      "wrong2": ":s-triangle",
+      "wrong3": ":s-star",
+      "fact": "圆形圆圆的，像车轮一样。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是正方形？",
+      "picture": "-",
+      "answer": ":s-square",
+      "wrong1": ":s-circle",
+      "wrong2": ":s-triangle",
+      "wrong3": ":s-heart",
+      "fact": "正方形的四条边一样长。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是三角形？",
+      "picture": "-",
+      "answer": ":s-triangle",
+      "wrong1": ":s-square",
+      "wrong2": ":s-circle",
+      "wrong3": ":s-star",
+      "fact": "三角形有三条边和三个角。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是星形？",
+      "picture": "-",
+      "answer": ":s-star",
+      "wrong1": ":s-heart",
+      "wrong2": ":s-circle",
+      "wrong3": ":s-square",
+      "fact": "我们画的星星有尖角，真正的星星是圆的。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是心形？",
+      "picture": "-",
+      "answer": ":s-heart",
+      "wrong1": ":s-star",
+      "wrong2": ":s-triangle",
+      "wrong3": ":s-circle",
+      "fact": "人们画爱心来说“我爱你”。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是红色？",
+      "picture": "-",
+      "answer": ":c-red",
+      "wrong1": ":c-blue",
+      "wrong2": ":c-green",
+      "wrong3": ":c-yellow",
+      "fact": "草莓和西红柿是红色的。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是蓝色？",
+      "picture": "-",
+      "answer": ":c-blue",
+      "wrong1": ":c-red",
+      "wrong2": ":c-yellow",
+      "wrong3": ":c-orange",
+      "fact": "晴朗的天空是蓝色的。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是绿色？",
+      "picture": "-",
+      "answer": ":c-green",
+      "wrong1": ":c-purple",
+      "wrong2": ":c-red",
+      "wrong3": ":c-blue",
+      "fact": "大多数树叶是绿色的。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是黄色？",
+      "picture": "-",
+      "answer": ":c-yellow",
+      "wrong1": ":c-green",
+      "wrong2": ":c-blue",
+      "wrong3": ":c-pink",
+      "fact": "香蕉熟了就会变黄。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是紫色？",
+      "picture": "-",
+      "answer": ":c-purple",
+      "wrong1": ":c-yellow",
+      "wrong2": ":c-green",
+      "wrong3": ":c-orange",
+      "fact": "有些葡萄是紫色的。"
+    },
+    {
+      "level": 1,
+      "text": "熟香蕉是什么颜色？",
+      "picture": ":banana",
+      "answer": ":c-yellow",
+      "wrong1": ":c-blue",
+      "wrong2": ":c-pink",
+      "wrong3": ":c-purple",
+      "fact": "香蕉没熟的时候是绿色的。"
+    },
+    {
+      "level": 1,
+      "text": "这只青蛙是什么颜色？",
+      "picture": ":frog",
+      "answer": ":c-green",
+      "wrong1": ":c-red",
+      "wrong2": ":c-purple",
+      "wrong3": ":c-orange",
+      "fact": "绿色帮助青蛙躲在树叶里。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个像球一样圆？",
+      "picture": "-",
+      "answer": ":soccer-ball",
+      "wrong1": ":books",
+      "wrong2": ":door",
+      "wrong3": ":envelope",
+      "fact": "圆圆的东西可以向任何方向滚动。"
+    },
+    {
+      "level": 1,
+      "text": "这根胡萝卜是什么颜色？",
+      "picture": ":carrot",
+      "answer": ":c-orange",
+      "wrong1": ":c-blue",
+      "wrong2": ":c-green",
+      "wrong3": ":c-pink",
+      "fact": "还有紫色、黄色和白色的胡萝卜呢！"
+    },
+    {
+      "level": 1,
+      "text": "哪一个是黑色？",
+      "picture": "-",
+      "answer": ":c-black",
+      "wrong1": ":c-white",
+      "wrong2": ":c-yellow",
+      "wrong3": ":c-pink",
+      "fact": "夜晚的天空看起来是黑色的。"
+    },
+    {
+      "level": 2,
+      "text": "三角形有几条边？",
+      "picture": ":s-triangle",
+      "answer": "3",
+      "wrong1": "4",
+      "wrong2": "5",
+      "wrong3": "2",
+      "fact": "它的名字已经告诉我们了：“三”角形。"
+    },
+    {
+      "level": 2,
+      "text": "正方形有几个角？",
+      "picture": ":s-square",
+      "answer": "4",
+      "wrong1": "3",
+      "wrong2": "5",
+      "wrong3": "6",
+      "fact": "正方形的四个角一样大。"
+    },
+    {
+      "level": 2,
+      "text": "五边形有几条边？",
+      "picture": ":s-pentagon",
+      "answer": "5",
+      "wrong1": "4",
+      "wrong2": "6",
+      "wrong3": "8",
+      "fact": "数一数它的边，一共五条。"
+    },
+    {
+      "level": 2,
+      "text": "哪一个是长方形？",
+      "picture": "-",
+      "answer": ":s-rectangle",
+      "wrong1": ":s-oval",
+      "wrong2": ":s-triangle",
+      "wrong3": ":s-pentagon",
+      "fact": "大多数门都是长方形的。"
+    },
+    {
+      "level": 2,
+      "text": "哪一个是椭圆形？",
+      "picture": "-",
+      "answer": ":s-oval",
+      "wrong1": ":s-square",
+      "wrong2": ":s-hexagon",
+      "wrong3": ":s-rectangle",
+      "fact": "椭圆形像被拉长的圆形。"
+    },
+    {
+      "level": 2,
+      "text": "红色加黄色变成什么颜色？",
+      "picture": "-",
+      "answer": ":c-orange",
+      "wrong1": ":c-green",
+      "wrong2": ":c-purple",
+      "wrong3": ":c-blue",
+      "fact": "用颜料试试看吧！"
+    },
+    {
+      "level": 2,
+      "text": "蓝色加黄色变成什么颜色？",
+      "picture": "-",
+      "answer": ":c-green",
+      "wrong1": ":c-orange",
+      "wrong2": ":c-purple",
+      "wrong3": ":c-pink",
+      "fact": "黄色加得越多，绿色就越浅。"
+    },
+    {
+      "level": 2,
+      "text": "红色加蓝色变成什么颜色？",
+      "picture": "-",
+      "answer": ":c-purple",
+      "wrong1": ":c-green",
+      "wrong2": ":c-orange",
+      "wrong3": ":c-yellow",
+      "fact": "从前，紫色是国王和王后的颜色。"
+    },
+    {
+      "level": 2,
+      "text": "红色加白色变成什么颜色？",
+      "picture": "-",
+      "answer": ":c-pink",
+      "wrong1": ":c-purple",
+      "wrong2": ":c-orange",
+      "wrong3": ":c-green",
+      "fact": "加上白色，颜色会变浅。"
+    },
+    {
+      "level": 2,
+      "text": "一块比萨像什么形状？",
+      "picture": ":pizza",
+      "answer": "三角形",
+      "wrong1": "星形",
+      "wrong2": "正方形",
+      "wrong3": "心形",
+      "fact": "把所有的比萨块拼起来，就是一个圆形。"
+    },
+    {
+      "level": 2,
+      "text": "车轮是什么形状？",
+      "picture": ":bicycle",
+      "answer": "圆形",
+      "wrong1": "正方形",
+      "wrong2": "三角形",
+      "wrong3": "星形",
+      "fact": "车轮是圆的，所以滚得很顺。"
+    },
+    {
+      "level": 2,
+      "text": "鸡蛋是什么形状？",
+      "picture": ":egg",
+      "answer": "椭圆形",
+      "wrong1": "正方形",
+      "wrong2": "三角形",
+      "wrong3": "星形",
+      "fact": "因为这种形状，鸡蛋会绕着小圈滚。"
+    },
+    {
+      "level": 2,
+      "text": "圆形有几个角？",
+      "picture": ":s-circle",
+      "answer": "0",
+      "wrong1": "1",
+      "wrong2": "2",
+      "wrong3": "4",
+      "fact": "圆形是一条弯弯的线，没有角。"
+    },
+    {
+      "level": 2,
+      "text": "黑色加白色变成什么颜色？",
+      "picture": "-",
+      "answer": ":c-grey",
+      "wrong1": ":c-brown",
+      "wrong2": ":c-pink",
+      "wrong3": ":c-blue",
+      "fact": "白色越多，灰色就越浅。"
+    },
+    {
+      "level": 2,
+      "text": "长方形有几条边？",
+      "picture": ":s-rectangle",
+      "answer": "4",
+      "wrong1": "3",
+      "wrong2": "5",
+      "wrong3": "6",
+      "fact": "长方形有两条长边和两条短边。"
+    },
+    {
+      "level": 3,
+      "text": "六边形有几条边？",
+      "picture": ":s-hexagon",
+      "answer": "6",
+      "wrong1": "5",
+      "wrong2": "7",
+      "wrong3": "8",
+      "fact": "蜂巢的小格子就是六边形。"
+    },
+    {
+      "level": 3,
+      "text": "八边形有几条边？",
+      "picture": ":s-octagon",
+      "answer": "8",
+      "wrong1": "6",
+      "wrong2": "7",
+      "wrong3": "10",
+      "fact": "八边形的边和章鱼的腕一样多。"
+    },
+    {
+      "level": 3,
+      "text": "哪一个是六边形？",
+      "picture": "-",
+      "answer": ":s-hexagon",
+      "wrong1": ":s-pentagon",
+      "wrong2": ":s-octagon",
+      "wrong3": ":s-square",
+      "fact": "数一数边，六边形有六条边。"
+    },
+    {
+      "level": 3,
+      "text": "足球是什么立体形状？",
+      "picture": ":soccer-ball",
+      "answer": "球体",
+      "wrong1": "正方体",
+      "wrong2": "圆锥体",
+      "wrong3": "圆柱体",
+      "fact": "地球也差不多是球体。"
+    },
+    {
+      "level": 3,
+      "text": "骰子是什么立体形状？",
+      "picture": ":game-die",
+      "answer": "正方体",
+      "wrong1": "球体",
+      "wrong2": "圆锥体",
+      "wrong3": "棱锥",
+      "fact": "正方体有六个正方形的面。"
+    },
+    {
+      "level": 3,
+      "text": "罐头是什么立体形状？",
+      "picture": ":canned-food",
+      "answer": "圆柱体",
+      "wrong1": "正方体",
+      "wrong2": "圆锥体",
+      "wrong3": "球体",
+      "fact": "圆柱体的两头都是圆形。"
+    },
+    {
+      "level": 3,
+      "text": "这个冰淇淋的底座是什么立体形状？",
+      "picture": ":soft-ice-cream",
+      "answer": "圆锥体",
+      "wrong1": "正方体",
+      "wrong2": "球体",
+      "wrong3": "圆柱体",
+      "fact": "圆锥体一头是圆形，另一头是尖的。"
+    },
+    {
+      "level": 3,
+      "text": "正方体有几个面？",
+      "picture": ":game-die",
+      "answer": "6",
+      "wrong1": "4",
+      "wrong2": "8",
+      "wrong3": "12",
+      "fact": "骰子相对的两个面加起来总是7。"
+    },
+    {
+      "level": 3,
+      "text": "人们常说彩虹有几种颜色？",
+      "picture": ":rainbow",
+      "answer": "7",
+      "wrong1": "5",
+      "wrong2": "6",
+      "wrong3": "10",
+      "fact": "红、橙、黄、绿、蓝、靛、紫。"
+    },
+    {
+      "level": 3,
+      "text": "彩虹最上面是什么颜色？",
+      "picture": ":rainbow",
+      "answer": ":c-red",
+      "wrong1": ":c-blue",
+      "wrong2": ":c-green",
+      "wrong3": ":c-purple",
+      "fact": "红色总是在主彩虹的最外面。"
+    },
+    {
+      "level": 3,
+      "text": "颜料的三原色是哪三种？",
+      "picture": ":artist-palette",
+      "answer": "红、黄、蓝",
+      "wrong1": "绿、橙、紫",
+      "wrong2": "黑、白、灰",
+      "wrong3": "粉、棕、金",
+      "fact": "三原色可以调出很多别的颜色。"
+    },
+    {
+      "level": 3,
+      "text": "哪个形状只有一条弯边，没有角？",
+      "picture": "-",
+      "answer": ":s-circle",
+      "wrong1": ":s-triangle",
+      "wrong2": ":s-rectangle",
+      "wrong3": ":s-pentagon",
+      "fact": "绕圆一圈的长度叫作圆周长。"
+    },
+    {
+      "level": 3,
+      "text": "正方形有几条对称轴？",
+      "picture": ":s-square",
+      "answer": "4",
+      "wrong1": "1",
+      "wrong2": "2",
+      "wrong3": "3",
+      "fact": "把正方形的纸用四种方法对折，就能看到。"
+    },
+    {
+      "level": 3,
+      "text": "穿过圆心、从一边到另一边的长度叫什么？",
+      "picture": ":s-circle",
+      "answer": "直径",
+      "wrong1": "角",
+      "wrong2": "边",
+      "wrong3": "弧",
+      "fact": "直径的一半叫作半径。"
+    },
+    {
+      "level": 3,
+      "text": "绕图形一圈的长度叫什么？",
+      "picture": ":s-rectangle",
+      "answer": "周长",
+      "wrong1": "面积",
+      "wrong2": "体积",
+      "wrong3": "高度",
+      "fact": "把所有的边加起来，就是周长。"
+    }
+  ],
+  "space": [
+    {
+      "level": 1,
+      "text": "白天，什么在天上发光？",
+      "picture": "-",
+      "answer": ":sun",
+      "wrong1": ":rocket",
+      "wrong2": ":umbrella",
+      "wrong3": ":light-bulb",
+      "fact": "不要直接看太阳，会伤害眼睛。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个可以在晚上看到？",
+      "picture": "-",
+      "answer": ":crescent-moon",
+      "wrong1": ":rainbow",
+      "wrong2": ":sunflower",
+      "wrong3": ":sun-with-face",
+      "fact": "月亮很亮，是因为它反射了太阳光。"
+    },
+    {
+      "level": 1,
+      "text": "宇航员坐什么飞上太空？",
+      "picture": "-",
+      "answer": ":rocket",
+      "wrong1": ":bus",
+      "wrong2": ":sailboat",
+      "wrong3": ":bicycle",
+      "fact": "火箭需要很大的力量才能离开地球。"
+    },
+    {
+      "level": 1,
+      "text": "下雨时我们用什么？",
+      "picture": "-",
+      "answer": ":umbrella",
+      "wrong1": ":sunglasses",
+      "wrong2": ":telescope",
+      "wrong3": ":kite",
+      "fact": "雨是从云里落下来的水。"
+    },
+    {
+      "level": 1,
+      "text": "云里会落下什么？",
+      "picture": ":cloud",
+      "answer": "雨",
+      "wrong1": "沙子",
+      "wrong2": "星星",
+      "wrong3": "树叶",
+      "fact": "云是由很小很小的水滴组成的。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个在天上有很多颜色？",
+      "picture": "-",
+      "answer": ":rainbow",
+      "wrong1": ":cloud",
+      "wrong2": ":full-moon",
+      "wrong3": ":star",
+      "fact": "有阳光又有雨的时候，就能看到彩虹。"
+    },
+    {
+      "level": 1,
+      "text": "我们住在哪里？",
+      "picture": "-",
+      "answer": ":globe-showing-asia-australia",
+      "wrong1": ":full-moon",
+      "wrong2": ":sun",
+      "wrong3": ":ringed-planet",
+      "fact": "我们的家园叫地球。"
+    },
+    {
+      "level": 1,
+      "text": "哪一个又白又冷？",
+      "picture": "-",
+      "answer": ":snowman",
+      "wrong1": ":fire",
+      "wrong2": ":sun",
+      "wrong3": ":volcano",
+      "fact": "每个雪人都是从一个小雪球开始的。"
+    },
+    {
+      "level": 1,
+      "text": "什么帮助我们看到太空中很远的东西？",
+      "picture": "-",
+      "answer": ":telescope",
+      "wrong1": ":magnet",
+      "wrong2": ":scissors",
+      "wrong3": ":hammer",
+      "fact": "望远镜让远处的东西看起来更大。"
+    },
+    {
+      "level": 1,
+      "text": "太阳是热的还是冷的？",
+      "picture": ":sun",
+      "answer": "非常热",
+      "wrong1": "非常冷",
+      "wrong2": "有点冷",
+      "wrong3": "温温的",
+      "fact": "太阳非常热，热得会发光。"
+    },
+    {
+      "level": 1,
+      "text": "什么在夜空中一闪一闪？",
+      "picture": "-",
+      "answer": ":star",
+      "wrong1": ":cloud",
+      "wrong2": ":umbrella",
+      "wrong3": ":balloon",
+      "fact": "星星其实很大，因为很远才看起来小。"
+    },
+    {
+      "level": 1,
+      "text": "满月是什么形状？",
+      "picture": ":full-moon",
+      "answer": "圆的",
+      "wrong1": "方的",
+      "wrong2": "像纸一样扁",
+      "wrong3": "尖尖的",
+      "fact": "月球是圆的，像一个球。"
+    },
+    {
+      "level": 1,
+      "text": "谁会去太空？",
+      "picture": "-",
+      "answer": ":astronaut",
+      "wrong1": ":cook",
+      "wrong2": ":farmer",
+      "wrong3": ":firefighter",
+      "fact": "宇航员在飞船里会飘来飘去。"
+    },
+    {
+      "level": 1,
+      "text": "太阳什么时候升起来？",
+      "picture": ":sunrise",
+      "answer": "早上",
+      "wrong1": "半夜",
+      "wrong2": "睡觉的时候",
+      "wrong3": "晚饭以后",
+      "fact": "太阳从东边升起。"
+    },
+    {
+      "level": 1,
+      "text": "什么把风筝推上天空？",
+      "picture": ":kite",
+      "answer": "风",
+      "wrong1": "月亮",
+      "wrong2": "雨",
+      "wrong3": "星星",
+      "fact": "风就是流动的空气。"
+    },
+    {
+      "level": 2,
+      "text": "我们住在哪颗行星上？",
+      "picture": ":globe-showing-asia-australia",
+      "answer": "地球",
+      "wrong1": "火星",
+      "wrong2": "金星",
+      "wrong3": "土星",
+      "fact": "地球大部分被水覆盖。"
+    },
+    {
+      "level": 2,
+      "text": "哪颗行星叫“红色星球”？",
+      "picture": "-",
+      "answer": "火星",
+      "wrong1": "地球",
+      "wrong2": "海王星",
+      "wrong3": "土星",
+      "fact": "火星是红色的，因为土里有铁锈。"
+    },
+    {
+      "level": 2,
+      "text": "哪颗行星有著名的大光环？",
+      "picture": ":ringed-planet",
+      "answer": "土星",
+      "wrong1": "火星",
+      "wrong2": "水星",
+      "wrong3": "地球",
+      "fact": "土星的光环由冰和岩石组成。"
+    },
+    {
+      "level": 2,
+      "text": "太阳是什么？",
+      "picture": ":sun",
+      "answer": "恒星",
+      "wrong1": "行星",
+      "wrong2": "卫星",
+      "wrong3": "云",
+      "fact": "太阳是离我们最近的恒星。"
+    },
+    {
+      "level": 2,
+      "text": "什么绕着地球转？",
+      "picture": ":globe-showing-asia-australia",
+      "answer": "月球",
+      "wrong1": "太阳",
+      "wrong2": "火星",
+      "wrong3": "土星",
+      "fact": "月球绕地球一圈大约要一个月。"
+    },
+    {
+      "level": 2,
+      "text": "太阳系有几颗行星？",
+      "picture": ":ringed-planet",
+      "answer": "8",
+      "wrong1": "5",
+      "wrong2": "7",
+      "wrong3": "12",
+      "fact": "水星、金星、地球、火星、木星、土星、天王星和海王星。"
+    },
+    {
+      "level": 2,
+      "text": "宇航员在太空穿什么？",
+      "picture": ":astronaut",
+      "answer": "宇航服",
+      "wrong1": "雨衣",
+      "wrong2": "睡衣",
+      "wrong3": "泳衣",
+      "fact": "宇航服提供空气，保护宇航员。"
+    },
+    {
+      "level": 2,
+      "text": "冻住的水叫什么？",
+      "picture": ":ice",
+      "answer": "冰",
+      "wrong1": "水蒸气",
+      "wrong2": "沙子",
+      "wrong3": "玻璃",
+      "fact": "水在0摄氏度时结冰。"
+    },
+    {
+      "level": 2,
+      "text": "为什么会有白天和黑夜？",
+      "picture": ":last-quarter-moon-face",
+      "answer": "地球在自转",
+      "wrong1": "太阳关灯了",
+      "wrong2": "月亮在转",
+      "wrong3": "云在动",
+      "fact": "地球每天自转一圈。"
+    },
+    {
+      "level": 2,
+      "text": "闪电过后常常会听到什么？",
+      "picture": ":cloud-with-lightning",
+      "answer": "雷声",
+      "wrong1": "音乐",
+      "wrong2": "铃声",
+      "wrong3": "鸟叫",
+      "fact": "光比声音快，所以我们先看到闪电。"
+    },
+    {
+      "level": 2,
+      "text": "龙卷风是什么？",
+      "picture": ":tornado",
+      "answer": "快速旋转的风",
+      "wrong1": "大海浪",
+      "wrong2": "热石头",
+      "wrong3": "一种雪",
+      "fact": "龙卷风看起来像旋转的漏斗。"
+    },
+    {
+      "level": 2,
+      "text": "火山流出的滚烫岩石叫什么？",
+      "picture": ":volcano",
+      "answer": "熔岩",
+      "wrong1": "泥巴",
+      "wrong2": "蜂蜜",
+      "wrong3": "沙子",
+      "fact": "熔岩冷却后会变成坚硬的石头。"
+    },
+    {
+      "level": 2,
+      "text": "为什么东西松手后会掉下来？",
+      "picture": ":red-apple",
+      "answer": "因为重力",
+      "wrong1": "因为魔法",
+      "wrong2": "因为风",
+      "wrong3": "因为光",
+      "fact": "重力把所有东西拉向地面。"
+    },
+    {
+      "level": 2,
+      "text": "哪一个最热？",
+      "picture": "-",
+      "answer": ":sun",
+      "wrong1": ":globe-showing-asia-australia",
+      "wrong2": ":full-moon",
+      "wrong3": ":snowman",
+      "fact": "太阳温暖着整个地球。"
+    },
+    {
+      "level": 2,
+      "text": "连成图案的一群星星叫什么？",
+      "picture": ":milky-way",
+      "answer": "星座",
+      "wrong1": "彩虹",
+      "wrong2": "行星",
+      "wrong3": "彗星",
+      "fact": "从前，水手靠星座辨认方向。"
+    },
+    {
+      "level": 3,
+      "text": "太阳系最大的行星是哪颗？",
+      "picture": "-",
+      "answer": "木星",
+      "wrong1": "地球",
+      "wrong2": "火星",
+      "wrong3": "土星",
+      "fact": "木星里面可以装下1000多个地球。"
+    },
+    {
+      "level": 3,
+      "text": "哪颗行星离太阳最近？",
+      "picture": ":sun",
+      "answer": "水星",
+      "wrong1": "金星",
+      "wrong2": "地球",
+      "wrong3": "火星",
+      "fact": "水星绕太阳一圈只要88天。"
+    },
+    {
+      "level": 3,
+      "text": "哪颗行星最热？",
+      "picture": "-",
+      "answer": "金星",
+      "wrong1": "水星",
+      "wrong2": "火星",
+      "wrong3": "木星",
+      "fact": "金星上厚厚的云把热量困住了。"
+    },
+    {
+      "level": 3,
+      "text": "地球绕太阳一圈要多久？",
+      "picture": ":globe-showing-asia-australia",
+      "answer": "一年",
+      "wrong1": "一天",
+      "wrong2": "一个月",
+      "wrong3": "一个星期",
+      "fact": "每过一次生日，你就又绕了太阳一圈。"
+    },
+    {
+      "level": 3,
+      "text": "我们的星系叫什么名字？",
+      "picture": ":milky-way",
+      "answer": "银河系",
+      "wrong1": "大星系",
+      "wrong2": "仙女座星系",
+      "wrong3": "太阳系",
+      "fact": "银河系有超过一千亿颗恒星。"
+    },
+    {
+      "level": 3,
+      "text": "第一个在月球上行走的人是谁？",
+      "picture": ":astronaut",
+      "answer": "阿姆斯特朗",
+      "wrong1": "加加林",
+      "wrong2": "爱因斯坦",
+      "wrong3": "牛顿",
+      "fact": "他在1969年7月踏上月球。"
+    },
+    {
+      "level": 3,
+      "text": "第一个进入太空的人是谁？",
+      "picture": ":rocket",
+      "answer": "加加林",
+      "wrong1": "阿姆斯特朗",
+      "wrong2": "居里夫人",
+      "wrong3": "伽利略",
+      "fact": "他在1961年绕地球飞行。"
+    },
+    {
+      "level": 3,
+      "text": "彗星是由什么组成的？",
+      "picture": ":comet",
+      "answer": "冰、尘埃和岩石",
+      "wrong1": "火和木头",
+      "wrong2": "只有金属",
+      "wrong3": "云和雨",
+      "fact": "靠近太阳时，彗星变热，会长出发光的尾巴。"
+    },
+    {
+      "level": 3,
+      "text": "研究星星的科学家叫什么？",
+      "picture": ":telescope",
+      "answer": "天文学家",
+      "wrong1": "牙医",
+      "wrong2": "植物学家",
+      "wrong3": "厨师",
+      "fact": "天文学家在高山顶上使用巨大的望远镜。"
+    },
+    {
+      "level": 3,
+      "text": "为什么在太空听不到声音？",
+      "picture": "-",
+      "answer": "没有空气",
+      "wrong1": "太黑了",
+      "wrong2": "太冷了",
+      "wrong3": "星星太吵了",
+      "fact": "声音需要空气或水才能传播。"
+    },
+    {
+      "level": 3,
+      "text": "月亮挡住太阳叫什么？",
+      "picture": ":new-moon-face",
+      "answer": "日食",
+      "wrong1": "日落",
+      "wrong2": "满月",
+      "wrong3": "彩虹",
+      "fact": "看日食一定要戴专用的眼镜。"
+    },
+    {
+      "level": 3,
+      "text": "水变成气体叫什么？",
+      "picture": ":cloud",
+      "answer": "蒸发",
+      "wrong1": "结冰",
+      "wrong2": "融化",
+      "wrong3": "下雨",
+      "fact": "水坑会消失，是因为水蒸发了。"
+    },
+    {
+      "level": 3,
+      "text": "我们要吸入哪种气体才能活着？",
+      "picture": ":lungs",
+      "answer": "氧气",
+      "wrong1": "氦气",
+      "wrong2": "二氧化碳",
+      "wrong3": "氢气",
+      "fact": "植物和海里的微小生物会产生氧气。"
+    },
+    {
+      "level": 3,
+      "text": "哪颗行星是躺着转的？",
+      "picture": "-",
+      "answer": "天王星",
+      "wrong1": "地球",
+      "wrong2": "火星",
+      "wrong3": "金星",
+      "fact": "科学家认为，很久以前有个大东西撞过天王星。"
+    },
+    {
+      "level": 3,
+      "text": "阳光到达地球大约要多久？",
+      "picture": ":sun",
+      "answer": "8分钟",
+      "wrong1": "1秒钟",
+      "wrong2": "1天",
+      "wrong3": "1年",
+      "fact": "光是我们知道的最快的东西。"
+    }
+  ]
+}

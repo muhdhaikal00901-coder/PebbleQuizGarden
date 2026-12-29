@@ -1,0 +1,272 @@
+@* Shared Layout for managing Pebble's Quiz Garden *@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Pebble's Quiz Garden</title>
+    <link rel="icon" href="~/favicon.ico" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Alpine.js -->
+    <script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- jQuery, for form validation -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        html, body {
+            font-family: 'Source Sans 3', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #1f2937;
+            background-color: #f1f5f9;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Source Sans 3', 'Segoe UI', sans-serif;
+            color: #111827;
+            font-weight: 700;
+            letter-spacing: -0.015em;
+            line-height: 1.4;
+        }
+
+        h1 {
+            font-size: 2rem;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+        }
+
+        h3 {
+            font-size: 1.3rem;
+        }
+
+        p, label, li {
+            font-family: 'Source Sans 3', sans-serif;
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        a {
+            color: #001a57;
+            text-decoration: none;
+        }
+
+        table {
+            font-size: 1rem;
+        }
+
+        th {
+            font-weight: 600;
+            background-color: #e5e7eb;
+        }
+
+        td, th {
+            padding: 0.75rem 1rem;
+        }
+
+        .sidebar-gradient {
+            background: #ffffff;
+        }
+
+        .active-link {
+            background-color: #dbeafe !important;
+            color: #1e40af !important;
+            font-weight: 600;
+        }
+
+        .sidebar-menu-item {
+            color: #4b5563;
+        }
+
+            .sidebar-menu-item:hover {
+                background-color: #f3f4f6;
+                color: #1f2937;
+            }
+
+        .sidebar-submenu {
+            color: #6b7280;
+        }
+
+        .sidebar-link {
+            color: #374151;
+            transition: all 0.2s ease;
+        }
+
+        .sidebar-link:hover {
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+
+        [x-cloak] {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body class="bg-slate-100 overflow-x-hidden min-h-screen">
+    <div x-data="sidebarComponent()" x-cloak class="flex min-h-screen">
+
+        <!-- Sidebar -->
+        <aside class="sidebar-gradient w-72 fixed left-0 top-0 z-50 flex flex-col h-screen overflow-y-auto text-gray-700 border-r border-gray-200 shadow-lg
+                     transform transition-transform duration-300 ease-in-out md:translate-x-0"
+               :class="openSidebar ? 'translate-x-0' : '-translate-x-full md:translate-x-0'"
+               @@click.away="openSidebar = false"
+               x-cloak>
+
+            <!-- Header -->
+            <div class="py-6 px-4 border-b border-gray-200 text-center">
+                <h1 class="!text-2xl !leading-tight">Pebble's Quiz Garden</h1>
+                <p class="text-gray-600 text-sm font-medium">Questions</p>
+            </div>
+
+            <nav class="flex-1 px-5 py-6 space-y-4 overflow-y-auto">
+
+                <!-- Questions -->
+                <a asp-page="/Question/Index"
+                   :class="isActiveStartsWith('/Question') ? 'active-link' : 'sidebar-link'"
+                   class="flex items-center gap-3 px-3 py-2 rounded-md transition">
+                    <i class="fa-solid fa-circle-question"></i>
+                    <span>Questions</span>
+                </a>
+
+                <!-- Game -->
+                <a asp-page="/Index"
+                   class="sidebar-link flex items-center gap-3 px-3 py-2 rounded-md transition">
+                    <i class="fa-solid fa-play"></i>
+                    <span>Open the game</span>
+                </a>
+            </nav>
+
+
+            <!-- User Info -->
+            <div class="border-t border-gray-200 px-5 py-5 flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white">
+                    <i class="fa-solid fa-user-shield"></i>
+                </div>
+                <div>
+                    <p class="font-semibold text-gray-800 text-sm">@User.Identity?.Name</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Mobile Sidebar Overlay -->
+        <div x-show="openSidebar"
+             x-transition:enter="transition-opacity ease-out duration-200"
+             x-transition:enter-start="opacity-0"
+             x-transition:enter-end="opacity-100"
+             x-transition:leave="transition-opacity ease-in duration-150"
+             x-transition:leave-start="opacity-100"
+             x-transition:leave-end="opacity-0"
+             class="fixed inset-0 z-40 bg-black/50 md:hidden"
+             @@click="openSidebar = false"
+             x-cloak></div>
+
+        <!-- Main Content -->
+        <div class="flex flex-col flex-1 min-h-screen md:ml-[300px] transition-all duration-300">
+            <!-- Header -->
+            <header class="bg-white shadow px-10 py-4 flex justify-between items-center sticky top-0 z-30">
+                <div class="flex items-center gap-3">
+                    <button class="md:hidden p-2 rounded-md text-gray-600 hover:bg-gray-200"
+                            @@click.stop="openSidebar = !openSidebar">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <div class="ml-3">
+                        @if (ViewData["Breadcrumb"] != null)
+                        {
+                            @Html.Raw(ViewData["Breadcrumb"])
+                        }
+                    </div>
+                </div>
+
+                <a href="/Login/Logout"
+                   onclick="confirmLogout(event)"
+                   class="inline-flex items-center px-4 py-2 bg-slate-700 text-white text-sm font-medium rounded-md hover:bg-slate-800 transition shadow-sm">
+                    <i class="fa-solid fa-right-from-bracket mr-2"></i> Logout
+                </a>
+            </header>
+
+            <!-- Page Body -->
+            <main class="flex-1 bg-slate-100 overflow-y-auto">
+                @RenderBody()
+            </main>
+
+            <!-- Footer -->
+            <footer class="bg-gray-100 text-center py-3 text-xs text-gray-500 border-t">
+                © @DateTime.Now.Year Pebble's Quiz Garden
+            </footer>
+        </div>
+    </div>
+
+    <!-- Alpine Component Logic For Sidebar  -->
+    <script>
+        document.addEventListener("alpine:init", () => {
+            Alpine.data("sidebarComponent", () => ({
+                openSidebar: false,
+
+                // Capture exact current path
+                currentPath: window.location.pathname,
+
+                // Load previously opened menu (Assets/Helpdesk/etc)
+                openMenu: localStorage.getItem("openMenu") || '',
+
+                // Keep menu open
+                toggleMenu(menu) {
+                    this.openMenu = this.openMenu === menu ? '' : menu;
+                    localStorage.setItem("openMenu", this.openMenu);
+                },
+
+                // Exact page match (case-sensitive)
+                isActive(path) {
+                    return this.currentPath === path;
+                },
+
+                // Folder & subpages match (case-sensitive)
+                isActiveStartsWith(prefix) {
+                    return this.currentPath.startsWith(prefix);
+                }
+            }));
+        });
+    </script>
+
+
+
+    <script>
+                function confirmLogout(event) {
+            event.preventDefault();
+
+            Swal.fire({
+                title: 'Ready to leave?',
+                text: "You will need to login again to change questions.",
+                icon: 'question', // 'question' is friendlier than 'warning'
+                showCancelButton: true,
+                confirmButtonText: 'Yes, Logout',
+                cancelButtonText: 'Stay logged in',
+                buttonsStyling: false, // Disable default Swal styles to use Tailwind
+                customClass: {
+                    confirmButton: 'bg-red-600 text-white px-6 py-2 rounded-md mx-2 hover:bg-red-700 transition',
+                    cancelButton: 'bg-slate-200 text-slate-700 px-6 py-2 rounded-md mx-2 hover:bg-slate-300 transition'
+                }
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    window.location.href = '/Login/Logout';
+                }
+            });
+        }
+    </script>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

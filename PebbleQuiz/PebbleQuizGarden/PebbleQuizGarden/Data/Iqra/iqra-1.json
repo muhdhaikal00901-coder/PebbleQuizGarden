@@ -1,0 +1,218 @@
+[
+  {
+    "howTo": {
+      "ms": "Garis kecil di atas huruf ialah fathah. Bunyinya a. Baca pendek sahaja.",
+      "en": "The small line above a letter is fathah. It says a. Keep it short.",
+      "id": "Garis kecil di atas huruf disebut fathah. Bunyinya a. Baca pendek saja."
+    },
+    "cells": [
+      {
+        "arabic": "أَ",
+        "sound": "a"
+      },
+      {
+        "arabic": "بَ",
+        "sound": "ba"
+      },
+      {
+        "arabic": "تَ",
+        "sound": "ta"
+      },
+      {
+        "arabic": "ثَ",
+        "sound": "tsa"
+      },
+      {
+        "arabic": "جَ",
+        "sound": "ja"
+      },
+      {
+        "arabic": "حَ",
+        "sound": "ha"
+      },
+      {
+        "arabic": "خَ",
+        "sound": "kho"
+      },
+      {
+        "arabic": "دَ",
+        "sound": "da"
+      },
+      {
+        "arabic": "ذَ",
+        "sound": "dza"
+      },
+      {
+        "arabic": "رَ",
+        "sound": "ro"
+      },
+      {
+        "arabic": "زَ",
+        "sound": "za"
+      },
+      {
+        "arabic": "سَ",
+        "sound": "sa"
+      },
+      {
+        "arabic": "شَ",
+        "sound": "sya"
+      },
+      {
+        "arabic": "صَ",
+        "sound": "sho"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Teruskan sampai huruf ya. Semua masih berbunyi a yang pendek.",
+      "en": "Keep going to the letter ya. They all still say a short a.",
+      "id": "Lanjutkan sampai huruf ya. Semua masih berbunyi a yang pendek."
+    },
+    "cells": [
+      {
+        "arabic": "ضَ",
+        "sound": "dho"
+      },
+      {
+        "arabic": "طَ",
+        "sound": "tho"
+      },
+      {
+        "arabic": "ظَ",
+        "sound": "zho"
+      },
+      {
+        "arabic": "عَ",
+        "sound": "'a"
+      },
+      {
+        "arabic": "غَ",
+        "sound": "gho"
+      },
+      {
+        "arabic": "فَ",
+        "sound": "fa"
+      },
+      {
+        "arabic": "قَ",
+        "sound": "qo"
+      },
+      {
+        "arabic": "كَ",
+        "sound": "ka"
+      },
+      {
+        "arabic": "لَ",
+        "sound": "la"
+      },
+      {
+        "arabic": "مَ",
+        "sound": "ma"
+      },
+      {
+        "arabic": "نَ",
+        "sound": "na"
+      },
+      {
+        "arabic": "وَ",
+        "sound": "wa"
+      },
+      {
+        "arabic": "هَ",
+        "sound": "ha"
+      },
+      {
+        "arabic": "يَ",
+        "sound": "ya"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Baca dari kanan ke kiri, satu huruf demi satu huruf. Jangan panjangkan.",
+      "en": "Read from right to left, one letter at a time. Do not stretch them.",
+      "id": "Baca dari kanan ke kiri, satu huruf demi satu huruf. Jangan dipanjangkan."
+    },
+    "cells": [
+      {
+        "arabic": "أَ|بَ|تَ",
+        "sound": "a ba ta"
+      },
+      {
+        "arabic": "ثَ|جَ|حَ",
+        "sound": "tsa ja ha"
+      },
+      {
+        "arabic": "خَ|دَ|ذَ",
+        "sound": "kho da dza"
+      },
+      {
+        "arabic": "رَ|زَ|سَ",
+        "sound": "ro za sa"
+      },
+      {
+        "arabic": "شَ|صَ|ضَ",
+        "sound": "sya sho dho"
+      },
+      {
+        "arabic": "طَ|ظَ|عَ",
+        "sound": "tho zho 'a"
+      },
+      {
+        "arabic": "غَ|فَ|قَ",
+        "sound": "gho fa qo"
+      },
+      {
+        "arabic": "كَ|لَ|مَ",
+        "sound": "ka la ma"
+      },
+      {
+        "arabic": "نَ|وَ|هَ",
+        "sound": "na wa ha"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Huruf ini hampir sama bunyinya. Dengar baik-baik dan tiru.",
+      "en": "These letters sound nearly the same. Listen closely and copy.",
+      "id": "Huruf ini bunyinya hampir sama. Dengarkan baik-baik dan tirukan."
+    },
+    "cells": [
+      {
+        "arabic": "سَ|ثَ|شَ",
+        "sound": "sa tsa sya"
+      },
+      {
+        "arabic": "حَ|هَ|خَ",
+        "sound": "ha ha kho"
+      },
+      {
+        "arabic": "زَ|ذَ|ظَ",
+        "sound": "za dza zho"
+      },
+      {
+        "arabic": "تَ|طَ",
+        "sound": "ta tho"
+      },
+      {
+        "arabic": "سَ|صَ",
+        "sound": "sa sho"
+      },
+      {
+        "arabic": "دَ|ضَ",
+        "sound": "da dho"
+      },
+      {
+        "arabic": "كَ|قَ",
+        "sound": "ka qo"
+      },
+      {
+        "arabic": "أَ|عَ",
+        "sound": "a 'a"
+      }
+    ]
+  }
+]

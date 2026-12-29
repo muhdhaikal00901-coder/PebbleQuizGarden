@@ -1,0 +1,345 @@
+[animals]
+Hewan mana yang bersuara "moo"?|Sapi melenguh untuk berbicara dengan teman-temannya.
+Hewan mana yang bisa terbang?|Bulu burung hantu sangat lembut, jadi ia terbang tanpa suara.
+Hewan mana yang hidup di laut?|Gurita punya delapan lengan dan tiga jantung!
+Hewan mana yang lehernya sangat panjang?|Jerapah adalah hewan darat yang paling tinggi.
+Hewan mana yang punya belalai?|Gajah memakai belalai untuk minum, mencium, dan mengambil benda.
+Hewan mana yang belang hitam putih?|Setiap zebra punya pola belang sendiri.
+Hewan mana yang bersuara "kwek"?|Bebek suka berenang di kolam.
+Hewan mana yang membawa tempurung di punggungnya?|Tempurung adalah bagian dari tubuh kura-kura. Tidak bisa dilepas.
+Hewan mana yang melompat dan bertelinga panjang?|Kelinci melompat tinggi saat senang.
+Hewan mana yang menggonggong?|Penciuman anjing jauh lebih baik daripada manusia.
+Hewan mana yang membuat madu?|Lebah membuat madu dari nektar bunga yang manis.
+Hewan mana yang tidak punya kaki?|Ular melata dengan perutnya.
+Hewan mana yang telurnya sering kita makan?|Bayi ayam disebut anak ayam.
+Hewan mana yang suka memanjat dan berayun di pohon?|Banyak monyet memakai ekor untuk menjaga keseimbangan.
+Hewan mana yang oranye dengan belang hitam?|Harimau suka berenang, padahal ia keluarga kucing.
+Apa yang paling membantu anjing menemukan benda?|Hidungnya|Ekornya|Cakarnya|Giginya|Penciuman anjing jauh lebih tajam daripada kita.
+Apa yang membantu kucing meraba jalan dalam gelap?|Kumisnya|Ekornya|Cakarnya|Giginya|Kumis memberi tahu kucing apakah sebuah celah cukup lebar.
+Ulat akan berubah menjadi apa?|Kupu-kupu|Burung|Laba-laba|Katak|Perubahan ini disebut metamorfosis.
+Berapa jumlah kaki laba-laba?|Laba-laba punya 8 kaki. Serangga punya 6 kaki.
+Apa yang paling banyak dimakan panda?|Bambu|Ikan|Madu|Wortel|Panda bisa makan bambu lebih dari 10 jam sehari.
+Di mana penguin tinggal?|Kebanyakan di selatan bumi|Di Kutub Utara|Di atas pohon tinggi|Jauh di dalam gua|Beruang kutub dan penguin liar tidak pernah bertemu karena tinggal di ujung bumi yang berbeda.
+Apa nama anak katak yang masih berenang?|Berudu|Anak bebek|Anak ayam|Ulat|Berudu menumbuhkan kaki dan kehilangan ekornya.
+Burung mana yang tidak bisa terbang?|Penguin tidak bisa terbang, tetapi jago berenang.
+Minuman apa yang kita dapat dari sapi?|Susu|Jus|Teh|Madu|Keju, mentega, dan yogurt bisa dibuat dari susu.
+Apa yang paling banyak dimakan sapi?|Rumput|Daging|Ikan|Telur|Sapi mengunyah makanannya berulang kali.
+Apa isi punuk unta?|Lemak|Air|Pasir|Udara|Lemak itu memberi unta tenaga saat tidak ada makanan.
+Hewan mana yang bangun pada malam hari?|Hewan yang aktif di malam hari disebut hewan nokturnal.
+Berapa jumlah kaki serangga?|Semut, lebah, dan kupu-kupu adalah serangga.
+Ikan bernapas dengan apa?|Insang|Paru-paru|Ekor|Sirip|Insang mengambil oksigen dari air.
+Apa yang ada di kantong kanguru?|Anaknya|Makanannya|Mainannya|Air|Anak kanguru sangat kecil saat baru lahir.
+Apa hewan terbesar di dunia?|Paus biru|Gajah Afrika|Hiu putih|Jerapah|Paus biru bisa lebih panjang dari dua bus.
+Apa hewan darat yang paling cepat?|Cheetah|Singa|Kuda|Kanguru|Cheetah bisa berlari hampir secepat mobil di jalan tol.
+Apa sebutan hewan yang hanya makan tumbuhan?|Herbivora|Karnivora|Omnivora|Serangga|Sapi, kelinci, dan gajah adalah herbivora.
+Apa sebutan hewan yang hanya makan daging?|Karnivora|Herbivora|Omnivora|Mamalia|Singa adalah karnivora bergigi tajam.
+Mana yang termasuk mamalia?|Lumba-lumba menghirup udara dan menyusui anaknya.
+Mana yang termasuk reptil?|Kulit reptil bersisik. Kebanyakan reptil bertelur.
+Mana yang termasuk amfibi?|Amfibi memulai hidup di air dan bisa hidup di darat saat dewasa.
+Singa mana yang punya surai besar?|Singa jantan|Singa betina|Anak singa|Semua singa|Singa hidup dalam kelompok keluarga besar.
+Apa yang menutupi tubuh ikan?|Sisik|Bulu burung|Wol|Rambut|Sisik melindungi ikan seperti baju zirah.
+Bagaimana kelelawar mencari jalan dalam gelap?|Mendengarkan gema|Memakai senter|Mengikuti bintang|Meraba dengan kaki|Kelelawar bersuara lalu mendengarkan pantulannya.
+Berapa jumlah jantung gurita?|Darah gurita juga berwarna biru!
+Apa sebutan hewan yang punya tulang belakang?|Vertebrata|Invertebrata|Serangga|Kerang|Kamu punya tulang belakang, jadi kamu juga vertebrata.
+Hewan mana yang bisa berganti warna?|Bunglon|Ikan mas|Kelinci|Penguin|Bunglon berganti warna untuk menunjukkan perasaan dan mengatur suhu tubuh.
+Apa arti "punah"?|Tidak ada lagi yang hidup|Sangat besar|Tidur sepanjang musim dingin|Hidup di laut|Sebagian besar dinosaurus punah sekitar 66 juta tahun lalu.
+Apa sebutan tidur panjang hewan di musim dingin?|Hibernasi|Migrasi|Liburan|Penyerbukan|Landak kecil di negara dingin berhibernasi sampai musim semi.
+[shapes]
+Mana yang lingkaran?|Lingkaran bentuknya seperti roda.
+Mana yang persegi?|Persegi punya empat sisi yang sama panjang.
+Mana yang segitiga?|Segitiga punya tiga sisi dan tiga sudut.
+Mana yang bintang?|Kita menggambar bintang bersudut, tetapi bintang asli bulat.
+Mana yang hati?|Orang menggambar hati untuk berkata "Aku sayang kamu".
+Mana yang merah?|Stroberi dan tomat berwarna merah.
+Mana yang biru?|Langit cerah di siang hari berwarna biru.
+Mana yang hijau?|Kebanyakan daun berwarna hijau.
+Mana yang kuning?|Pisang menjadi kuning saat matang.
+Mana yang ungu?|Ada anggur yang berwarna ungu.
+Apa warna pisang yang matang?|Pisang berwarna hijau sebelum matang.
+Apa warna katak ini?|Warna hijau membantu katak bersembunyi di antara daun.
+Mana yang bulat seperti bola?|Bentuk bulat bisa menggelinding ke segala arah.
+Apa warna wortel ini?|Ada juga wortel ungu, kuning, atau putih!
+Mana yang hitam?|Langit malam terlihat hitam.
+Berapa jumlah sisi segitiga?|Namanya sudah memberi tahu kita: segi "tiga".
+Berapa jumlah sudut persegi?|Keempat sudutnya sama besar.
+Berapa jumlah sisi pentagon?|"Penta" berarti lima.
+Mana yang persegi panjang?|Kebanyakan pintu berbentuk persegi panjang.
+Mana yang oval?|Oval seperti lingkaran yang ditarik memanjang.
+Merah dicampur kuning menjadi warna apa?|Cobalah dengan cat!
+Biru dicampur kuning menjadi warna apa?|Makin banyak kuning, makin muda hijaunya.
+Merah dicampur biru menjadi warna apa?|Dahulu, ungu adalah warna raja dan ratu.
+Merah dicampur putih menjadi warna apa?|Putih membuat semua warna menjadi lebih muda.
+Apa bentuk sepotong pizza?|Segitiga|Bintang|Persegi|Hati|Jika semua potongan disatukan, jadilah lingkaran.
+Apa bentuk roda?|Lingkaran|Persegi|Segitiga|Bintang|Roda berbentuk lingkaran supaya berputar dengan lancar.
+Apa bentuk telur?|Oval|Persegi|Segitiga|Bintang|Karena bentuknya, telur menggelinding membentuk lingkaran kecil.
+Berapa jumlah sudut lingkaran?|Lingkaran adalah satu garis lengkung tanpa sudut.
+Hitam dicampur putih menjadi warna apa?|Makin banyak putih, makin muda abu-abunya.
+Berapa jumlah sisi persegi panjang?|Ada dua sisi panjang dan dua sisi pendek.
+Berapa jumlah sisi heksagon?|Kotak sarang lebah berbentuk heksagon.
+Berapa jumlah sisi oktagon?|"Okto" berarti delapan.
+Mana yang heksagon?|Hitung sisinya. Heksagon punya enam sisi.
+Apa bentuk 3D bola sepak?|Bola|Kubus|Kerucut|Tabung|Bumi juga hampir berbentuk bola.
+Apa bentuk 3D dadu?|Kubus|Bola|Kerucut|Limas|Kubus punya enam sisi persegi.
+Apa bentuk 3D kaleng makanan?|Tabung|Kubus|Kerucut|Bola|Tabung punya lingkaran di kedua ujungnya.
+Apa bentuk 3D wadah es krim ini?|Kerucut|Kubus|Bola|Tabung|Kerucut punya lingkaran di satu ujung dan titik lancip di ujung lain.
+Berapa jumlah sisi kubus?|Dua sisi dadu yang berhadapan selalu berjumlah 7.
+Berapa jumlah warna pelangi?|Merah, jingga, kuning, hijau, biru, nila, dan ungu.
+Warna apa yang paling atas pada pelangi?|Merah selalu di bagian luar pelangi utama.
+Mana tiga warna primer cat?|Merah, kuning, biru|Hijau, jingga, ungu|Hitam, putih, abu-abu|Merah muda, cokelat, emas|Campuran warna primer menghasilkan banyak warna lain.
+Bentuk mana yang punya satu sisi lengkung dan tanpa sudut?|Garis yang mengelilingi lingkaran disebut keliling.
+Berapa jumlah garis simetri persegi?|Lipat kertas persegi dengan empat cara untuk melihatnya.
+Apa nama jarak melintasi tengah lingkaran?|Diameter|Sudut|Tepi|Busur|Setengah dari diameter disebut jari-jari.
+Apa nama jumlah jarak di sekeliling suatu bentuk?|Keliling|Luas|Volume|Tinggi|Untuk mencari keliling, jumlahkan semua sisinya.
+[space]
+Apa yang bersinar di langit pada siang hari?|Jangan menatap Matahari langsung. Matamu bisa terluka.
+Mana yang bisa kamu lihat pada malam hari?|Bulan tampak terang karena memantulkan cahaya Matahari.
+Astronaut terbang naik apa?|Roket butuh tenaga sangat besar untuk meninggalkan Bumi.
+Apa yang kita pakai saat hujan?|Hujan adalah air yang jatuh dari awan.
+Apa yang turun dari awan?|Hujan|Pasir|Bintang|Daun|Awan terbuat dari titik-titik air yang sangat kecil.
+Mana yang punya banyak warna di langit?|Pelangi muncul saat ada sinar matahari dan hujan bersamaan.
+Di mana kita tinggal?|Planet kita bernama Bumi.
+Mana yang putih dan sangat dingin?|Setiap boneka salju dimulai dari satu bola salju.
+Apa yang membantu kita melihat benda jauh di antariksa?|Teleskop membuat benda jauh tampak lebih besar.
+Matahari panas atau dingin?|Sangat panas|Sangat dingin|Agak dingin|Hangat saja|Matahari sangat panas sampai bercahaya.
+Apa yang berkelip di langit malam?|Bintang sangat besar. Tampak kecil karena letaknya jauh.
+Apa bentuk Bulan purnama?|Bulat|Persegi|Tipis seperti kertas|Lancip|Bulan bulat seperti bola.
+Siapa yang pergi ke luar angkasa?|Astronaut melayang-layang di dalam pesawat antariksa.
+Kapan Matahari terbit?|Pada pagi hari|Pada tengah malam|Pada waktu tidur|Setelah makan malam|Matahari terbit di sebelah timur.
+Apa yang mendorong layang-layang ke langit?|Angin|Bulan|Hujan|Bintang|Angin adalah udara yang bergerak.
+Di planet mana kita tinggal?|Bumi|Mars|Venus|Saturnus|Sebagian besar Bumi tertutup air.
+Planet mana yang disebut Planet Merah?|Mars|Bumi|Neptunus|Saturnus|Mars merah karena tanahnya mengandung karat.
+Planet mana yang terkenal dengan cincin besarnya?|Saturnus|Mars|Merkurius|Bumi|Cincin Saturnus terbuat dari es dan batu.
+Matahari sebenarnya apa?|Bintang|Planet|Bulan|Awan|Matahari adalah bintang yang paling dekat dengan kita.
+Apa yang mengelilingi Bumi?|Bulan|Matahari|Mars|Saturnus|Bulan perlu sekitar satu bulan untuk mengelilingi Bumi.
+Berapa jumlah planet di Tata Surya?|Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, dan Neptunus.
+Apa yang dipakai astronaut di luar angkasa?|Baju antariksa|Jas hujan|Piyama|Baju renang|Baju antariksa memberi udara dan melindungi astronaut.
+Apa sebutan air yang membeku?|Es|Uap|Pasir|Kaca|Air membeku pada 0 derajat Celsius.
+Apa yang menyebabkan siang dan malam?|Bumi berputar|Matahari dimatikan|Bulan berputar|Awan bergerak|Bumi berputar satu kali setiap hari.
+Apa yang sering terdengar setelah kilat?|Guntur|Musik|Lonceng|Burung|Cahaya lebih cepat dari suara, jadi kita melihat kilat dulu.
+Apa itu tornado?|Angin yang berputar cepat|Ombak besar|Batu panas|Sejenis salju|Tornado tampak seperti corong yang berputar.
+Apa nama batu cair panas dari gunung berapi?|Lava|Lumpur|Madu|Pasir|Lava mendingin dan menjadi batu yang keras.
+Mengapa benda jatuh saat dilepas?|Gravitasi|Sihir|Angin|Cahaya|Gravitasi menarik semua benda ke tanah.
+Mana yang paling panas?|Matahari menghangatkan seluruh planet kita.
+Apa nama kumpulan bintang yang membentuk gambar?|Rasi bintang|Pelangi|Planet|Komet|Dahulu, pelaut memakai rasi bintang untuk mencari arah.
+Apa planet terbesar di Tata Surya?|Jupiter|Bumi|Mars|Saturnus|Lebih dari 1.000 Bumi bisa muat di dalam Jupiter.
+Planet mana yang paling dekat dengan Matahari?|Merkurius|Venus|Bumi|Mars|Merkurius mengelilingi Matahari hanya dalam 88 hari.
+Apa planet yang paling panas?|Venus|Merkurius|Mars|Jupiter|Awan tebal memerangkap panas di Venus.
+Berapa lama Bumi mengelilingi Matahari?|Satu tahun|Satu hari|Satu bulan|Satu minggu|Setiap ulang tahun berarti kamu sudah mengelilingi Matahari sekali lagi.
+Apa nama galaksi kita?|Bima Sakti|Bintang Besar|Andromeda|Tata Surya|Bima Sakti punya lebih dari 100 miliar bintang.
+Siapa orang pertama yang berjalan di Bulan?|Neil Armstrong|Yuri Gagarin|Albert Einstein|Isaac Newton|Ia menginjak Bulan pada Juli 1969.
+Siapa orang pertama yang pergi ke luar angkasa?|Yuri Gagarin|Neil Armstrong|Marie Curie|Galileo Galilei|Ia terbang mengelilingi Bumi pada tahun 1961.
+Komet terbuat dari apa?|Es, debu, dan batu|Api dan kayu|Logam saja|Awan dan hujan|Di dekat Matahari, komet menghangat dan memiliki ekor bercahaya.
+Apa sebutan ilmuwan yang mempelajari bintang?|Astronom|Dokter gigi|Ahli botani|Koki|Astronom memakai teleskop raksasa di puncak gunung.
+Mengapa kita tidak bisa mendengar suara di luar angkasa?|Tidak ada udara|Terlalu gelap|Terlalu dingin|Bintang terlalu berisik|Suara perlu udara atau air untuk merambat.
+Apa namanya saat Bulan menutupi Matahari?|Gerhana matahari|Matahari terbenam|Bulan purnama|Pelangi|Pakailah kacamata gerhana khusus untuk melihatnya.
+Apa nama proses air berubah menjadi gas?|Penguapan|Pembekuan|Pelelehan|Hujan|Genangan air hilang karena airnya menguap.
+Gas apa yang kita hirup agar tetap hidup?|Oksigen|Helium|Karbon dioksida|Hidrogen|Tumbuhan dan makhluk laut kecil menghasilkan oksigen.
+Planet mana yang berputar miring?|Uranus|Bumi|Mars|Venus|Ilmuwan menduga sesuatu yang besar pernah menabrak Uranus.
+Berapa lama cahaya Matahari sampai ke Bumi?|8 menit|1 detik|1 hari|1 tahun|Cahaya adalah hal tercepat yang kita ketahui.
+[body]
+Kita melihat dengan apa?|Kamu berkedip ribuan kali setiap hari.
+Kita mendengar dengan apa?|Telinga juga membantu menjaga keseimbangan.
+Kita mencium bau dengan apa?|Hidung juga membantu kamu merasakan makanan.
+Kita mengecap rasa dengan apa?|Lidah punya ribuan kuncup pengecap.
+Apa yang kita pakai di kaki?|Kaus kaki membuat kaki hangat dan kering.
+Apa yang kita pakai untuk membersihkan gigi?|Sikat gigi dua kali sehari selama dua menit.
+Apa yang kita pakai untuk mencuci tangan?|Cuci tangan paling sedikit 20 detik.
+Di mana kita tidur?|Tubuh tumbuh dan menjadi kuat saat kita tidur.
+Berapa jumlah jari di satu tangan?|Jempol dihitung sebagai salah satu dari lima.
+Berapa jumlah mata kebanyakan orang?|Dua mata membantu kita tahu jarak suatu benda.
+Kita menendang bola dengan apa?|Menendang bola adalah olahraga yang baik.
+Kita menggigit makanan dengan apa?|Anak-anak punya sekitar 20 gigi susu.
+Apa yang membantu kita melihat lebih jelas?|Kacamata membantu mata melihat dengan jelas.
+Wajah mana yang senang?|Senyuman bisa membuat orang lain ikut tersenyum.
+Wajah mana yang sedih?|Tidak apa-apa merasa sedih. Bercerita kepada seseorang bisa membantu.
+Apa tugas jantung?|Memompa darah|Membantu melihat|Mencerna makanan|Menumbuhkan rambut|Jantung berdetak sekitar 100.000 kali sehari.
+Kita bernapas dengan apa?|Saat menarik napas, paru-paru mengembang seperti balon.
+Kita berpikir dengan apa?|Otak tetap bekerja walaupun kamu tidur.
+Apa yang menopang tubuh kita?|Rangka|Rambut|Kulit|Darah|Tanpa tulang, tubuh kita lembek seperti agar-agar.
+Berapa indra yang biasa kita pelajari?|Melihat, mendengar, mencium, mengecap, dan meraba.
+Ke mana makanan pergi setelah ditelan?|Lambung|Paru-paru|Otak|Jantung|Lambung mencampur dan melumatkan makanan.
+Bagian tengah kaki yang bisa ditekuk adalah?|Lutut|Siku|Pergelangan tangan|Leher|Lutut bekerja seperti engsel pintu.
+Bagian tengah lengan yang bisa ditekuk adalah?|Siku|Lutut|Pergelangan kaki|Pinggul|Kebanyakan orang tidak bisa menjilat sikunya sendiri!
+Apa yang harus dilakukan sebelum makan?|Mencuci tangan|Tidur siang|Menyisir rambut|Memakai topi|Mencuci tangan menghilangkan kuman yang bisa membuat sakit.
+Apa yang menutupi seluruh bagian luar tubuh?|Kulit|Tulang|Gigi|Otot|Kulit adalah organ terbesar di tubuh kita.
+Apa yang harus dilakukan saat bersin?|Tutup hidung dan mulut|Tutup telinga|Melompat-lompat|Menahan napas|Bersinlah ke tisu atau siku bagian dalam.
+Berapa jumlah jari kaki kebanyakan orang?|Jari kaki membantu kamu seimbang saat berjalan.
+Apa yang terjadi pada gigi susu?|Tanggal dan diganti gigi baru|Menjadi tulang|Bertahan selamanya|Mengecil|Kebanyakan anak kehilangan gigi pertamanya sekitar umur enam tahun.
+Apa minuman terbaik saat haus?|Air putih|Minuman bersoda|Kopi|Milkshake|Lebih dari separuh tubuh kita adalah air.
+Apa yang melindungi kepala saat bersepeda?|Helm|Syal|Mahkota|Pita|Selalu pasang tali helmmu.
+Berapa jumlah tulang orang dewasa?|Bayi punya lebih banyak tulang. Sebagian menyatu saat tumbuh besar.
+Apa organ dalam yang paling besar?|Hati|Jantung|Lambung|Otak|Hati membantu membersihkan darah.
+Apa yang membawa oksigen ke seluruh tubuh?|Darah|Rambut|Tulang|Kulit|Sel darah merah mengambil oksigen di paru-paru.
+Di mana tulang terkecil di tubuh?|Di dalam telinga|Di jari kaki|Di jari tangan|Di dalam hidung|Tulang ini lebih kecil dari sebutir beras.
+Apa tugas otot?|Membantu bergerak|Membantu mendengar|Membuat darah|Mencerna makanan|Kamu memakai banyak otot hanya untuk tersenyum.
+Apa nama tulang yang melindungi otak?|Tengkorak|Tulang rusuk|Tulang belakang|Tulang pinggul|Tengkorak seperti helm alami.
+Tulang mana yang melindungi jantung dan paru-paru?|Tulang rusuk|Tulang jari|Tulang lutut|Tulang jari kaki|Kebanyakan orang punya 12 pasang tulang rusuk.
+Apa nama lingkaran hitam di mata?|Pupil|Lensa|Iris|Bulu mata|Pupil membesar dalam gelap agar lebih banyak cahaya masuk.
+Apa nama bagian mata yang berwarna?|Iris|Pupil|Kelopak mata|Air mata|Setiap orang punya pola iris sendiri.
+Apa akibat terlalu banyak gula pada gigi?|Gigi berlubang|Gigi memanjang|Gigi makin kuat|Gigi jadi biru|Gula memberi makan bakteri yang merusak gigi.
+Vitamin apa yang dibuat kulit di bawah sinar matahari?|Vitamin D|Vitamin A|Vitamin C|Vitamin K|Vitamin D membantu menguatkan tulang.
+Apa yang dilakukan tubuh untuk mendinginkan diri?|Berkeringat|Menggigil|Bersin|Menguap|Saat keringat mengering, panas keluar dari kulit.
+Apa yang membawa pesan dari otak ke tubuh?|Saraf|Pembuluh darah|Gigi|Kuku|Ada pesan saraf yang lebih cepat dari mobil balap.
+Apa yang dihasilkan ginjal?|Air kencing|Darah|Air mata|Air liur|Ginjal membuang sisa dan kelebihan air dari darah.
+Berapa suhu tubuh yang normal?|Sekitar 37 °C|Sekitar 20 °C|Sekitar 50 °C|Sekitar 100 °C|Suhu yang lebih tinggi disebut demam.
+[food]
+Mana yang buah?|Pisang tumbuh dalam tandan besar.
+Mana yang wortel?|Bagian wortel yang kita makan tumbuh di dalam tanah.
+Makanan mana yang berasal dari ayam betina?|Ada ayam yang bertelur hampir setiap hari.
+Mana yang sangat dingin?|Es krim meleleh saat panas.
+Mana yang kuning dan asam?|Lemon bisa membuat wajahmu meringis!
+Apa yang suka dimakan kelinci?|Kelinci kebanyakan makan rumput dan daun.
+Mana yang apel?|Apel mengapung di air.
+Mana yang hijau seperti pohon kecil?|Brokoli sebenarnya kumpulan kuncup bunga.
+Mana yang kita makan dengan sendok?|Sendok cocok untuk makanan berkuah.
+Mana yang pizza?|Pizza berasal dari Italia.
+Mana yang minuman?|Susu baik untuk tulang dan gigi.
+Buah mana yang punya biji kecil di luar?|Satu stroberi punya sekitar 200 biji.
+Mana yang hijau di luar dan merah di dalam?|Semangka sebagian besar berisi air.
+Mana yang untuk ulang tahun?|Orang meniup lilin dan mengucapkan harapan.
+Buah mana yang punya daun runcing di atasnya?|Nanas tumbuh dekat tanah, bukan di pohon.
+Di mana apel tumbuh?|Di pohon|Di dalam tanah|Di laut|Di tanaman rambat|Ada ribuan jenis apel.
+Di mana kentang tumbuh?|Di dalam tanah|Di pohon|Di laut|Di semak|Kentang goreng dibuat dari kentang.
+Roti dibuat dari apa?|Tepung|Susu|Beras|Gula|Tepung dibuat dengan menggiling biji-bijian seperti gandum.
+Keju dibuat dari apa?|Susu|Telur|Tepung|Madu|Keju bisa dibuat dari susu sapi, kambing, atau domba.
+Kentang goreng dibuat dari apa?|Umbi kentang|Wortel|Roti|Keju|Orang di seluruh dunia suka kentang goreng.
+Makanan apa yang dibuat lebah?|Madu|Selai|Gula|Mentega|Lebah mengunjungi banyak bunga untuk membuat sesendok madu.
+Apa nama makan pertama dalam sehari?|Sarapan|Makan siang|Makan malam|Camilan sore|Sarapan memberi tenaga untuk memulai hari.
+Kismis dibuat dari apa?|Anggur kering|Plum kering|Apel kering|Ceri kering|Anggur dijemur sampai menjadi kismis.
+Sayur mana yang membuat kita menangis saat dipotong?|Bawang mengeluarkan gas yang membuat mata perih.
+Mana yang sayur?|Makan buah dan sayur aneka warna baik untukmu.
+Berondong jagung dibuat dari apa?|Jagung|Beras|Kentang|Roti|Air di dalam jagung menjadi uap lalu jagung meletup.
+Cokelat dibuat dari apa?|Biji kakao|Biji kopi|Anggur|Roti cokelat|Biji kakao tumbuh di dalam buah besar di pohon.
+Makanan mana yang baik untuk tulang kuat?|Susu dan keju|Permen|Keripik|Minuman bersoda|Susu dan keju mengandung kalsium untuk tulang.
+Biji-bijian apa yang dipakai untuk membuat sushi?|Beras|Jagung|Oat|Gandum|Sushi berasal dari Jepang.
+Apa sebutan orang yang memasak di restoran?|Koki|Pilot|Dokter gigi|Petani|Banyak koki memakai topi putih yang tinggi.
+Sushi berasal dari negara mana?|Jepang|Italia|Meksiko|Prancis|Nasi sushi dicampur sedikit cuka.
+Pizza berasal dari negara mana?|Italia|India|Jepang|Brasil|Kota Napoli terkenal dengan pizzanya.
+Taco berasal dari negara mana?|Meksiko|Tiongkok|Mesir|Spanyol|Taco dibuat dengan roti pipih yang disebut tortilla.
+Jeruk terkenal dengan vitamin apa?|Vitamin C|Vitamin D|Vitamin K|Vitamin B12|Vitamin C membantu luka sembuh.
+Mana yang sebenarnya buah?|Buah tumbuh dari bunga dan berisi biji.
+Bagian wortel mana yang biasa kita makan?|Akar|Daun|Bunga|Biji|Lobak dan bit juga termasuk akar.
+Tumbuhan memakai apa untuk membuat makanannya?|Cahaya, air, dan udara|Tanah saja|Gula dan susu|Cahaya bulan|Proses ini disebut fotosintesis.
+Makanan mana yang proteinnya paling banyak?|Protein membantu tubuh tumbuh dan memperbaiki diri.
+Apa yang membuat adonan roti mengembang?|Ragi|Garam|Air|Mentega|Ragi itu hidup! Ragi membuat gelembung gas kecil di adonan.
+Tahu dibuat dari apa?|Kedelai|Kentang|Beras|Telur|Orang Tiongkok sudah makan tahu sekitar 2.000 tahun.
+Makanan pedas mana yang mengandung kapsaisin?|Burung tidak bisa merasakan pedasnya cabai.
+Orang vegetarian tidak makan apa?|Daging|Buah|Roti|Nasi|Banyak vegetarian tetap makan telur dan minum susu.
+Gula bisa dibuat dari tanaman apa?|Tebu|Bambu|Pisang|Bayam|Gula juga bisa dibuat dari bit gula.
+Apa sebutan makanan yang ditanam tanpa bahan kimia buatan?|Organik|Beku|Instan|Kalengan|Petani organik memakai cara alami untuk menyuburkan tanah.
+Mengapa susu disimpan di kulkas?|Dingin memperlambat kuman|Rasanya lebih manis|Menjadi lebih kental|Berubah menjadi keju|Kuman berkembang cepat di makanan hangat.
+[ui]
+name=Bahasa Indonesia
+title1=Taman Kuis
+title2=Pebble
+tagline=Jawab soal. Tanam bunga. Kumpulkan stiker!
+play=Main
+stickers=Stiker
+settings=Pengaturan
+leave.q=Mau keluar dari taman?
+leave.note=Pebble akan menunggumu di sini.
+stay=Tetap di sini
+leave=Keluar
+pick=Pilih paket benih
+animals=Hewan
+shapes=Warna & Bentuk
+count=Berhitung
+sums=Matematika
+space=Antariksa & Langit
+body=Tubuhku
+food=Makanan
+words=Bahasa Inggris
+choose={0}: pilih level
+lv1=Benih
+lv2=Tunas
+lv3=Bunga
+ages=Umur {0} sampai {1}
+praise=Ya! Bagus sekali!|Hebat!|Betul!|Keren!|Tepat sekali!|Pintar!
+kind=Usaha yang bagus!|Hampir betul!|Belum tepat!
+answer=Jawabannya adalah {0}.
+next=Lanjut
+finish=Selesai
+of={0} / {1}
+score=Skor {0}
+row={0} berturut-turut
+timeup=Waktu habis!
+stop.q=Berhenti dari kuis ini?
+stop.note=Bunga dari babak ini tidak akan disimpan.
+keep=Lanjut main
+stop=Berhenti
+msg4=Sempurna! Semua bunga mekar!
+msg3=Taman yang luar biasa!
+msg2=Taman yang indah!
+msg1=Tamanmu sedang tumbuh!
+msg0=Semua tukang kebun mulai dari kecil!
+right={0} dari {1} betul
+run=Berturut-turut {0}
+best.new=Skor terbaik baru!
+best=Skor terbaik {0}
+again=Lagi
+try=Coba level {0}
+more=Paket benih lain
+won=Kamu dapat stiker baru!
+hooray=Hore!
+mystickers=Stikerku
+need1=1 bintang lagi untuk stiker berikutnya
+need={0} bintang lagi untuk stiker berikutnya
+all=Kamu sudah mengumpulkan semuanya! Hebat!
+music=Musik
+sounds=Efek suara
+read=Bacakan soal
+timer=Batas waktu
+full=Layar penuh
+note.voice=Tidak ada suara untuk bahasa ini
+note.timer={0} detik setiap soal
+note.full=Atau tekan F11
+startover=Mulai dari awal
+about=Tentang game
+language=Bahasa
+choose.lang=Pilih bahasa
+grown=Untuk orang dewasa
+ask=Minta orang dewasa menjawab dulu.
+wrongsum=Belum benar. Ini soal yang baru.
+whatis=Berapa {0}?
+cancel=Batal
+erase.q=Hapus semua kemajuan?
+erase.note=Semua bintang, skor, dan stiker akan hilang selamanya.
+keepthem=Simpan
+erase=Hapus
+about1=Untuk orang tua: tidak ada iklan, tautan, atau pembelian. Game ini tidak memakai internet. Bintang dan pengaturan hanya disimpan di komputer ini.
+about2=Keyboard: 1 sampai 4 untuk menjawab, H untuk bantuan, R untuk mendengar lagi, Enter untuk lanjut, Esc untuk kembali.
+close=Tutup
+say=tambah|kurang|kali|bagi|sama dengan|berapa
+things=apel|kepik|stroberi|bintang|ikan|bebek|balon|kue kering
+n.count=Ada berapa {0} yang kamu lihat?
+n.countF=Sentuh satu per satu sambil menghitung. Jawabannya {0}.
+n.after=Angka berapa setelah {0}?
+n.afterF=Satu lebih dari {0} adalah {1}.
+n.before=Angka berapa sebelum {0}?
+n.beforeF=Hitung mundur satu dari {0} untuk mendapat {1}.
+n.between=Angka berapa di antara {0} dan {1}?
+n.big=Angka mana yang paling besar?
+n.small=Angka mana yang paling kecil?
+n.bigF=Lihat puluhan dulu, lalu satuan. Yang paling besar adalah {0}.
+n.smallF=Lihat puluhan dulu, lalu satuan. Yang paling kecil adalah {0}.
+n.next=Berapa angka berikutnya?
+n.nextF=Angkanya bertambah {0} setiap kali.
+n.tens=Berapa puluhan dalam {0}?
+n.ones=Berapa satuan dalam {0}?
+n.placeF={0} adalah {1} puluhan dan {2} satuan.
+n.even=Angka mana yang genap?
+n.odd=Angka mana yang ganjil?
+n.evenF=Angka genap berakhir dengan 0, 2, 4, 6, atau 8.
+n.oddF=Angka ganjil berakhir dengan 1, 3, 5, 7, atau 9.
+s.add=Mulai dari {0} dan hitung maju {1} lagi. {2}.
+s.sub=Mulai dari {0} dan hitung mundur {1}. {2}.
+s.swap={0}. Kamu juga bisa menghitung {1}.
+s.check=Periksa dengan menambah: {0}.
+s.miss=Kurangi {1} dengan {0} dan hasilnya {2}.
+s.mul={0} kelompok berisi {1} menjadi {2}.
+s.div={0}, jadi {1}.
+s.two=Jumlahkan puluhan, jumlahkan satuan, lalu gabungkan.
+g.work=Menerjemahkan dengan Google Translate
+g.fail=Google Translate tidak bisa dihubungi. Periksa internetmu.
+g.saved=Terjemahan bawaan game akan dipakai.
+about1g=Untuk orang tua: tidak ada iklan, tautan, atau pembelian. Internet hanya dipakai untuk mengambil terjemahan. Bintang dan pengaturan hanya disimpan di komputer ini.

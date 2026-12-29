@@ -1,0 +1,46 @@
+# level|question|picture (or -)|right answer|wrong|wrong|wrong|fun fact
+1|Haiwan manakah yang berbunyi "moo"?|-|:cow-face|:duck|:cat-face|:pig-face|Lembu melenguh untuk bercakap dengan kawan-kawannya.
+1|Haiwan manakah yang boleh terbang?|-|:owl|:turtle|:pig|:rabbit|Bulu burung hantu sangat lembut, jadi ia terbang dengan senyap.
+1|Haiwan manakah yang hidup di laut?|-|:octopus|:lion|:horse|:chicken|Sotong kurita ada lapan lengan dan tiga jantung!
+1|Haiwan manakah yang berleher sangat panjang?|-|:giraffe|:hedgehog|:frog|:pig|Zirafah ialah haiwan darat yang paling tinggi.
+1|Haiwan manakah yang ada belalai?|-|:elephant|:tiger|:zebra|:monkey|Gajah guna belalai untuk minum, menghidu dan mengambil barang.
+1|Haiwan manakah yang berbelang hitam putih?|-|:zebra|:giraffe|:camel|:elephant|Setiap kuda belang ada corak belang yang tersendiri.
+1|Haiwan manakah yang berbunyi "kuek"?|-|:duck|:dog-face|:frog|:horse|Itik suka berenang di kolam.
+1|Haiwan manakah yang membawa cangkerang di belakangnya?|-|:turtle|:rabbit|:fox|:owl|Cangkerang ialah sebahagian daripada badan kura-kura. Ia tidak boleh ditanggalkan.
+1|Haiwan manakah yang melompat dan bertelinga panjang?|-|:rabbit|:snake|:elephant|:penguin|Arnab melompat tinggi apabila gembira.
+1|Haiwan manakah yang menyalak?|-|:dog-face|:cow-face|:chicken|:monkey-face|Anjing boleh menghidu jauh lebih baik daripada manusia.
+1|Haiwan manakah yang membuat madu?|-|:honeybee|:butterfly|:ant|:lady-beetle|Lebah membuat madu daripada nektar bunga yang manis.
+1|Haiwan manakah yang tiada kaki?|-|:snake|:dog-face|:frog|:cat-face|Ular menjalar menggunakan perutnya.
+1|Haiwan manakah yang bertelur untuk kita makan?|-|:chicken|:cow|:pig|:horse|Bayi ayam dipanggil anak ayam.
+1|Haiwan manakah yang suka memanjat dan berayun di pokok?|-|:monkey|:cow|:penguin|:fish|Banyak monyet guna ekor untuk mengimbangkan badan.
+1|Haiwan manakah yang berwarna jingga dan berbelang hitam?|-|:tiger|:lion|:elephant|:panda|Harimau suka berenang, walaupun ia keluarga kucing.
+2|Apakah yang paling banyak membantu anjing mencari barang?|:dog-face|Hidungnya|Ekornya|Kukunya|Giginya|Deria bau anjing jauh lebih tajam daripada kita.
+2|Apakah yang membantu kucing meraba jalan dalam gelap?|:cat-face|Misainya|Ekornya|Kukunya|Giginya|Misai memberitahu kucing sama ada sesuatu ruang cukup lebar.
+2|Ulat beluncas akan bertukar menjadi apa?|:bug|Rama-rama|Burung|Labah-labah|Katak|Perubahan ini dipanggil metamorfosis.
+2|Berapakah bilangan kaki labah-labah?|:spider|8|6|4|10|Labah-labah ada 8 kaki. Serangga ada 6 kaki.
+2|Apakah yang paling banyak dimakan oleh panda?|:panda|Buluh|Ikan|Madu|Lobak merah|Panda boleh makan buluh lebih daripada 10 jam sehari.
+2|Di manakah penguin tinggal?|:penguin|Kebanyakannya di selatan dunia|Di Kutub Utara|Di atas pokok tinggi|Jauh di dalam gua|Beruang kutub dan penguin liar tidak pernah berjumpa kerana tinggal di hujung dunia yang berlainan.
+2|Apakah nama anak katak yang masih berenang?|:frog|Berudu|Anak itik|Anak ayam|Ulat|Berudu akan tumbuh kaki dan hilang ekornya.
+2|Burung manakah yang tidak boleh terbang?|-|:penguin|:owl|:duck|:eagle|Penguin tidak boleh terbang, tetapi pandai berenang.
+2|Apakah minuman yang kita dapat daripada lembu?|:cow|Susu|Jus|Teh|Madu|Keju, mentega dan yogurt boleh dibuat daripada susu.
+2|Apakah yang paling banyak dimakan oleh lembu?|:cow|Rumput|Daging|Ikan|Telur|Lembu mengunyah makanannya berulang kali.
+2|Apakah isi bonggol unta?|:camel|Lemak|Air|Pasir|Udara|Lemak itu memberi unta tenaga apabila tiada makanan.
+2|Haiwan manakah yang berjaga pada waktu malam?|-|:owl|:chicken|:butterfly|:rooster|Haiwan yang aktif pada waktu malam dipanggil haiwan nokturnal.
+2|Berapakah bilangan kaki serangga?|:ant|6|8|4|2|Semut, lebah dan rama-rama ialah serangga.
+2|Ikan bernafas menggunakan apa?|:fish|Insang|Paru-paru|Ekor|Sirip|Insang mengambil oksigen daripada air.
+2|Apakah yang ada di dalam kantung kanggaru?|:kangaroo|Anaknya|Makanannya|Mainannya|Air|Anak kanggaru sangat kecil semasa dilahirkan.
+3|Apakah haiwan terbesar di dunia?|:whale|Paus biru|Gajah Afrika|Jerung putih|Zirafah|Paus biru boleh lebih panjang daripada dua buah bas.
+3|Apakah haiwan darat yang paling laju?|-|Cheetah|Singa|Kuda|Kanggaru|Cheetah boleh berlari hampir selaju kereta di lebuh raya.
+3|Apakah nama haiwan yang makan tumbuhan sahaja?|:cow|Herbivor|Karnivor|Omnivor|Serangga|Lembu, arnab dan gajah ialah herbivor.
+3|Apakah nama haiwan yang makan daging sahaja?|:lion|Karnivor|Herbivor|Omnivor|Mamalia|Singa ialah karnivor yang bergigi tajam.
+3|Yang manakah mamalia?|-|:dolphin|:shark|:fish|:octopus|Ikan lumba-lumba bernafas dengan udara dan menyusukan anaknya.
+3|Yang manakah reptilia?|-|:crocodile|:frog|:dolphin|:penguin|Reptilia berkulit sisik. Kebanyakannya bertelur.
+3|Yang manakah amfibia?|-|:frog|:snake|:turtle|:fish|Amfibia bermula hidup di air dan boleh hidup di darat apabila dewasa.
+3|Singa manakah yang ada surai besar?|:lion|Singa jantan|Singa betina|Anak singa|Semua singa|Singa hidup dalam kumpulan keluarga yang besar.
+3|Apakah yang menutupi badan ikan?|:tropical-fish|Sisik|Bulu pelepah|Bulu biri-biri|Rambut|Sisik melindungi ikan seperti baju besi.
+3|Bagaimanakah kelawar mencari jalan dalam gelap?|:bat|Mendengar gema|Guna lampu suluh|Mengikut bintang|Meraba dengan kaki|Kelawar berbunyi dan mendengar bunyi itu melantun kembali.
+3|Berapakah bilangan jantung sotong kurita?|:octopus|3|1|2|8|Darah sotong kurita juga berwarna biru!
+3|Apakah nama haiwan yang ada tulang belakang?|:t-rex|Vertebrata|Invertebrata|Serangga|Kerang|Kamu ada tulang belakang, jadi kamu juga vertebrata.
+3|Haiwan manakah yang boleh bertukar warna?|-|Sesumpah|Ikan emas|Arnab|Penguin|Sesumpah bertukar warna untuk menunjukkan perasaan dan mengawal suhu badan.
+3|Apakah maksud "pupus"?|:sauropod|Tiada lagi yang hidup|Sangat besar|Tidur sepanjang musim sejuk|Hidup di laut|Kebanyakan dinosaur pupus kira-kira 66 juta tahun dahulu.
+3|Apakah nama tidur panjang haiwan pada musim sejuk?|:hedgehog|Hibernasi|Migrasi|Percutian|Pendebungaan|Landak kecil di negara sejuk berhibernasi hingga musim bunga.

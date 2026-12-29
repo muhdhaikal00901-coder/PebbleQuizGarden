@@ -1,0 +1,46 @@
+# level|question|picture (or -)|right answer|wrong|wrong|wrong|fun fact
+1|Mana yang buah?|-|:banana|:bread|:cheese-wedge|:egg|Pisang tumbuh dalam tandan besar.
+1|Mana yang wortel?|-|:carrot|:tomato|:broccoli|:cucumber|Bagian wortel yang kita makan tumbuh di dalam tanah.
+1|Makanan mana yang berasal dari ayam betina?|:chicken|:egg|:bread|:red-apple|:cheese-wedge|Ada ayam yang bertelur hampir setiap hari.
+1|Mana yang sangat dingin?|-|:ice-cream|:pizza|:steaming-bowl|:hot-beverage|Es krim meleleh saat panas.
+1|Mana yang kuning dan asam?|-|:lemon|:grapes|:strawberry|:watermelon|Lemon bisa membuat wajahmu meringis!
+1|Apa yang suka dimakan kelinci?|:rabbit|:leafy-green|:pizza|:doughnut|:cheese-wedge|Kelinci kebanyakan makan rumput dan daun.
+1|Mana yang apel?|-|:red-apple|:pineapple|:cherries|:grapes|Apel mengapung di air.
+1|Mana yang hijau seperti pohon kecil?|-|:broccoli|:carrot|:tomato|:banana|Brokoli sebenarnya kumpulan kuncup bunga.
+1|Mana yang kita makan dengan sendok?|-|:bowl-with-spoon|:sandwich|:red-apple|:cookie|Sendok cocok untuk makanan berkuah.
+1|Mana yang pizza?|-|:pizza|:hamburger|:taco|:sandwich|Pizza berasal dari Italia.
+1|Mana yang minuman?|-|:glass-of-milk|:bread|:carrot|:cheese-wedge|Susu baik untuk tulang dan gigi.
+1|Buah mana yang punya biji kecil di luar?|-|:strawberry|:red-apple|:watermelon|:cherries|Satu stroberi punya sekitar 200 biji.
+1|Mana yang hijau di luar dan merah di dalam?|-|:watermelon|:banana|:carrot|:lemon|Semangka sebagian besar berisi air.
+1|Mana yang untuk ulang tahun?|-|:birthday-cake|:broccoli|:onion|:potato|Orang meniup lilin dan mengucapkan harapan.
+1|Buah mana yang punya daun runcing di atasnya?|-|:pineapple|:red-apple|:grapes|:peach|Nanas tumbuh dekat tanah, bukan di pohon.
+2|Di mana apel tumbuh?|:red-apple|Di pohon|Di dalam tanah|Di laut|Di tanaman rambat|Ada ribuan jenis apel.
+2|Di mana kentang tumbuh?|:potato|Di dalam tanah|Di pohon|Di laut|Di semak|Kentang goreng dibuat dari kentang.
+2|Roti dibuat dari apa?|:bread|Tepung|Susu|Beras|Gula|Tepung dibuat dengan menggiling biji-bijian seperti gandum.
+2|Keju dibuat dari apa?|:cheese-wedge|Susu|Telur|Tepung|Madu|Keju bisa dibuat dari susu sapi, kambing, atau domba.
+2|Kentang goreng dibuat dari apa?|:french-fries|Umbi kentang|Wortel|Roti|Keju|Orang di seluruh dunia suka kentang goreng.
+2|Makanan apa yang dibuat lebah?|:honeybee|Madu|Selai|Gula|Mentega|Lebah mengunjungi banyak bunga untuk membuat sesendok madu.
+2|Apa nama makan pertama dalam sehari?|:sunrise|Sarapan|Makan siang|Makan malam|Camilan sore|Sarapan memberi tenaga untuk memulai hari.
+2|Kismis dibuat dari apa?|:grapes|Anggur kering|Plum kering|Apel kering|Ceri kering|Anggur dijemur sampai menjadi kismis.
+2|Sayur mana yang membuat kita menangis saat dipotong?|-|:onion|:carrot|:potato|:cucumber|Bawang mengeluarkan gas yang membuat mata perih.
+2|Mana yang sayur?|-|:carrot|:strawberry|:banana|:cherries|Makan buah dan sayur aneka warna baik untukmu.
+2|Berondong jagung dibuat dari apa?|:popcorn|Jagung|Beras|Kentang|Roti|Air di dalam jagung menjadi uap lalu jagung meletup.
+2|Cokelat dibuat dari apa?|:chocolate-bar|Biji kakao|Biji kopi|Anggur|Roti cokelat|Biji kakao tumbuh di dalam buah besar di pohon.
+2|Makanan mana yang baik untuk tulang kuat?|:bone|Susu dan keju|Permen|Keripik|Minuman bersoda|Susu dan keju mengandung kalsium untuk tulang.
+2|Biji-bijian apa yang dipakai untuk membuat sushi?|:sushi|Beras|Jagung|Oat|Gandum|Sushi berasal dari Jepang.
+2|Apa sebutan orang yang memasak di restoran?|:cook|Koki|Pilot|Dokter gigi|Petani|Banyak koki memakai topi putih yang tinggi.
+3|Sushi berasal dari negara mana?|:sushi|Jepang|Italia|Meksiko|Prancis|Nasi sushi dicampur sedikit cuka.
+3|Pizza berasal dari negara mana?|:pizza|Italia|India|Jepang|Brasil|Kota Napoli terkenal dengan pizzanya.
+3|Taco berasal dari negara mana?|:taco|Meksiko|Tiongkok|Mesir|Spanyol|Taco dibuat dengan roti pipih yang disebut tortilla.
+3|Jeruk terkenal dengan vitamin apa?|:tangerine|Vitamin C|Vitamin D|Vitamin K|Vitamin B12|Vitamin C membantu luka sembuh.
+3|Mana yang sebenarnya buah?|-|:tomato|:carrot|:potato|:onion|Buah tumbuh dari bunga dan berisi biji.
+3|Bagian wortel mana yang biasa kita makan?|:carrot|Akar|Daun|Bunga|Biji|Lobak dan bit juga termasuk akar.
+3|Tumbuhan memakai apa untuk membuat makanannya?|:seedling|Cahaya, air, dan udara|Tanah saja|Gula dan susu|Cahaya bulan|Proses ini disebut fotosintesis.
+3|Makanan mana yang proteinnya paling banyak?|-|:egg|:lemon|:cucumber|:lollipop|Protein membantu tubuh tumbuh dan memperbaiki diri.
+3|Apa yang membuat adonan roti mengembang?|:bread|Ragi|Garam|Air|Mentega|Ragi itu hidup! Ragi membuat gelembung gas kecil di adonan.
+3|Tahu dibuat dari apa?|-|Kedelai|Kentang|Beras|Telur|Orang Tiongkok sudah makan tahu sekitar 2.000 tahun.
+3|Makanan pedas mana yang mengandung kapsaisin?|-|:hot-pepper|:cucumber|:banana|:grapes|Burung tidak bisa merasakan pedasnya cabai.
+3|Orang vegetarian tidak makan apa?|:green-salad|Daging|Buah|Roti|Nasi|Banyak vegetarian tetap makan telur dan minum susu.
+3|Gula bisa dibuat dari tanaman apa?|-|Tebu|Bambu|Pisang|Bayam|Gula juga bisa dibuat dari bit gula.
+3|Apa sebutan makanan yang ditanam tanpa bahan kimia buatan?|:leafy-green|Organik|Beku|Instan|Kalengan|Petani organik memakai cara alami untuk menyuburkan tanah.
+3|Mengapa susu disimpan di kulkas?|:glass-of-milk|Dingin memperlambat kuman|Rasanya lebih manis|Menjadi lebih kental|Berubah menjadi keju|Kuman berkembang cepat di makanan hangat.

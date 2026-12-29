@@ -1,0 +1,151 @@
+[
+  {
+    "howTo": {
+      "ms": "Izhar. Nun mati dibaca jelas sebelum huruf tekak.",
+      "en": "Izhar. Say the n clearly before the throat letters.",
+      "id": "Izhar. Nun mati dibaca jelas sebelum huruf tenggorokan."
+    },
+    "cells": [
+      {
+        "arabic": "مَنْ هُوَ",
+        "sound": "man huwa"
+      },
+      {
+        "arabic": "مِنْ عَسَلٍ",
+        "sound": "min 'asalin"
+      },
+      {
+        "arabic": "مِنْ خُبْزٍ",
+        "sound": "min khubzin"
+      },
+      {
+        "arabic": "مِنْ حَلِيبٍ",
+        "sound": "min haliibin"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Idgham. Nun mati masuk ke dalam huruf selepasnya.",
+      "en": "Idgham. The n melts into the next letter.",
+      "id": "Idgam. Nun mati masuk ke dalam huruf setelahnya."
+    },
+    "cells": [
+      {
+        "arabic": "مَنْ يَلْعَبُ",
+        "sound": "mayyal'abu"
+      },
+      {
+        "arabic": "مِنْ وَرَقٍ",
+        "sound": "miwwaroqin"
+      },
+      {
+        "arabic": "مِنْ مَدْرَسَةٍ",
+        "sound": "mimmadrosatin"
+      },
+      {
+        "arabic": "مِنْ نَهْرٍ",
+        "sound": "minnahrin"
+      },
+      {
+        "arabic": "مِنْ لَيْمُونٍ",
+        "sound": "millaimuunin"
+      },
+      {
+        "arabic": "مِنْ رِيشٍ",
+        "sound": "mirriisyin"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Iqlab. Nun mati bertukar menjadi mim sebelum huruf ba.",
+      "en": "Iqlab. The n turns into m before the letter ba.",
+      "id": "Iqlab. Nun mati berubah menjadi mim sebelum huruf ba."
+    },
+    "cells": [
+      {
+        "arabic": "مِنْ بَابٍ",
+        "sound": "mim baabin"
+      },
+      {
+        "arabic": "مِنْ بَيْتٍ",
+        "sound": "mim baitin"
+      },
+      {
+        "arabic": "مِنْ بَحْرٍ",
+        "sound": "mim bahrin"
+      },
+      {
+        "arabic": "مِنْ بَقَرٍ",
+        "sound": "mim baqorin"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Ikhfa. Nun mati dibaca samar dengan dengung, kira dua harakat.",
+      "en": "Ikhfa. Hide the n and hum it through the nose for two counts.",
+      "id": "Ikhfa. Nun mati dibaca samar dengan dengung, dua harakat."
+    },
+    "cells": [
+      {
+        "arabic": "مِنْ قَلَمٍ",
+        "sound": "min qolamin"
+      },
+      {
+        "arabic": "مِنْ كُوبٍ",
+        "sound": "min kuubin"
+      },
+      {
+        "arabic": "مِنْ تُفَّاحٍ",
+        "sound": "min tuffaahin"
+      },
+      {
+        "arabic": "مِنْ سَمَكٍ",
+        "sound": "min samakin"
+      },
+      {
+        "arabic": "مِنْ شَجَرٍ",
+        "sound": "min syajarin"
+      },
+      {
+        "arabic": "مِنْ زَيْتٍ",
+        "sound": "min zaitin"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Wakaf. Apabila berhenti, matikan huruf terakhir. Ta marbutah menjadi ha.",
+      "en": "Waqf. When you stop, the last letter goes quiet. Ta marbuta becomes h.",
+      "id": "Wakaf. Ketika berhenti, matikan huruf terakhir. Ta marbutah menjadi ha."
+    },
+    "cells": [
+      {
+        "arabic": "كِتَابٌ",
+        "sound": "kitaab"
+      },
+      {
+        "arabic": "قَلَمٌ",
+        "sound": "qolam"
+      },
+      {
+        "arabic": "مَسْجِدٌ",
+        "sound": "masjid"
+      },
+      {
+        "arabic": "حَلِيبٌ",
+        "sound": "haliib"
+      },
+      {
+        "arabic": "مَدْرَسَةٌ",
+        "sound": "madrosah"
+      },
+      {
+        "arabic": "سَيَّارَةٌ",
+        "sound": "sayyaaroh"
+      }
+    ]
+  }
+]

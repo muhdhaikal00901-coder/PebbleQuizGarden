@@ -1,0 +1,941 @@
+93a72ee2
+Quiz Garden
+Answer questions. Grow flowers. Win stickers!
+Start game
+Stickers
+Settings
+Are you leaving the garden?
+The snail will wait for you here.
+Stay here
+Leave the game
+Pick a seed packet
+Animals
+Colours and shapes
+Counting
+Arithmetic
+Space and sky
+My Body
+Food
+English words
+{0}: choose your level
+Seed
+Sprout
+Flower
+Ages {0} to {1}
+Yes! Well done!
+Brilliant!
+You got it!
+Super!
+That's right!
+Great thinking!
+Good try!
+Almost!
+Not quite right!
+The answer is {0}.
+Next
+Finish
+Score {0}
+{0} correct in a row
+Time's up!
+Stop this quiz?
+The flowers from this round will not be saved.
+Keep playing
+Stop
+Perfect! Every flower bloomed!
+Amazing garden!
+Lovely garden!
+Your garden is growing!
+Every gardener starts small!
+{0} out of {1} right
+Most correct in a row: {0}
+New best score!
+Best score {0}
+Play again
+Try the {0} level
+More seed packets
+You won a new sticker!
+Hooray!
+My stickers
+1 more star for your next sticker
+{0} more stars for your next sticker
+You found them all! Amazing!
+Music
+Sound effects
+Read questions aloud
+Question timer
+Full screen
+No voice found for this language
+{0} seconds for each question
+Or press F11
+Start over
+About this game
+Language
+Choose your language
+For grown-ups
+Ask a grown-up to answer this first.
+That is not right. Here is a new one.
+What is {0}?
+Cancel
+Erase all progress?
+All stars, scores and stickers will be gone for good.
+Keep them
+Erase
+For parents: this game has no adverts, no links and no purchases. It never uses the internet. Stars and settings stay on this computer.
+Keyboard: 1 to 4 to answer, H for a hint, R to hear the question again, Enter for next, Esc to go back.
+Close
+plus
+minus
+times
+divided by
+equals
+how much
+How many apples can you see?
+How many ladybirds can you see?
+How many strawberries can you see?
+How many stars can you see?
+How many fish can you see?
+How many ducks can you see?
+How many balloons can you see?
+How many cookies can you see?
+Touch each one as you count. The answer is {0}.
+What number comes after {0}?
+One more than {0} is {1}.
+What number comes before {0}?
+Count back one from {0} to get {1}.
+What number is between {0} and {1}?
+Which number is the biggest?
+Which number is the smallest?
+Look at the tens first, then the ones. {0} is the biggest.
+Look at the tens first, then the ones. {0} is the smallest.
+What comes next?
+The numbers go up by {0} each time.
+How many tens are there in {0}?
+How many ones are there in {0}?
+Tens: {1}. Ones: {2}. Together they make {0}.
+Which number is even?
+Which number is odd?
+Even numbers end in 0, 2, 4, 6 or 8.
+Odd numbers end in 1, 3, 5, 7 or 9.
+Start at {0} and count on {1} more. {2}.
+Start at {0} and count back {1}. {2}.
+{0}. You can also add {1}.
+Check it by adding: {0}.
+Take {0} away from {1} and you get {2}.
+{0} groups of {1} make {2}.
+{0}, so {1}.
+Add the tens, add the ones, then put them together.
+Translating with Google Translate
+Could not reach Google Translate. Please check the internet.
+Using the translation that came with the game.
+For parents: this game has no adverts, no links and no purchases. It only uses the internet to get translations. Stars and settings stay on this computer.
+Which animal says "moo"?
+Cows moo to talk to their friends.
+Which animal can fly?
+Owls have soft feathers, so they fly very quietly.
+Which animal lives in the sea?
+An octopus has eight arms and three hearts!
+Which animal has a very long neck?
+Giraffes are the tallest animals on land.
+Which animal has a trunk?
+Elephants use their trunks to drink, smell and pick things up.
+Which animal has black and white stripes?
+Every zebra has its own pattern of stripes.
+Which animal says "quack"?
+A baby duck is called a duckling.
+Which animal carries a shell on its back?
+A turtle's shell is part of its body. It can never take it off.
+Which animal hops and has long ears?
+Rabbits hop high in the air when they are happy.
+Which animal says "woof"?
+Dogs can smell much better than people can.
+Which animal makes honey?
+Bees make honey from the sweet nectar in flowers.
+Which animal has no legs?
+Snakes slide along on their tummies.
+Which animal lays eggs that we eat?
+A baby chicken is called a chick.
+Which animal loves to climb trees and swing?
+Many monkeys use their tails to help them balance.
+Which animal is orange with black stripes?
+Tigers love to swim, even though they are cats.
+What does a dog use most to find things?
+Its nose
+Its tail
+Its claws
+Its teeth
+Dogs can smell much better than people.
+What helps a cat to feel its way in the dark?
+Its whiskers
+Whiskers tell a cat if a gap is wide enough.
+What does a caterpillar turn into?
+A butterfly or moth
+A bird
+A spider
+A frog
+The change is called metamorphosis.
+How many legs does a spider have?
+Spiders have 8 legs. Insects have 6.
+What does a panda eat most?
+Bamboo
+Fish
+Honey
+Carrots
+Pandas can eat bamboo for more than 10 hours a day.
+Where do penguins live?
+Mostly in the south of the world
+At the North Pole
+Up in tall trees
+Deep in caves
+Wild polar bears and penguins never meet. They live at opposite ends of the world.
+What do we call a baby frog that swims?
+Tadpole
+Duckling
+Lamb
+Kid
+Tadpoles grow legs and lose their tails.
+Which bird cannot fly?
+Penguins cannot fly, but they are great swimmers.
+What does a cow give us to drink?
+Milk
+Juice
+Tea
+Cheese, butter and yoghurt can all be made from milk.
+What do cows eat most?
+Grass
+Meat
+Eggs
+Cows chew their food again and again.
+What is a camel's hump full of?
+Fat
+Water
+Sand
+Air
+The fat in the hump gives a camel energy when there is no food.
+Which animal is awake at night?
+Animals that wake up at night are called nocturnal.
+How many legs does an insect have?
+Ants, bees and butterflies are all insects.
+What does a fish use to breathe?
+Gills
+Lungs
+Its fins
+Gills take oxygen out of the water.
+What does a kangaroo keep in its pouch?
+Its baby
+Its food
+Its toys
+A baby kangaroo is called a joey.
+What is the biggest animal in the world?
+Blue whale
+African elephant
+Great white shark
+Giraffe
+A blue whale can be longer than two buses.
+What is the fastest animal on land?
+Cheetah
+Lion
+Horse
+Kangaroo
+A cheetah can run about as fast as a car on a big road.
+What do we call an animal that eats only plants?
+Herbivore
+Carnivore
+Omnivore
+Insect
+Cows, rabbits and elephants are herbivores.
+What do we call an animal that eats only meat?
+Mammal
+Lions are carnivores with sharp teeth for eating meat.
+Which of these is a mammal?
+Dolphins breathe air and feed their babies milk.
+Which of these is a reptile?
+Reptiles have scaly skin. Most of them lay eggs.
+Which of these is an amphibian?
+Amphibians start life in water and can live on land when they grow up.
+Which lion has a big mane?
+The male lion
+The female lion
+The baby lion
+Every lion
+Lions live in big family groups.
+What covers the body of a fish?
+Scales
+Feathers
+Wool
+Hair
+Scales protect the fish like armour.
+How does a bat find its way in the dark?
+It listens for echoes
+It uses a torch
+It follows the stars
+It feels with its feet
+A bat squeaks and listens to the sound bounce back.
+How many hearts does an octopus have?
+Octopuses also have blue blood!
+What do we call animals with a backbone?
+Vertebrates
+Invertebrates
+Insects
+Shellfish
+You have a backbone, so you are a vertebrate too.
+Which animal can change colour?
+Chameleon
+Goldfish
+Rabbit
+Penguin
+Chameleons change colour to show how they feel and to control their heat.
+What does "extinct" mean?
+There are none left alive
+It is very big
+It sleeps all winter
+It lives in the sea
+Most dinosaurs died out about 66 million years ago.
+What do we call it when an animal sleeps all winter?
+Hibernation
+Migration
+Vacation
+Pollination
+Hedgehogs in cold countries hibernate until spring.
+Which one is a circle?
+A circle is round, like a wheel.
+Which one is a square?
+A square has four sides that are all the same length.
+Which one is a triangle?
+A triangle has three sides and three corners.
+Which one is a star?
+We draw stars with points, but real stars are round.
+Which one is a heart?
+People draw hearts to say "I love you".
+Which one is red?
+Strawberries and tomatoes are red.
+Which one is blue?
+A clear sky in the day is blue.
+Which one is green?
+Most leaves are green.
+Which one is yellow?
+Bananas turn yellow when they are ripe.
+Which one is purple?
+Some grapes are purple.
+What colour is a ripe banana?
+Bananas are green before they are ripe.
+What colour is a frog like this one?
+Green helps a frog to hide in the leaves.
+Which one is round like a ball?
+A round shape can roll in every direction.
+What colour is this carrot?
+Some carrots are purple, yellow or white!
+Which one is black?
+The night sky looks black.
+How many sides does a triangle have?
+"Tri" means three, like the three wheels on a tricycle.
+How many corners does a square have?
+All four corners of a square are the same.
+How many sides does a pentagon have?
+"Penta" means five.
+Which one is a rectangle?
+Most doors are rectangles.
+Which one is an oval?
+An oval looks like a stretched circle.
+Red and yellow make which colour?
+Try it with paint!
+Blue and yellow make which colour?
+The more yellow you add, the lighter the green.
+Red and blue make which colour?
+Purple used to be a colour for kings and queens.
+Red and white make which colour?
+Adding white makes any colour lighter.
+What shape is a slice of pizza?
+Like a triangle
+Like a star
+Like a square
+Like a heart
+If you put all the slices together, you get a circle.
+What shape is a wheel?
+Circle
+Square
+Triangle
+Star
+Wheels are circles so that they roll smoothly.
+What shape is an egg?
+Oval
+Because of its shape, an egg rolls in a little circle.
+How many corners does a circle have?
+A circle is one smooth curve with no corners.
+What do you get if you mix black and white paint?
+More white makes a lighter grey.
+How many sides does a rectangle have?
+A rectangle has two long sides and two short sides.
+How many sides does a hexagon have?
+The cells in a honeycomb are hexagons.
+How many sides does an octagon have?
+"Octo" means eight, like the arms of an octopus.
+Which one is a hexagon?
+Count the sides to check. A hexagon has six.
+What 3D shape is a football?
+Sphere
+Cube
+Cone
+Cylinder
+The Earth is nearly a sphere too.
+What 3D shape is a dice?
+Pyramid
+A cube has six square faces.
+What 3D shape is a tin can?
+A cylinder has a circle at each end.
+What 3D shape holds an ice cream?
+A cone has a circle at one end and a point at the other.
+How many faces does a cube have?
+Opposite faces of a dice always add up to 7.
+How many colours do people say are in a rainbow?
+Red, orange, yellow, green, blue, indigo and violet.
+What colour is at the top of a rainbow?
+Red is always on the outside of the main rainbow.
+Which three are the primary paint colours?
+Red, yellow, blue
+Green, orange, purple
+Black, white, grey
+Pink, brown, gold
+Mixing primary colours gives you many other colours.
+Which shape has exactly one curved side and no corners?
+The line all the way round a circle is called the circumference.
+How many lines of symmetry does a square have?
+Fold a paper square in half in four different ways to see them.
+What do we call the distance across the middle of a circle?
+Diameter
+Corner
+Edge
+Angle
+Half of the diameter is called the radius.
+What do we call the distance all the way around a shape?
+Perimeter
+Area
+Volume
+Height
+To find the perimeter, add up all the sides.
+What shines in the sky in the daytime?
+Never look straight at the Sun. It can hurt your eyes.
+Which one can you see at night?
+The Moon looks bright because sunlight bounces off it.
+What do astronauts fly in?
+A rocket needs lots of power to leave the Earth.
+What do we use when it rains?
+Rain is water falling from the clouds.
+What comes from the clouds?
+Rain
+Stars
+Leaves
+Clouds are made of tiny drops of water.
+Which one has lots of colours in the sky?
+You can see a rainbow when there is sun and rain together.
+Where do we live?
+Our home planet is called Earth.
+What is very cold and white?
+Every snowman starts with a snowball.
+What helps us to see things far away in space?
+A telescope makes faraway things look bigger.
+Is the Sun hot or cold?
+Very hot
+Very cold
+A little cold
+Just warm
+The Sun is so hot that it glows.
+What twinkles in the night sky?
+Stars are huge. They look small because they are far away.
+What shape is the full Moon?
+Round
+Flat like paper
+Pointy
+The Moon is round, like a ball.
+Who goes to space?
+Astronauts float around inside their spaceship.
+When do we see the Sun come up?
+In the morning
+At midnight
+At bedtime
+After dinner
+This is called sunrise.
+What pushes a kite up into the sky?
+The wind
+The Moon
+The rain
+The stars
+Wind is air that is moving.
+Which planet do we live on?
+Earth
+Mars
+Venus
+Saturn
+Most of the Earth is covered in water.
+Which planet is called the Red Planet?
+Neptune
+Mars is red because its soil has rust in it.
+Which planet is famous for its big rings?
+Mercury
+Saturn's rings are made of ice and rock.
+What is the Sun?
+A star
+A planet
+A moon
+A cloud
+The Sun is the closest star to us.
+What goes around the Earth?
+The Sun
+The Moon takes about a month to go around us.
+How many planets are in our Solar System?
+Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.
+What do astronauts wear in space?
+A spacesuit
+A raincoat
+Pyjamas
+A swimsuit
+A spacesuit gives astronauts air and keeps them safe.
+What is frozen water called?
+Ice
+Steam
+Glass
+Water freezes at 0 degrees Celsius.
+What makes day and night?
+The Earth spinning
+The Sun switching off
+The Moon spinning
+The clouds moving
+The Earth spins around once every day.
+What do you often hear after lightning?
+Thunder
+Bells
+Birds
+Light travels faster than sound, so you see the flash first.
+What is a tornado?
+A fast spinning wind
+A big wave
+A hot rock
+A kind of snow
+A tornado looks like a spinning funnel.
+What do we call hot melted rock from a volcano?
+Lava
+Mud
+Lava cools down and turns into hard rock.
+Why do things fall down when we drop them?
+Gravity
+Magic
+Wind
+Light
+Gravity pulls everything towards the ground.
+Which one is the hottest?
+The Sun warms our whole planet.
+What do we call a group of stars that makes a picture?
+A constellation
+A rainbow
+A comet
+Sailors once used constellations to find their way.
+Which is the biggest planet in our Solar System?
+Jupiter
+More than 1,000 Earths could fit inside Jupiter.
+Which planet is closest to the Sun?
+Mercury zooms around the Sun in just 88 days.
+Which is the hottest planet?
+Thick clouds trap the heat on Venus.
+How long does the Earth take to go around the Sun?
+One year
+One day
+One month
+One week
+Every birthday means you have been around the Sun again.
+What is the name of our galaxy?
+The Milky Way
+The Big Star
+Andromeda
+The Solar System
+The Milky Way has more than 100 billion stars.
+Who was the first person to walk on the Moon?
+Neil Armstrong
+Yuri Gagarin
+Albert Einstein
+Isaac Newton
+He stepped onto the Moon in July 1969.
+Who was the first person to travel to space?
+Marie Curie
+Galileo Galilei
+He flew around the Earth in 1961.
+What is a comet made of?
+Ice, dust and rock
+Fire and wood
+Only metal
+Clouds and rain
+Near the Sun, a comet warms up and grows a glowing tail.
+What do we call a scientist who studies the stars?
+Astronomer
+Dentist
+Botanist
+Chef
+Astronomers use giant telescopes on top of mountains.
+Why can't we hear sounds in space?
+There is no air
+It is too dark
+It is too cold
+The stars are too loud
+Sound needs something like air or water to travel through.
+What is it called when the Moon blocks the Sun?
+A solar eclipse
+A sunset
+A full moon
+Always wear special eclipse glasses to watch one.
+What do we call water turning into a gas?
+Evaporation
+Freezing
+Melting
+Raining
+Puddles disappear because the water evaporates.
+Which gas do we need to breathe in to stay alive?
+Oxygen
+Helium
+Carbon dioxide
+Hydrogen
+Plants and tiny sea creatures make oxygen for us.
+Which planet spins on its side?
+Uranus
+Scientists think something huge crashed into Uranus long ago.
+About how long does sunlight take to reach the Earth?
+8 minutes
+1 second
+1 day
+1 year
+Light is the fastest thing we know.
+What do you see with?
+You blink thousands of times every day.
+What do you hear with?
+Your ears also help you to balance.
+What do you smell with?
+Your nose helps you to taste food too.
+What do you taste with?
+Your tongue has thousands of taste buds.
+What do you wear on your feet?
+Socks keep your feet warm and dry.
+What do you use to clean your teeth?
+Brush your teeth twice a day, for two minutes.
+What do you use to wash your hands?
+Wash for as long as it takes to sing "Happy Birthday" twice.
+Where do you sleep?
+Your body grows and gets stronger when you sleep.
+How many fingers are on one hand?
+We count the thumb as one of the five.
+How many eyes do most people have?
+Two eyes help you to tell how far away things are.
+What do you use to kick a ball?
+Kicking a ball is good exercise.
+What do you use to bite food?
+Children have about 20 baby teeth.
+What helps you to see better?
+Glasses help your eyes to see clearly.
+Which face is happy?
+Smiling can make other people smile too.
+Which face is sad?
+It is okay to feel sad. Telling someone can help.
+What does your heart do?
+Pumps blood
+Helps you see
+Digests food
+Grows hair
+Your heart beats about 100,000 times a day.
+What do you use to breathe?
+When you breathe in, your lungs fill up like balloons.
+What do you use to think?
+Your brain keeps working even when you are asleep.
+What holds your body up?
+Your skeleton
+Your hair
+Your skin
+Your blood
+Without bones you would be floppy, like jelly.
+How many senses do we usually learn about?
+Sight, hearing, smell, taste and touch.
+Where does food go after you swallow it?
+Your stomach
+Your lungs
+Your brain
+Your heart
+Your stomach mixes and mashes your food.
+Which part of your leg bends in the middle?
+Knee
+Elbow
+Wrist
+Neck
+Your knee works like the hinge on a door.
+Which part of your arm bends in the middle?
+Ankle
+Hip
+You cannot lick your own elbow. Well, most people can't!
+What should you do before you eat?
+Wash your hands
+Take a nap
+Brush your hair
+Put on a hat
+Washing gets rid of germs that can make you ill.
+What covers the whole outside of your body?
+Skin
+Bones
+Teeth
+Muscles
+Skin is the largest organ of your body.
+What should you do when you sneeze?
+Cover your nose and mouth
+Close your ears
+Jump up and down
+Hold your breath
+Sneeze into a tissue or your elbow.
+How many toes do most people have?
+Your toes help you to balance when you walk.
+What happens to your baby teeth?
+They fall out and new ones grow
+They turn into bones
+They stay forever
+They shrink
+Most children lose their first tooth when they are about six.
+Which is the best drink when you are thirsty?
+Fizzy drink
+Coffee
+Milkshake
+More than half of your body is water.
+What protects your head when you ride a bike?
+A helmet
+A scarf
+A crown
+A ribbon
+Always do up the strap on your helmet.
+About how many bones does a grown-up have?
+Babies are born with more bones. Some join together as they grow.
+What is the largest organ inside your body?
+Liver
+Heart
+Stomach
+Brain
+Your liver helps to clean your blood.
+What carries oxygen around your body?
+Blood
+Red blood cells pick up oxygen in your lungs.
+Where is the smallest bone in your body?
+In your ear
+In your toe
+In your finger
+In your nose
+It is called the stirrup, and it is smaller than a grain of rice.
+What do your muscles do?
+Help you to move
+Help you to hear
+Make your blood
+Digest your food
+You use lots of muscles just to smile.
+What is the bone around your brain called?
+Skull
+Rib
+Spine
+Your skull is like a built-in helmet.
+Which bones protect your heart and lungs?
+Ribs
+Fingers
+Knees
+Toes
+Most people have 12 pairs of ribs.
+What do we call the black circle in your eye?
+Pupil
+Lens
+Iris
+Eyelash
+Your pupils get bigger in the dark to let in more light.
+What is the coloured part of your eye called?
+Eyelid
+Tear
+Every person's iris has its own pattern.
+What can too much sugar do to your teeth?
+Make holes in them
+Make them grow
+Make them stronger
+Turn them blue
+The holes are called cavities.
+Which vitamin does your skin make in sunshine?
+Vitamin D
+Vitamin A
+Vitamin C
+Vitamin K
+Vitamin D helps to make your bones strong.
+What does your body do to cool down?
+Sweats
+Shivers
+Sneezes
+Yawns
+When sweat dries, it takes heat away from your skin.
+What sends messages from your brain to your body?
+Nerves
+Veins
+Nails
+Some nerve messages go faster than a racing car.
+What do your kidneys make?
+Urine (wee)
+Tears
+Spit
+Kidneys take waste and extra water out of your blood.
+What is the normal body temperature?
+About 37 °C
+About 20 °C
+About 50 °C
+About 100 °C
+A higher temperature is called a fever.
+Which one is a fruit?
+Bananas grow in big bunches.
+Which one is a carrot?
+The part of the carrot that we eat grows under the ground.
+Which food comes from a hen?
+Some hens lay an egg nearly every day.
+Which one is very cold?
+Ice cream melts when it gets warm.
+Which one is yellow and sour?
+Lemons can make your face go all funny!
+What do rabbits love to nibble?
+Rabbits mostly eat grass and leaves.
+Which one is an apple?
+Apples float in water.
+Which one is green like a little tree?
+Broccoli is really a bunch of flower buds.
+Which one do we eat with a spoon?
+A spoon is good for runny food.
+Which one is a pizza?
+Pizza comes from Italy.
+Which one is a drink?
+Milk is good for your bones and teeth.
+Which fruit has tiny seeds on the outside?
+One strawberry has about 200 seeds.
+Which one is green outside and red inside?
+Watermelons are mostly water.
+Which one is a birthday treat?
+People blow out the candles and make a wish.
+Which fruit has spiky leaves on top?
+A pineapple grows close to the ground, not on a tree.
+Where do apples grow?
+On trees
+Under the ground
+In the sea
+On vines
+There are thousands of kinds of apple.
+Where do potatoes grow?
+On bushes
+Chips are made from potatoes.
+What is bread made from?
+Flour
+Rice
+Sugar
+Flour is made by grinding up grains, like wheat.
+What is cheese made from?
+Cheese can be made from the milk of cows, goats or sheep.
+What are chips (French fries) made from?
+Potatoes
+Bread
+Cheese
+People all over the world love to eat chips.
+Which food do bees make?
+Jam
+Butter
+Bees visit many flowers to make one spoonful of honey.
+What do we call the first meal of the day?
+Breakfast
+Lunch
+Dinner
+Supper
+Breakfast gives you energy to start the day.
+What are raisins made from?
+Dried grapes
+Dried plums
+Dried apples
+Dried cherries
+Grapes dry in the sun and become raisins.
+Which vegetable can make you cry when you cut it?
+Onions let out a gas that stings your eyes.
+Which one is a vegetable?
+Eating many colours of fruit and vegetables is good for you.
+What is popcorn made from?
+Corn
+Water inside the corn turns to steam and makes it pop.
+What is chocolate made from?
+Cocoa beans
+Coffee beans
+Grapes
+Brown bread
+Cocoa beans grow inside big pods on trees.
+Which food is good for strong bones?
+Milk and cheese
+Sweets
+Chips
+Fizzy drinks
+They have calcium in them, which helps bones to grow.
+Which grain is used to make sushi?
+Oats
+Wheat
+Sushi comes from Japan.
+What do we call someone who cooks in a restaurant?
+A chef
+A pilot
+A dentist
+A farmer
+Many chefs wear a tall white hat.
+Which country does sushi come from?
+Japan
+Italy
+Mexico
+France
+Sushi rice is mixed with a little vinegar.
+Which country does pizza come from?
+India
+Brazil
+The city of Naples is famous for its pizza.
+Which country do tacos come from?
+China
+Egypt
+Spain
+Tacos are made with a flat bread called a tortilla.
+Which vitamin are oranges famous for?
+Vitamin B12
+Vitamin C helps cuts to heal.
+Which of these is really a fruit?
+A fruit grows from a flower and has seeds inside.
+Which part of the carrot plant do we usually eat?
+The root
+The leaf
+The flower
+The seed
+Beetroot and radishes are roots too.
+What do plants use to make their own food?
+Sunlight, water and air
+Soil only
+Sugar and milk
+Moonlight
+This is called photosynthesis.
+Which food gives you the most protein?
+Protein helps your body to grow and mend itself.
+What makes bread dough rise?
+Yeast
+Salt
+Yeast is alive! It makes tiny bubbles of gas in the dough.
+What is tofu made from?
+Soya beans
+Tofu has been eaten in China for about 2,000 years.
+Which spicy food has something called capsaicin in it?
+Birds cannot taste the heat in chillies.
+What does a vegetarian not eat?
+Fruit
+Many vegetarians still eat eggs and milk.
+Which plant can sugar be made from?
+Sugar cane
+Chilli
+Spinach
+Sugar can also be made from sugar beet.
+What do we call food that grows without man-made chemicals?
+Organic
+Frozen
+Instant
+Canned
+Organic farmers use natural ways to feed the soil.
+Why do we keep milk in the fridge?
+Cold slows down germs
+It tastes sweeter
+It gets thicker
+It turns into cheese
+Germs grow fast in warm food.

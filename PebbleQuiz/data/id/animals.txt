@@ -1,0 +1,46 @@
+# level|question|picture (or -)|right answer|wrong|wrong|wrong|fun fact
+1|Hewan mana yang bersuara "moo"?|-|:cow-face|:duck|:cat-face|:pig-face|Sapi melenguh untuk berbicara dengan teman-temannya.
+1|Hewan mana yang bisa terbang?|-|:owl|:turtle|:pig|:rabbit|Bulu burung hantu sangat lembut, jadi ia terbang tanpa suara.
+1|Hewan mana yang hidup di laut?|-|:octopus|:lion|:horse|:chicken|Gurita punya delapan lengan dan tiga jantung!
+1|Hewan mana yang lehernya sangat panjang?|-|:giraffe|:hedgehog|:frog|:pig|Jerapah adalah hewan darat yang paling tinggi.
+1|Hewan mana yang punya belalai?|-|:elephant|:tiger|:zebra|:monkey|Gajah memakai belalai untuk minum, mencium, dan mengambil benda.
+1|Hewan mana yang belang hitam putih?|-|:zebra|:giraffe|:camel|:elephant|Setiap zebra punya pola belang sendiri.
+1|Hewan mana yang bersuara "kwek"?|-|:duck|:dog-face|:frog|:horse|Bebek suka berenang di kolam.
+1|Hewan mana yang membawa tempurung di punggungnya?|-|:turtle|:rabbit|:fox|:owl|Tempurung adalah bagian dari tubuh kura-kura. Tidak bisa dilepas.
+1|Hewan mana yang melompat dan bertelinga panjang?|-|:rabbit|:snake|:elephant|:penguin|Kelinci melompat tinggi saat senang.
+1|Hewan mana yang menggonggong?|-|:dog-face|:cow-face|:chicken|:monkey-face|Penciuman anjing jauh lebih baik daripada manusia.
+1|Hewan mana yang membuat madu?|-|:honeybee|:butterfly|:ant|:lady-beetle|Lebah membuat madu dari nektar bunga yang manis.
+1|Hewan mana yang tidak punya kaki?|-|:snake|:dog-face|:frog|:cat-face|Ular melata dengan perutnya.
+1|Hewan mana yang telurnya sering kita makan?|-|:chicken|:cow|:pig|:horse|Bayi ayam disebut anak ayam.
+1|Hewan mana yang suka memanjat dan berayun di pohon?|-|:monkey|:cow|:penguin|:fish|Banyak monyet memakai ekor untuk menjaga keseimbangan.
+1|Hewan mana yang oranye dengan belang hitam?|-|:tiger|:lion|:elephant|:panda|Harimau suka berenang, padahal ia keluarga kucing.
+2|Apa yang paling membantu anjing menemukan benda?|:dog-face|Hidungnya|Ekornya|Cakarnya|Giginya|Penciuman anjing jauh lebih tajam daripada kita.
+2|Apa yang membantu kucing meraba jalan dalam gelap?|:cat-face|Kumisnya|Ekornya|Cakarnya|Giginya|Kumis memberi tahu kucing apakah sebuah celah cukup lebar.
+2|Ulat akan berubah menjadi apa?|:bug|Kupu-kupu|Burung|Laba-laba|Katak|Perubahan ini disebut metamorfosis.
+2|Berapa jumlah kaki laba-laba?|:spider|8|6|4|10|Laba-laba punya 8 kaki. Serangga punya 6 kaki.
+2|Apa yang paling banyak dimakan panda?|:panda|Bambu|Ikan|Madu|Wortel|Panda bisa makan bambu lebih dari 10 jam sehari.
+2|Di mana penguin tinggal?|:penguin|Kebanyakan di selatan bumi|Di Kutub Utara|Di atas pohon tinggi|Jauh di dalam gua|Beruang kutub dan penguin liar tidak pernah bertemu karena tinggal di ujung bumi yang berbeda.
+2|Apa nama anak katak yang masih berenang?|:frog|Berudu|Anak bebek|Anak ayam|Ulat|Berudu menumbuhkan kaki dan kehilangan ekornya.
+2|Burung mana yang tidak bisa terbang?|-|:penguin|:owl|:duck|:eagle|Penguin tidak bisa terbang, tetapi jago berenang.
+2|Minuman apa yang kita dapat dari sapi?|:cow|Susu|Jus|Teh|Madu|Keju, mentega, dan yogurt bisa dibuat dari susu.
+2|Apa yang paling banyak dimakan sapi?|:cow|Rumput|Daging|Ikan|Telur|Sapi mengunyah makanannya berulang kali.
+2|Apa isi punuk unta?|:camel|Lemak|Air|Pasir|Udara|Lemak itu memberi unta tenaga saat tidak ada makanan.
+2|Hewan mana yang bangun pada malam hari?|-|:owl|:chicken|:butterfly|:rooster|Hewan yang aktif di malam hari disebut hewan nokturnal.
+2|Berapa jumlah kaki serangga?|:ant|6|8|4|2|Semut, lebah, dan kupu-kupu adalah serangga.
+2|Ikan bernapas dengan apa?|:fish|Insang|Paru-paru|Ekor|Sirip|Insang mengambil oksigen dari air.
+2|Apa yang ada di kantong kanguru?|:kangaroo|Anaknya|Makanannya|Mainannya|Air|Anak kanguru sangat kecil saat baru lahir.
+3|Apa hewan terbesar di dunia?|:whale|Paus biru|Gajah Afrika|Hiu putih|Jerapah|Paus biru bisa lebih panjang dari dua bus.
+3|Apa hewan darat yang paling cepat?|-|Cheetah|Singa|Kuda|Kanguru|Cheetah bisa berlari hampir secepat mobil di jalan tol.
+3|Apa sebutan hewan yang hanya makan tumbuhan?|:cow|Herbivora|Karnivora|Omnivora|Serangga|Sapi, kelinci, dan gajah adalah herbivora.
+3|Apa sebutan hewan yang hanya makan daging?|:lion|Karnivora|Herbivora|Omnivora|Mamalia|Singa adalah karnivora bergigi tajam.
+3|Mana yang termasuk mamalia?|-|:dolphin|:shark|:fish|:octopus|Lumba-lumba menghirup udara dan menyusui anaknya.
+3|Mana yang termasuk reptil?|-|:crocodile|:frog|:dolphin|:penguin|Kulit reptil bersisik. Kebanyakan reptil bertelur.
+3|Mana yang termasuk amfibi?|-|:frog|:snake|:turtle|:fish|Amfibi memulai hidup di air dan bisa hidup di darat saat dewasa.
+3|Singa mana yang punya surai besar?|:lion|Singa jantan|Singa betina|Anak singa|Semua singa|Singa hidup dalam kelompok keluarga besar.
+3|Apa yang menutupi tubuh ikan?|:tropical-fish|Sisik|Bulu burung|Wol|Rambut|Sisik melindungi ikan seperti baju zirah.
+3|Bagaimana kelelawar mencari jalan dalam gelap?|:bat|Mendengarkan gema|Memakai senter|Mengikuti bintang|Meraba dengan kaki|Kelelawar bersuara lalu mendengarkan pantulannya.
+3|Berapa jumlah jantung gurita?|:octopus|3|1|2|8|Darah gurita juga berwarna biru!
+3|Apa sebutan hewan yang punya tulang belakang?|:t-rex|Vertebrata|Invertebrata|Serangga|Kerang|Kamu punya tulang belakang, jadi kamu juga vertebrata.
+3|Hewan mana yang bisa berganti warna?|-|Bunglon|Ikan mas|Kelinci|Penguin|Bunglon berganti warna untuk menunjukkan perasaan dan mengatur suhu tubuh.
+3|Apa arti "punah"?|:sauropod|Tidak ada lagi yang hidup|Sangat besar|Tidur sepanjang musim dingin|Hidup di laut|Sebagian besar dinosaurus punah sekitar 66 juta tahun lalu.
+3|Apa sebutan tidur panjang hewan di musim dingin?|:hedgehog|Hibernasi|Migrasi|Liburan|Penyerbukan|Landak kecil di negara dingin berhibernasi sampai musim semi.

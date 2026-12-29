@@ -1,0 +1,46 @@
+# level|question|picture (or -)|right answer|wrong|wrong|wrong|fun fact
+1|Yang manakah bulatan?|-|:s-circle|:s-square|:s-triangle|:s-star|Bulatan berbentuk seperti roda.
+1|Yang manakah segi empat sama?|-|:s-square|:s-circle|:s-triangle|:s-heart|Segi empat sama ada empat sisi yang sama panjang.
+1|Yang manakah segi tiga?|-|:s-triangle|:s-square|:s-circle|:s-star|Segi tiga ada tiga sisi dan tiga bucu.
+1|Yang manakah bintang?|-|:s-star|:s-heart|:s-circle|:s-square|Kita melukis bintang berbucu, tetapi bintang sebenar bulat.
+1|Yang manakah hati?|-|:s-heart|:s-star|:s-triangle|:s-circle|Orang melukis hati untuk berkata "Saya sayang kamu".
+1|Yang manakah merah?|-|:c-red|:c-blue|:c-green|:c-yellow|Strawberi dan tomato berwarna merah.
+1|Yang manakah biru?|-|:c-blue|:c-red|:c-yellow|:c-orange|Langit yang cerah pada waktu siang berwarna biru.
+1|Yang manakah hijau?|-|:c-green|:c-purple|:c-red|:c-blue|Kebanyakan daun berwarna hijau.
+1|Yang manakah kuning?|-|:c-yellow|:c-green|:c-blue|:c-pink|Pisang menjadi kuning apabila masak.
+1|Yang manakah ungu?|-|:c-purple|:c-yellow|:c-green|:c-orange|Ada anggur yang berwarna ungu.
+1|Apakah warna pisang yang masak?|:banana|:c-yellow|:c-blue|:c-pink|:c-purple|Pisang berwarna hijau sebelum masak.
+1|Apakah warna katak ini?|:frog|:c-green|:c-red|:c-purple|:c-orange|Warna hijau membantu katak bersembunyi di celah daun.
+1|Yang manakah bulat seperti bola?|-|:soccer-ball|:books|:door|:envelope|Bentuk bulat boleh bergolek ke semua arah.
+1|Apakah warna lobak merah ini?|:carrot|:c-orange|:c-blue|:c-green|:c-pink|Ada juga lobak yang ungu, kuning atau putih!
+1|Yang manakah hitam?|-|:c-black|:c-white|:c-yellow|:c-pink|Langit malam kelihatan hitam.
+2|Berapakah bilangan sisi segi tiga?|:s-triangle|3|4|5|2|Namanya sendiri memberitahu kita: segi "tiga".
+2|Berapakah bilangan bucu segi empat sama?|:s-square|4|3|5|6|Keempat-empat bucunya sama besar.
+2|Berapakah bilangan sisi pentagon?|:s-pentagon|5|4|6|8|"Penta" bermaksud lima.
+2|Yang manakah segi empat tepat?|-|:s-rectangle|:s-oval|:s-triangle|:s-pentagon|Kebanyakan pintu berbentuk segi empat tepat.
+2|Yang manakah bujur?|-|:s-oval|:s-square|:s-hexagon|:s-rectangle|Bujur kelihatan seperti bulatan yang diregangkan.
+2|Merah campur kuning menjadi warna apa?|-|:c-orange|:c-green|:c-purple|:c-blue|Cubalah dengan cat!
+2|Biru campur kuning menjadi warna apa?|-|:c-green|:c-orange|:c-purple|:c-pink|Lebih banyak kuning, lebih cerah hijaunya.
+2|Merah campur biru menjadi warna apa?|-|:c-purple|:c-green|:c-orange|:c-yellow|Dahulu, ungu ialah warna raja dan permaisuri.
+2|Merah campur putih menjadi warna apa?|-|:c-pink|:c-purple|:c-orange|:c-green|Putih menjadikan semua warna lebih cerah.
+2|Apakah bentuk sepotong piza?|:pizza|Segi tiga|Bintang|Segi empat sama|Hati|Jika semua potongan dicantumkan, jadilah bulatan.
+2|Apakah bentuk roda?|:bicycle|Bulatan|Segi empat sama|Segi tiga|Bintang|Roda bulat supaya boleh berpusing dengan lancar.
+2|Apakah bentuk telur?|:egg|Bujur|Segi empat sama|Segi tiga|Bintang|Kerana bentuknya, telur bergolek dalam bulatan kecil.
+2|Berapakah bilangan bucu bulatan?|:s-circle|0|1|2|4|Bulatan ialah satu garis lengkung tanpa bucu.
+2|Hitam campur putih menjadi warna apa?|-|:c-grey|:c-brown|:c-pink|:c-blue|Lebih banyak putih, lebih cerah kelabunya.
+2|Berapakah bilangan sisi segi empat tepat?|:s-rectangle|4|3|5|6|Ada dua sisi panjang dan dua sisi pendek.
+3|Berapakah bilangan sisi heksagon?|:s-hexagon|6|5|7|8|Petak sarang lebah berbentuk heksagon.
+3|Berapakah bilangan sisi oktagon?|:s-octagon|8|6|7|10|"Okto" bermaksud lapan.
+3|Yang manakah heksagon?|-|:s-hexagon|:s-pentagon|:s-octagon|:s-square|Kira sisinya. Heksagon ada enam sisi.
+3|Apakah bentuk 3D bola sepak?|:soccer-ball|Sfera|Kubus|Kon|Silinder|Bumi juga hampir berbentuk sfera.
+3|Apakah bentuk 3D dadu?|:game-die|Kubus|Sfera|Kon|Piramid|Kubus ada enam muka segi empat sama.
+3|Apakah bentuk 3D tin makanan?|:canned-food|Silinder|Kubus|Kon|Sfera|Silinder ada bulatan di kedua-dua hujung.
+3|Apakah bentuk 3D bekas aiskrim ini?|:soft-ice-cream|Kon|Kubus|Sfera|Silinder|Kon ada bulatan di satu hujung dan mata tajam di hujung lain.
+3|Berapakah bilangan muka kubus?|:game-die|6|4|8|12|Muka dadu yang bertentangan sentiasa berjumlah 7.
+3|Berapakah bilangan warna pelangi?|:rainbow|7|5|6|10|Merah, jingga, kuning, hijau, biru, indigo dan ungu.
+3|Apakah warna paling atas pada pelangi?|:rainbow|:c-red|:c-blue|:c-green|:c-purple|Merah sentiasa di bahagian luar pelangi utama.
+3|Yang manakah tiga warna asas cat?|:artist-palette|Merah, kuning, biru|Hijau, jingga, ungu|Hitam, putih, kelabu|Merah jambu, coklat, emas|Campuran warna asas menghasilkan banyak warna lain.
+3|Bentuk manakah yang ada satu sisi melengkung dan tiada bucu?|-|:s-circle|:s-triangle|:s-rectangle|:s-pentagon|Garis di sekeliling bulatan dipanggil lilitan.
+3|Berapakah bilangan garis simetri segi empat sama?|:s-square|4|1|2|3|Lipat kertas segi empat sama dengan empat cara untuk melihatnya.
+3|Apakah nama jarak merentasi tengah bulatan?|:s-circle|Diameter|Bucu|Tepi|Sudut|Separuh daripada diameter dipanggil jejari.
+3|Apakah nama jumlah jarak di sekeliling sesuatu bentuk?|:s-rectangle|Perimeter|Luas|Isi padu|Tinggi|Untuk mencari perimeter, tambahkan semua sisi.

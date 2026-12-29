@@ -1,0 +1,46 @@
+# level|question|picture (or -)|right answer|wrong|wrong|wrong|fun fact
+1|Yang manakah buah?|-|:banana|:bread|:cheese-wedge|:egg|Pisang tumbuh dalam tandan yang besar.
+1|Yang manakah lobak merah?|-|:carrot|:tomato|:broccoli|:cucumber|Bahagian lobak merah yang kita makan tumbuh di dalam tanah.
+1|Makanan manakah yang datang daripada ayam betina?|:chicken|:egg|:bread|:red-apple|:cheese-wedge|Ada ayam yang bertelur hampir setiap hari.
+1|Yang manakah sangat sejuk?|-|:ice-cream|:pizza|:steaming-bowl|:hot-beverage|Aiskrim cair apabila panas.
+1|Yang manakah kuning dan masam?|-|:lemon|:grapes|:strawberry|:watermelon|Lemon boleh membuat muka kamu berkerut!
+1|Apakah yang arnab suka makan?|:rabbit|:leafy-green|:pizza|:doughnut|:cheese-wedge|Arnab kebanyakannya makan rumput dan daun.
+1|Yang manakah epal?|-|:red-apple|:pineapple|:cherries|:grapes|Epal terapung di atas air.
+1|Yang manakah hijau seperti pokok kecil?|-|:broccoli|:carrot|:tomato|:banana|Brokoli sebenarnya sekumpulan kudup bunga.
+1|Yang manakah kita makan dengan sudu?|-|:bowl-with-spoon|:sandwich|:red-apple|:cookie|Sudu sesuai untuk makanan yang berkuah.
+1|Yang manakah piza?|-|:pizza|:hamburger|:taco|:sandwich|Piza berasal dari Itali.
+1|Yang manakah minuman?|-|:glass-of-milk|:bread|:carrot|:cheese-wedge|Susu baik untuk tulang dan gigi.
+1|Buah manakah yang ada biji kecil di luarnya?|-|:strawberry|:red-apple|:watermelon|:cherries|Sebiji strawberi ada kira-kira 200 biji benih.
+1|Yang manakah hijau di luar dan merah di dalam?|-|:watermelon|:banana|:carrot|:lemon|Tembikai kebanyakannya air.
+1|Yang manakah untuk hari jadi?|-|:birthday-cake|:broccoli|:onion|:potato|Orang meniup lilin dan membuat hajat.
+1|Buah manakah yang ada daun tajam di atasnya?|-|:pineapple|:red-apple|:grapes|:peach|Nanas tumbuh dekat dengan tanah, bukan di atas pokok.
+2|Di manakah epal tumbuh?|:red-apple|Di atas pokok|Di dalam tanah|Di laut|Di pokok menjalar|Ada beribu-ribu jenis epal.
+2|Di manakah kentang tumbuh?|:potato|Di dalam tanah|Di atas pokok|Di laut|Di semak|Kentang goreng dibuat daripada kentang.
+2|Roti dibuat daripada apa?|:bread|Tepung|Susu|Beras|Gula|Tepung dibuat dengan mengisar bijirin seperti gandum.
+2|Keju dibuat daripada apa?|:cheese-wedge|Susu|Telur|Tepung|Madu|Keju boleh dibuat daripada susu lembu, kambing atau biri-biri.
+2|Kentang goreng dibuat daripada apa?|:french-fries|Ubi kentang|Lobak merah|Roti|Keju|Orang di seluruh dunia suka kentang goreng.
+2|Makanan apakah yang dibuat oleh lebah?|:honeybee|Madu|Jem|Gula|Mentega|Lebah melawat banyak bunga untuk membuat sesudu madu.
+2|Apakah nama makanan pertama setiap hari?|:sunrise|Sarapan|Makan tengah hari|Makan malam|Minum petang|Sarapan memberi tenaga untuk memulakan hari.
+2|Kismis dibuat daripada apa?|:grapes|Anggur kering|Plum kering|Epal kering|Ceri kering|Anggur dijemur hingga menjadi kismis.
+2|Sayur manakah yang membuat kita menangis apabila dipotong?|-|:onion|:carrot|:potato|:cucumber|Bawang mengeluarkan gas yang memedihkan mata.
+2|Yang manakah sayur?|-|:carrot|:strawberry|:banana|:cherries|Makan buah dan sayur pelbagai warna baik untuk kamu.
+2|Bertih jagung dibuat daripada apa?|:popcorn|Jagung|Beras|Kentang|Roti|Air di dalam jagung menjadi wap lalu jagung meletup.
+2|Coklat dibuat daripada apa?|:chocolate-bar|Biji koko|Biji kopi|Anggur|Roti perang|Biji koko tumbuh di dalam buah besar pada pokok.
+2|Makanan manakah yang baik untuk tulang kuat?|:bone|Susu dan keju|Gula-gula|Kerepek|Air bergas|Susu dan keju ada kalsium untuk tulang.
+2|Bijirin manakah yang digunakan untuk membuat sushi?|:sushi|Beras|Jagung|Oat|Gandum|Sushi berasal dari Jepun.
+2|Apakah nama orang yang memasak di restoran?|:cook|Cef|Juruterbang|Doktor gigi|Petani|Ramai cef memakai topi putih yang tinggi.
+3|Sushi berasal dari negara mana?|:sushi|Jepun|Itali|Mexico|Perancis|Nasi sushi dicampur dengan sedikit cuka.
+3|Piza berasal dari negara mana?|:pizza|Itali|India|Jepun|Brazil|Bandar Naples terkenal dengan pizanya.
+3|Taco berasal dari negara mana?|:taco|Mexico|China|Mesir|Sepanyol|Taco dibuat dengan roti leper yang dipanggil tortilla.
+3|Oren terkenal dengan vitamin apa?|:tangerine|Vitamin C|Vitamin D|Vitamin K|Vitamin B12|Vitamin C membantu luka sembuh.
+3|Yang manakah sebenarnya buah?|-|:tomato|:carrot|:potato|:onion|Buah tumbuh daripada bunga dan ada biji di dalamnya.
+3|Bahagian lobak merah manakah yang biasa kita makan?|:carrot|Akar|Daun|Bunga|Biji|Lobak putih dan ubi bit juga akar.
+3|Tumbuhan guna apa untuk membuat makanannya?|:seedling|Cahaya, air dan udara|Tanah sahaja|Gula dan susu|Cahaya bulan|Proses ini dipanggil fotosintesis.
+3|Makanan manakah yang ada paling banyak protein?|-|:egg|:lemon|:cucumber|:lollipop|Protein membantu badan membesar dan membaiki diri.
+3|Apakah yang menaikkan doh roti?|:bread|Yis|Garam|Air|Mentega|Yis ialah hidupan! Ia menghasilkan buih gas kecil di dalam doh.
+3|Tauhu dibuat daripada apa?|-|Kacang soya|Kentang|Beras|Telur|Orang China telah makan tauhu selama kira-kira 2,000 tahun.
+3|Makanan pedas manakah yang mengandungi kapsaisin?|-|:hot-pepper|:cucumber|:banana|:grapes|Burung tidak dapat merasa pedas cili.
+3|Orang vegetarian tidak makan apa?|:green-salad|Daging|Buah|Roti|Nasi|Ramai vegetarian masih makan telur dan minum susu.
+3|Gula boleh dibuat daripada tumbuhan apa?|-|Tebu|Buluh|Cili|Bayam|Gula juga boleh dibuat daripada ubi bit gula.
+3|Apakah nama makanan yang ditanam tanpa bahan kimia buatan?|:leafy-green|Organik|Sejuk beku|Segera|Dalam tin|Petani organik guna cara semula jadi untuk menyuburkan tanah.
+3|Mengapakah susu disimpan di dalam peti sejuk?|:glass-of-milk|Sejuk melambatkan kuman|Rasanya lebih manis|Menjadi lebih pekat|Bertukar menjadi keju|Kuman membiak dengan cepat dalam makanan yang suam.

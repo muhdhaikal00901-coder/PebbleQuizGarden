@@ -1,0 +1,45 @@
+1|What shines in the sky in the daytime?|-|:sun|:rocket|:umbrella|:light-bulb|Never look straight at the Sun. It can hurt your eyes.
+1|Which one can you see at night?|-|:crescent-moon|:rainbow|:sunflower|:sun-with-face|The Moon looks bright because sunlight bounces off it.
+1|What do astronauts fly in?|-|:rocket|:bus|:sailboat|:bicycle|A rocket needs lots of power to leave the Earth.
+1|What do we use when it rains?|-|:umbrella|:sunglasses|:telescope|:kite|Rain is water falling from the clouds.
+1|What comes from the clouds?|:cloud|Rain|Sand|Stars|Leaves|Clouds are made of tiny drops of water.
+1|Which one has lots of colours in the sky?|-|:rainbow|:cloud|:full-moon|:star|You can see a rainbow when there is sun and rain together.
+1|Where do we live?|-|:globe-showing-asia-australia|:full-moon|:sun|:ringed-planet|Our home planet is called Earth.
+1|What is very cold and white?|-|:snowman|:fire|:sun|:volcano|Every snowman starts with a snowball.
+1|What helps us to see things far away in space?|-|:telescope|:magnet|:scissors|:hammer|A telescope makes faraway things look bigger.
+1|Is the Sun hot or cold?|:sun|Very hot|Very cold|A little cold|Just warm|The Sun is so hot that it glows.
+1|What twinkles in the night sky?|-|:star|:cloud|:umbrella|:balloon|Stars are huge. They look small because they are far away.
+1|What shape is the full Moon?|:full-moon|Round|Square|Flat like paper|Pointy|The Moon is round, like a ball.
+1|Who goes to space?|-|:astronaut|:cook|:farmer|:firefighter|Astronauts float around inside their spaceship.
+1|When do we see the Sun come up?|:sunrise|In the morning|At midnight|At bedtime|After dinner|This is called sunrise.
+1|What pushes a kite up into the sky?|:kite|The wind|The Moon|The rain|The stars|Wind is air that is moving.
+2|Which planet do we live on?|:globe-showing-asia-australia|Earth|Mars|Venus|Saturn|Most of the Earth is covered in water.
+2|Which planet is called the Red Planet?|-|Mars|Earth|Neptune|Saturn|Mars is red because its soil has rust in it.
+2|Which planet is famous for its big rings?|:ringed-planet|Saturn|Mars|Mercury|Earth|Saturn's rings are made of ice and rock.
+2|What is the Sun?|:sun|A star|A planet|A moon|A cloud|The Sun is the closest star to us.
+2|What goes around the Earth?|:globe-showing-asia-australia|The Moon|The Sun|Mars|Saturn|The Moon takes about a month to go around us.
+2|How many planets are in our Solar System?|:ringed-planet|8|5|7|12|Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune.
+2|What do astronauts wear in space?|:astronaut|A spacesuit|A raincoat|Pyjamas|A swimsuit|A spacesuit gives astronauts air and keeps them safe.
+2|What is frozen water called?|:ice|Ice|Steam|Sand|Glass|Water freezes at 0 degrees Celsius.
+2|What makes day and night?|:last-quarter-moon-face|The Earth spinning|The Sun switching off|The Moon spinning|The clouds moving|The Earth spins around once every day.
+2|What do you often hear after lightning?|:cloud-with-lightning|Thunder|Music|Bells|Birds|Light travels faster than sound, so you see the flash first.
+2|What is a tornado?|:tornado|A fast spinning wind|A big wave|A hot rock|A kind of snow|A tornado looks like a spinning funnel.
+2|What do we call hot melted rock from a volcano?|:volcano|Lava|Mud|Honey|Sand|Lava cools down and turns into hard rock.
+2|Why do things fall down when we drop them?|:red-apple|Gravity|Magic|Wind|Light|Gravity pulls everything towards the ground.
+2|Which one is the hottest?|-|:sun|:globe-showing-asia-australia|:full-moon|:snowman|The Sun warms our whole planet.
+2|What do we call a group of stars that makes a picture?|:milky-way|A constellation|A rainbow|A planet|A comet|Sailors once used constellations to find their way.
+3|Which is the biggest planet in our Solar System?|-|Jupiter|Earth|Mars|Saturn|More than 1,000 Earths could fit inside Jupiter.
+3|Which planet is closest to the Sun?|:sun|Mercury|Venus|Earth|Mars|Mercury zooms around the Sun in just 88 days.
+3|Which is the hottest planet?|-|Venus|Mercury|Mars|Jupiter|Thick clouds trap the heat on Venus.
+3|How long does the Earth take to go around the Sun?|:globe-showing-asia-australia|One year|One day|One month|One week|Every birthday means you have been around the Sun again.
+3|What is the name of our galaxy?|:milky-way|The Milky Way|The Big Star|Andromeda|The Solar System|The Milky Way has more than 100 billion stars.
+3|Who was the first person to walk on the Moon?|:astronaut|Neil Armstrong|Yuri Gagarin|Albert Einstein|Isaac Newton|He stepped onto the Moon in July 1969.
+3|Who was the first person to travel to space?|:rocket|Yuri Gagarin|Neil Armstrong|Marie Curie|Galileo Galilei|He flew around the Earth in 1961.
+3|What is a comet made of?|:comet|Ice, dust and rock|Fire and wood|Only metal|Clouds and rain|Near the Sun, a comet warms up and grows a glowing tail.
+3|What do we call a scientist who studies the stars?|:telescope|Astronomer|Dentist|Botanist|Chef|Astronomers use giant telescopes on top of mountains.
+3|Why can't we hear sounds in space?|-|There is no air|It is too dark|It is too cold|The stars are too loud|Sound needs something like air or water to travel through.
+3|What is it called when the Moon blocks the Sun?|:new-moon-face|A solar eclipse|A sunset|A full moon|A rainbow|Always wear special eclipse glasses to watch one.
+3|What do we call water turning into a gas?|:cloud|Evaporation|Freezing|Melting|Raining|Puddles disappear because the water evaporates.
+3|Which gas do we need to breathe in to stay alive?|:lungs|Oxygen|Helium|Carbon dioxide|Hydrogen|Plants and tiny sea creatures make oxygen for us.
+3|Which planet spins on its side?|-|Uranus|Earth|Mars|Venus|Scientists think something huge crashed into Uranus long ago.
+3|About how long does sunlight take to reach the Earth?|:sun|8 minutes|1 second|1 day|1 year|Light is the fastest thing we know.

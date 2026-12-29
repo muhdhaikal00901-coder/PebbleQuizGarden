@@ -1,0 +1,45 @@
+1|Which one is a circle?|-|:s-circle|:s-square|:s-triangle|:s-star|A circle is round, like a wheel.
+1|Which one is a square?|-|:s-square|:s-circle|:s-triangle|:s-heart|A square has four sides that are all the same length.
+1|Which one is a triangle?|-|:s-triangle|:s-square|:s-circle|:s-star|A triangle has three sides and three corners.
+1|Which one is a star?|-|:s-star|:s-heart|:s-circle|:s-square|We draw stars with points, but real stars are round.
+1|Which one is a heart?|-|:s-heart|:s-star|:s-triangle|:s-circle|People draw hearts to say "I love you".
+1|Which one is red?|-|:c-red|:c-blue|:c-green|:c-yellow|Strawberries and tomatoes are red.
+1|Which one is blue?|-|:c-blue|:c-red|:c-yellow|:c-orange|A clear sky in the day is blue.
+1|Which one is green?|-|:c-green|:c-purple|:c-red|:c-blue|Most leaves are green.
+1|Which one is yellow?|-|:c-yellow|:c-green|:c-blue|:c-pink|Bananas turn yellow when they are ripe.
+1|Which one is purple?|-|:c-purple|:c-yellow|:c-green|:c-orange|Some grapes are purple.
+1|What colour is a ripe banana?|:banana|:c-yellow|:c-blue|:c-pink|:c-purple|Bananas are green before they are ripe.
+1|What colour is a frog like this one?|:frog|:c-green|:c-red|:c-purple|:c-orange|Green helps a frog to hide in the leaves.
+1|Which one is round like a ball?|-|:soccer-ball|:books|:door|:envelope|A round shape can roll in every direction.
+1|What colour is this carrot?|:carrot|:c-orange|:c-blue|:c-green|:c-pink|Some carrots are purple, yellow or white!
+1|Which one is black?|-|:c-black|:c-white|:c-yellow|:c-pink|The night sky looks black.
+2|How many sides does a triangle have?|:s-triangle|3|4|5|2|"Tri" means three, like the three wheels on a tricycle.
+2|How many corners does a square have?|:s-square|4|3|5|6|All four corners of a square are the same.
+2|How many sides does a pentagon have?|:s-pentagon|5|4|6|8|"Penta" means five.
+2|Which one is a rectangle?|-|:s-rectangle|:s-oval|:s-triangle|:s-pentagon|Most doors are rectangles.
+2|Which one is an oval?|-|:s-oval|:s-square|:s-hexagon|:s-rectangle|An oval looks like a stretched circle.
+2|Red and yellow make which colour?|-|:c-orange|:c-green|:c-purple|:c-blue|Try it with paint!
+2|Blue and yellow make which colour?|-|:c-green|:c-orange|:c-purple|:c-pink|The more yellow you add, the lighter the green.
+2|Red and blue make which colour?|-|:c-purple|:c-green|:c-orange|:c-yellow|Purple used to be a colour for kings and queens.
+2|Red and white make which colour?|-|:c-pink|:c-purple|:c-orange|:c-green|Adding white makes any colour lighter.
+2|What shape is a slice of pizza?|:pizza|Like a triangle|Like a star|Like a square|Like a heart|If you put all the slices together, you get a circle.
+2|What shape is a wheel?|:bicycle|Circle|Square|Triangle|Star|Wheels are circles so that they roll smoothly.
+2|What shape is an egg?|:egg|Oval|Square|Triangle|Star|Because of its shape, an egg rolls in a little circle.
+2|How many corners does a circle have?|:s-circle|0|1|2|4|A circle is one smooth curve with no corners.
+2|What do you get if you mix black and white paint?|-|:c-grey|:c-brown|:c-pink|:c-blue|More white makes a lighter grey.
+2|How many sides does a rectangle have?|:s-rectangle|4|3|5|6|A rectangle has two long sides and two short sides.
+3|How many sides does a hexagon have?|:s-hexagon|6|5|7|8|The cells in a honeycomb are hexagons.
+3|How many sides does an octagon have?|:s-octagon|8|6|7|10|"Octo" means eight, like the arms of an octopus.
+3|Which one is a hexagon?|-|:s-hexagon|:s-pentagon|:s-octagon|:s-square|Count the sides to check. A hexagon has six.
+3|What 3D shape is a football?|:soccer-ball|Sphere|Cube|Cone|Cylinder|The Earth is nearly a sphere too.
+3|What 3D shape is a dice?|:game-die|Cube|Sphere|Cone|Pyramid|A cube has six square faces.
+3|What 3D shape is a tin can?|:canned-food|Cylinder|Cube|Cone|Sphere|A cylinder has a circle at each end.
+3|What 3D shape holds an ice cream?|:soft-ice-cream|Cone|Cube|Sphere|Cylinder|A cone has a circle at one end and a point at the other.
+3|How many faces does a cube have?|:game-die|6|4|8|12|Opposite faces of a dice always add up to 7.
+3|How many colours do people say are in a rainbow?|:rainbow|7|5|6|10|Red, orange, yellow, green, blue, indigo and violet.
+3|What colour is at the top of a rainbow?|:rainbow|:c-red|:c-blue|:c-green|:c-purple|Red is always on the outside of the main rainbow.
+3|Which three are the primary paint colours?|:artist-palette|Red, yellow, blue|Green, orange, purple|Black, white, grey|Pink, brown, gold|Mixing primary colours gives you many other colours.
+3|Which shape has exactly one curved side and no corners?|-|:s-circle|:s-triangle|:s-rectangle|:s-pentagon|The line all the way round a circle is called the circumference.
+3|How many lines of symmetry does a square have?|:s-square|4|1|2|3|Fold a paper square in half in four different ways to see them.
+3|What do we call the distance across the middle of a circle?|:s-circle|Diameter|Corner|Edge|Angle|Half of the diameter is called the radius.
+3|What do we call the distance all the way around a shape?|:s-rectangle|Perimeter|Area|Volume|Height|To find the perimeter, add up all the sides.

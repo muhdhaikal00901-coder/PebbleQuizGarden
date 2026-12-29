@@ -1,0 +1,24 @@
+@* The sky, the hills and the empty screen. wwwroot/js fills in the rest. *@
+<div id="world" aria-hidden="true">
+    <div class="orb"></div>
+    <svg class="cl" style="top:44px" viewBox="0 0 140 70">
+        <path fill="#ddf4f6" d="M20 62a20 20 0 0 1 4-39 32 32 0 0 1 60-6 24 24 0 0 1 32 14 16 16 0 0 1 2 31z"/>
+    </svg>
+    <svg class="cl" style="top:120px;width:96px;animation-duration:120s;animation-delay:-60s" viewBox="0 0 140 70">
+        <path fill="#ddf4f6" d="M20 62a20 20 0 0 1 4-39 32 32 0 0 1 60-6 24 24 0 0 1 32 14 16 16 0 0 1 2 31z"/>
+    </svg>
+    <svg id="hills" viewBox="0 0 1280 280" preserveAspectRatio="none">
+        <path fill="#a9ddb0" d="M0 90C200 0 420 30 640 90s460 60 640-30v220H0z"/>
+        <path fill="#7fcb93" d="M0 170c180 10 360-90 620-50s420 90 660 10v150H0z"/>
+        <path fill="#58b878" d="M0 200c260-50 420 60 700 20s380-60 580-10v70H0z"/>
+    </svg>
+    <div id="ground"></div>
+</div>
+<main id="ui" data-start="@ViewData["StartScreen"]">
+    <p style="margin:auto;font-size:24px">Opening the garden...</p>
+</main>
+<svg id="life" aria-hidden="true">
+    <g id="plants"></g>
+    <g id="snail"></g>
+</svg>
+<canvas id="bits"></canvas>

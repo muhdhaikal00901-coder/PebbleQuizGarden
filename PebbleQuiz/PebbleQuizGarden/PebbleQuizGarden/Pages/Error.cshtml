@@ -1,0 +1,23 @@
+@page
+@model ErrorModel
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Error - Pebble's Quiz Garden</title>
+</head>
+<body style="font: 20px/1.5 sans-serif; text-align: center; padding: 15vh 20px; color: #3b2240; background: #e3f6dc">
+    <h1>The garden did not open.</h1>
+    <p><a href="~/">Try again</a></p>
+
+    @if (Model.ShowRequestId)
+    {
+        <p><small>Request ID: <code>@Model.RequestId</code></small></p>
+    }
+</body>
+</html>

@@ -1,0 +1,46 @@
+# level|question|picture (or -)|right answer|wrong|wrong|wrong|fun fact
+1|Apa yang bersinar di langit pada siang hari?|-|:sun|:rocket|:umbrella|:light-bulb|Jangan menatap Matahari langsung. Matamu bisa terluka.
+1|Mana yang bisa kamu lihat pada malam hari?|-|:crescent-moon|:rainbow|:sunflower|:sun-with-face|Bulan tampak terang karena memantulkan cahaya Matahari.
+1|Astronaut terbang naik apa?|-|:rocket|:bus|:sailboat|:bicycle|Roket butuh tenaga sangat besar untuk meninggalkan Bumi.
+1|Apa yang kita pakai saat hujan?|-|:umbrella|:sunglasses|:telescope|:kite|Hujan adalah air yang jatuh dari awan.
+1|Apa yang turun dari awan?|:cloud|Hujan|Pasir|Bintang|Daun|Awan terbuat dari titik-titik air yang sangat kecil.
+1|Mana yang punya banyak warna di langit?|-|:rainbow|:cloud|:full-moon|:star|Pelangi muncul saat ada sinar matahari dan hujan bersamaan.
+1|Di mana kita tinggal?|-|:globe-showing-asia-australia|:full-moon|:sun|:ringed-planet|Planet kita bernama Bumi.
+1|Mana yang putih dan sangat dingin?|-|:snowman|:fire|:sun|:volcano|Setiap boneka salju dimulai dari satu bola salju.
+1|Apa yang membantu kita melihat benda jauh di antariksa?|-|:telescope|:magnet|:scissors|:hammer|Teleskop membuat benda jauh tampak lebih besar.
+1|Matahari panas atau dingin?|:sun|Sangat panas|Sangat dingin|Agak dingin|Hangat saja|Matahari sangat panas sampai bercahaya.
+1|Apa yang berkelip di langit malam?|-|:star|:cloud|:umbrella|:balloon|Bintang sangat besar. Tampak kecil karena letaknya jauh.
+1|Apa bentuk Bulan purnama?|:full-moon|Bulat|Persegi|Tipis seperti kertas|Lancip|Bulan bulat seperti bola.
+1|Siapa yang pergi ke luar angkasa?|-|:astronaut|:cook|:farmer|:firefighter|Astronaut melayang-layang di dalam pesawat antariksa.
+1|Kapan Matahari terbit?|:sunrise|Pada pagi hari|Pada tengah malam|Pada waktu tidur|Setelah makan malam|Matahari terbit di sebelah timur.
+1|Apa yang mendorong layang-layang ke langit?|:kite|Angin|Bulan|Hujan|Bintang|Angin adalah udara yang bergerak.
+2|Di planet mana kita tinggal?|:globe-showing-asia-australia|Bumi|Mars|Venus|Saturnus|Sebagian besar Bumi tertutup air.
+2|Planet mana yang disebut Planet Merah?|-|Mars|Bumi|Neptunus|Saturnus|Mars merah karena tanahnya mengandung karat.
+2|Planet mana yang terkenal dengan cincin besarnya?|:ringed-planet|Saturnus|Mars|Merkurius|Bumi|Cincin Saturnus terbuat dari es dan batu.
+2|Matahari sebenarnya apa?|:sun|Bintang|Planet|Bulan|Awan|Matahari adalah bintang yang paling dekat dengan kita.
+2|Apa yang mengelilingi Bumi?|:globe-showing-asia-australia|Bulan|Matahari|Mars|Saturnus|Bulan perlu sekitar satu bulan untuk mengelilingi Bumi.
+2|Berapa jumlah planet di Tata Surya?|:ringed-planet|8|5|7|12|Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, dan Neptunus.
+2|Apa yang dipakai astronaut di luar angkasa?|:astronaut|Baju antariksa|Jas hujan|Piyama|Baju renang|Baju antariksa memberi udara dan melindungi astronaut.
+2|Apa sebutan air yang membeku?|:ice|Es|Uap|Pasir|Kaca|Air membeku pada 0 derajat Celsius.
+2|Apa yang menyebabkan siang dan malam?|:last-quarter-moon-face|Bumi berputar|Matahari dimatikan|Bulan berputar|Awan bergerak|Bumi berputar satu kali setiap hari.
+2|Apa yang sering terdengar setelah kilat?|:cloud-with-lightning|Guntur|Musik|Lonceng|Burung|Cahaya lebih cepat dari suara, jadi kita melihat kilat dulu.
+2|Apa itu tornado?|:tornado|Angin yang berputar cepat|Ombak besar|Batu panas|Sejenis salju|Tornado tampak seperti corong yang berputar.
+2|Apa nama batu cair panas dari gunung berapi?|:volcano|Lava|Lumpur|Madu|Pasir|Lava mendingin dan menjadi batu yang keras.
+2|Mengapa benda jatuh saat dilepas?|:red-apple|Gravitasi|Sihir|Angin|Cahaya|Gravitasi menarik semua benda ke tanah.
+2|Mana yang paling panas?|-|:sun|:globe-showing-asia-australia|:full-moon|:snowman|Matahari menghangatkan seluruh planet kita.
+2|Apa nama kumpulan bintang yang membentuk gambar?|:milky-way|Rasi bintang|Pelangi|Planet|Komet|Dahulu, pelaut memakai rasi bintang untuk mencari arah.
+3|Apa planet terbesar di Tata Surya?|-|Jupiter|Bumi|Mars|Saturnus|Lebih dari 1.000 Bumi bisa muat di dalam Jupiter.
+3|Planet mana yang paling dekat dengan Matahari?|:sun|Merkurius|Venus|Bumi|Mars|Merkurius mengelilingi Matahari hanya dalam 88 hari.
+3|Apa planet yang paling panas?|-|Venus|Merkurius|Mars|Jupiter|Awan tebal memerangkap panas di Venus.
+3|Berapa lama Bumi mengelilingi Matahari?|:globe-showing-asia-australia|Satu tahun|Satu hari|Satu bulan|Satu minggu|Setiap ulang tahun berarti kamu sudah mengelilingi Matahari sekali lagi.
+3|Apa nama galaksi kita?|:milky-way|Bima Sakti|Bintang Besar|Andromeda|Tata Surya|Bima Sakti punya lebih dari 100 miliar bintang.
+3|Siapa orang pertama yang berjalan di Bulan?|:astronaut|Neil Armstrong|Yuri Gagarin|Albert Einstein|Isaac Newton|Ia menginjak Bulan pada Juli 1969.
+3|Siapa orang pertama yang pergi ke luar angkasa?|:rocket|Yuri Gagarin|Neil Armstrong|Marie Curie|Galileo Galilei|Ia terbang mengelilingi Bumi pada tahun 1961.
+3|Komet terbuat dari apa?|:comet|Es, debu, dan batu|Api dan kayu|Logam saja|Awan dan hujan|Di dekat Matahari, komet menghangat dan memiliki ekor bercahaya.
+3|Apa sebutan ilmuwan yang mempelajari bintang?|:telescope|Astronom|Dokter gigi|Ahli botani|Koki|Astronom memakai teleskop raksasa di puncak gunung.
+3|Mengapa kita tidak bisa mendengar suara di luar angkasa?|-|Tidak ada udara|Terlalu gelap|Terlalu dingin|Bintang terlalu berisik|Suara perlu udara atau air untuk merambat.
+3|Apa namanya saat Bulan menutupi Matahari?|:new-moon-face|Gerhana matahari|Matahari terbenam|Bulan purnama|Pelangi|Pakailah kacamata gerhana khusus untuk melihatnya.
+3|Apa nama proses air berubah menjadi gas?|:cloud|Penguapan|Pembekuan|Pelelehan|Hujan|Genangan air hilang karena airnya menguap.
+3|Gas apa yang kita hirup agar tetap hidup?|:lungs|Oksigen|Helium|Karbon dioksida|Hidrogen|Tumbuhan dan makhluk laut kecil menghasilkan oksigen.
+3|Planet mana yang berputar miring?|-|Uranus|Bumi|Mars|Venus|Ilmuwan menduga sesuatu yang besar pernah menabrak Uranus.
+3|Berapa lama cahaya Matahari sampai ke Bumi?|:sun|8 menit|1 detik|1 hari|1 tahun|Cahaya adalah hal tercepat yang kita ketahui.

@@ -1,0 +1,4 @@
+# Google Translate for Pebble's Quiz Garden.
+# Paste your script address on the last line. SETUP-GUIDE.txt explains how to get it.
+# It looks like this: https://script.google.com/macros/s/XXXXXXXX/exec
+

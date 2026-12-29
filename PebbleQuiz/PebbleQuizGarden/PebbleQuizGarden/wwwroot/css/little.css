@@ -1,0 +1,146 @@
+/* Pages/Little */
+.b.baby {
+    grid-column: span 2;
+    min-height: 66px;
+    padding: 6px 20px;
+    font-size: clamp(24px, 3.4vw, 36px);
+    gap: 14px;
+    animation: rise 0.35s;
+}
+.baby .pic {
+    font-size: 46px;
+}
+.baby small {
+    font-size: clamp(16px, 2vw, 20px);
+}
+.card.cnt {
+    flex-direction: column;
+    gap: 14px;
+    animation: none;
+}
+.cnt .ask {
+    flex: none;
+}
+.cnt .tap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 14px;
+    font-size: min(26vw, 24vh);
+}
+.cnt .tap.lots {
+    font-size: min(16vw, 14vh);
+}
+.tap button {
+    background: none;
+    padding: 0;
+    line-height: 1;
+    position: relative;
+    border-radius: 20px;
+    transition: transform 0.08s;
+}
+.tap button:active {
+    transform: scale(0.9);
+}
+.tap .pic {
+    display: block;
+}
+.tap .no {
+    inset-inline: auto -4px;
+    top: 0;
+    margin: 0;
+    background: var(--leaf);
+    animation: pop 0.3s;
+}
+.cnt .tot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    min-height: 62px;
+    font-size: 56px;
+    line-height: 1;
+    color: var(--leafd);
+}
+.keys.ten {
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+}
+@media (max-width: 700px) {
+    .keys.ten {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+}
+.card.abc {
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 4px clamp(16px, 5vw, 64px);
+    justify-content: center;
+    align-content: center;
+    font-size: min(22vw, 29vh);
+    line-height: 1.05;
+    animation: none;
+}
+.card.abc.one {
+    grid-template-columns: auto;
+    justify-items: center;
+    font-size: min(52vw, 33vh);
+}
+.keys.pics .b {
+    min-height: 54px;
+    font-size: 34px;
+}
+.packs.wee {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.card.abc.hj {
+    font-size: min(38vw, 22vh);
+}
+.hj .ltr {
+    line-height: 1.5;
+}
+.keys.al {
+    grid-template-columns: repeat(14, minmax(0, 1fr));
+}
+.keys.al .b {
+    font-size: 26px;
+}
+.grid.g3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 700px) {
+    .grid.g3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+.abc .ltr {
+    color: var(--c);
+}
+.abc .pic {
+    animation: pop 0.35s;
+}
+.abc .wd {
+    grid-column: 1/-1;
+    font-size: clamp(30px, 6vw, 52px);
+    line-height: 1.2;
+    text-align: center;
+}
+.keys {
+    display: grid;
+    grid-template-columns: repeat(13, minmax(0, 1fr));
+    gap: 12px 8px;
+}
+.keys .b {
+    padding: 0;
+    min-height: 44px;
+    border-radius: 14px;
+    box-shadow: 0 5px 0 var(--edge);
+}
+.keys .b.coral {
+    box-shadow: 0 5px 0 var(--corald);
+}
+@media (max-width: 700px) {
+    .keys {
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
+}

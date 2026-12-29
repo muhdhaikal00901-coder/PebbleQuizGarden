@@ -1,0 +1,3254 @@
+{
+  "animals": [
+    {
+      "level": 1,
+      "text": "Which animal says \"moo\"?",
+      "picture": "-",
+      "answer": ":cow-face",
+      "wrong": [
+        ":duck",
+        ":cat-face",
+        ":pig-face"
+      ],
+      "fact": "Cows moo to talk to their friends."
+    },
+    {
+      "level": 1,
+      "text": "Which animal can fly?",
+      "picture": "-",
+      "answer": ":owl",
+      "wrong": [
+        ":turtle",
+        ":pig",
+        ":rabbit"
+      ],
+      "fact": "Owls have soft feathers, so they fly very quietly."
+    },
+    {
+      "level": 1,
+      "text": "Which animal lives in the sea?",
+      "picture": "-",
+      "answer": ":octopus",
+      "wrong": [
+        ":lion",
+        ":horse",
+        ":chicken"
+      ],
+      "fact": "An octopus has eight arms and three hearts!"
+    },
+    {
+      "level": 1,
+      "text": "Which animal has a very long neck?",
+      "picture": "-",
+      "answer": ":giraffe",
+      "wrong": [
+        ":hedgehog",
+        ":frog",
+        ":pig"
+      ],
+      "fact": "Giraffes are the tallest animals on land."
+    },
+    {
+      "level": 1,
+      "text": "Which animal has a trunk?",
+      "picture": "-",
+      "answer": ":elephant",
+      "wrong": [
+        ":tiger",
+        ":zebra",
+        ":monkey"
+      ],
+      "fact": "Elephants use their trunks to drink, smell and pick things up."
+    },
+    {
+      "level": 1,
+      "text": "Which animal has black and white stripes?",
+      "picture": "-",
+      "answer": ":zebra",
+      "wrong": [
+        ":giraffe",
+        ":camel",
+        ":elephant"
+      ],
+      "fact": "Every zebra has its own pattern of stripes."
+    },
+    {
+      "level": 1,
+      "text": "Which animal says \"quack\"?",
+      "picture": "-",
+      "answer": ":duck",
+      "wrong": [
+        ":dog-face",
+        ":frog",
+        ":horse"
+      ],
+      "fact": "A baby duck is called a duckling."
+    },
+    {
+      "level": 1,
+      "text": "Which animal carries a shell on its back?",
+      "picture": "-",
+      "answer": ":turtle",
+      "wrong": [
+        ":rabbit",
+        ":fox",
+        ":owl"
+      ],
+      "fact": "A turtle's shell is part of its body. It can never take it off."
+    },
+    {
+      "level": 1,
+      "text": "Which animal hops and has long ears?",
+      "picture": "-",
+      "answer": ":rabbit",
+      "wrong": [
+        ":snake",
+        ":elephant",
+        ":penguin"
+      ],
+      "fact": "Rabbits hop high in the air when they are happy."
+    },
+    {
+      "level": 1,
+      "text": "Which animal says \"woof\"?",
+      "picture": "-",
+      "answer": ":dog-face",
+      "wrong": [
+        ":cow-face",
+        ":chicken",
+        ":monkey-face"
+      ],
+      "fact": "Dogs can smell much better than people can."
+    },
+    {
+      "level": 1,
+      "text": "Which animal makes honey?",
+      "picture": "-",
+      "answer": ":honeybee",
+      "wrong": [
+        ":butterfly",
+        ":ant",
+        ":lady-beetle"
+      ],
+      "fact": "Bees make honey from the sweet nectar in flowers."
+    },
+    {
+      "level": 1,
+      "text": "Which animal has no legs?",
+      "picture": "-",
+      "answer": ":snake",
+      "wrong": [
+        ":dog-face",
+        ":frog",
+        ":cat-face"
+      ],
+      "fact": "Snakes slide along on their tummies."
+    },
+    {
+      "level": 1,
+      "text": "Which animal lays eggs that we eat?",
+      "picture": "-",
+      "answer": ":chicken",
+      "wrong": [
+        ":cow",
+        ":pig",
+        ":horse"
+      ],
+      "fact": "A baby chicken is called a chick."
+    },
+    {
+      "level": 1,
+      "text": "Which animal loves to climb trees and swing?",
+      "picture": "-",
+      "answer": ":monkey",
+      "wrong": [
+        ":cow",
+        ":penguin",
+        ":fish"
+      ],
+      "fact": "Many monkeys use their tails to help them balance."
+    },
+    {
+      "level": 1,
+      "text": "Which animal is orange with black stripes?",
+      "picture": "-",
+      "answer": ":tiger",
+      "wrong": [
+        ":lion",
+        ":elephant",
+        ":panda"
+      ],
+      "fact": "Tigers love to swim, even though they are cats."
+    },
+    {
+      "level": 2,
+      "text": "What is a baby dog called?",
+      "picture": ":dog-face",
+      "answer": "Puppy",
+      "wrong": [
+        "Kitten",
+        "Calf",
+        "Chick"
+      ],
+      "fact": "Puppies are born with their eyes closed."
+    },
+    {
+      "level": 2,
+      "text": "What is a baby cat called?",
+      "picture": ":cat-face",
+      "answer": "Kitten",
+      "wrong": [
+        "Puppy",
+        "Cub",
+        "Foal"
+      ],
+      "fact": "Kittens spend most of the day asleep."
+    },
+    {
+      "level": 2,
+      "text": "What does a caterpillar turn into?",
+      "picture": ":bug",
+      "answer": "A butterfly or moth",
+      "wrong": [
+        "A bird",
+        "A spider",
+        "A frog"
+      ],
+      "fact": "The change is called metamorphosis."
+    },
+    {
+      "level": 2,
+      "text": "How many legs does a spider have?",
+      "picture": ":spider",
+      "answer": "8",
+      "wrong": [
+        "6",
+        "4",
+        "10"
+      ],
+      "fact": "Spiders have 8 legs. Insects have 6."
+    },
+    {
+      "level": 2,
+      "text": "What does a panda eat most?",
+      "picture": ":panda",
+      "answer": "Bamboo",
+      "wrong": [
+        "Fish",
+        "Honey",
+        "Carrots"
+      ],
+      "fact": "Pandas can eat bamboo for more than 10 hours a day."
+    },
+    {
+      "level": 2,
+      "text": "Where do penguins live?",
+      "picture": ":penguin",
+      "answer": "Mostly in the south of the world",
+      "wrong": [
+        "At the North Pole",
+        "Up in tall trees",
+        "Deep in caves"
+      ],
+      "fact": "Wild polar bears and penguins never meet. They live at opposite ends of the world."
+    },
+    {
+      "level": 2,
+      "text": "What do we call a baby frog that swims?",
+      "picture": ":frog",
+      "answer": "Tadpole",
+      "wrong": [
+        "Duckling",
+        "Lamb",
+        "Kid"
+      ],
+      "fact": "Tadpoles grow legs and lose their tails."
+    },
+    {
+      "level": 2,
+      "text": "Which bird cannot fly?",
+      "picture": "-",
+      "answer": ":penguin",
+      "wrong": [
+        ":owl",
+        ":duck",
+        ":eagle"
+      ],
+      "fact": "Penguins cannot fly, but they are great swimmers."
+    },
+    {
+      "level": 2,
+      "text": "What does a cow give us to drink?",
+      "picture": ":cow",
+      "answer": "Milk",
+      "wrong": [
+        "Juice",
+        "Tea",
+        "Honey"
+      ],
+      "fact": "Cheese, butter and yoghurt can all be made from milk."
+    },
+    {
+      "level": 2,
+      "text": "What is a baby cow called?",
+      "picture": ":cow",
+      "answer": "Calf",
+      "wrong": [
+        "Foal",
+        "Lamb",
+        "Piglet"
+      ],
+      "fact": "A calf can stand up soon after it is born."
+    },
+    {
+      "level": 2,
+      "text": "What is a camel's hump full of?",
+      "picture": ":camel",
+      "answer": "Fat",
+      "wrong": [
+        "Water",
+        "Sand",
+        "Air"
+      ],
+      "fact": "The fat in the hump gives a camel energy when there is no food."
+    },
+    {
+      "level": 2,
+      "text": "Which animal is awake at night?",
+      "picture": "-",
+      "answer": ":owl",
+      "wrong": [
+        ":chicken",
+        ":butterfly",
+        ":rooster"
+      ],
+      "fact": "Animals that wake up at night are called nocturnal."
+    },
+    {
+      "level": 2,
+      "text": "How many legs does an insect have?",
+      "picture": ":ant",
+      "answer": "6",
+      "wrong": [
+        "8",
+        "4",
+        "2"
+      ],
+      "fact": "Ants, bees and butterflies are all insects."
+    },
+    {
+      "level": 2,
+      "text": "What does a fish use to breathe?",
+      "picture": ":fish",
+      "answer": "Gills",
+      "wrong": [
+        "Lungs",
+        "Its tail",
+        "Its fins"
+      ],
+      "fact": "Gills take oxygen out of the water."
+    },
+    {
+      "level": 2,
+      "text": "What does a kangaroo keep in its pouch?",
+      "picture": ":kangaroo",
+      "answer": "Its baby",
+      "wrong": [
+        "Its food",
+        "Its toys",
+        "Water"
+      ],
+      "fact": "A baby kangaroo is called a joey."
+    },
+    {
+      "level": 3,
+      "text": "What is the biggest animal in the world?",
+      "picture": ":whale",
+      "answer": "Blue whale",
+      "wrong": [
+        "African elephant",
+        "Great white shark",
+        "Giraffe"
+      ],
+      "fact": "A blue whale can be longer than two buses."
+    },
+    {
+      "level": 3,
+      "text": "What is the fastest animal on land?",
+      "picture": "-",
+      "answer": "Cheetah",
+      "wrong": [
+        "Lion",
+        "Horse",
+        "Kangaroo"
+      ],
+      "fact": "A cheetah can run about as fast as a car on a big road."
+    },
+    {
+      "level": 3,
+      "text": "What do we call an animal that eats only plants?",
+      "picture": ":cow",
+      "answer": "Herbivore",
+      "wrong": [
+        "Carnivore",
+        "Omnivore",
+        "Insect"
+      ],
+      "fact": "Cows, rabbits and elephants are herbivores."
+    },
+    {
+      "level": 3,
+      "text": "What do we call an animal that eats only meat?",
+      "picture": ":lion",
+      "answer": "Carnivore",
+      "wrong": [
+        "Herbivore",
+        "Omnivore",
+        "Mammal"
+      ],
+      "fact": "Lions are carnivores with sharp teeth for eating meat."
+    },
+    {
+      "level": 3,
+      "text": "Which of these is a mammal?",
+      "picture": "-",
+      "answer": ":dolphin",
+      "wrong": [
+        ":shark",
+        ":fish",
+        ":octopus"
+      ],
+      "fact": "Dolphins breathe air and feed their babies milk."
+    },
+    {
+      "level": 3,
+      "text": "Which of these is a reptile?",
+      "picture": "-",
+      "answer": ":crocodile",
+      "wrong": [
+        ":frog",
+        ":dolphin",
+        ":penguin"
+      ],
+      "fact": "Reptiles have scaly skin. Most of them lay eggs."
+    },
+    {
+      "level": 3,
+      "text": "Which of these is an amphibian?",
+      "picture": "-",
+      "answer": ":frog",
+      "wrong": [
+        ":snake",
+        ":turtle",
+        ":fish"
+      ],
+      "fact": "Amphibians start life in water and can live on land when they grow up."
+    },
+    {
+      "level": 3,
+      "text": "What is a group of lions called?",
+      "picture": ":lion",
+      "answer": "A pride",
+      "wrong": [
+        "A flock",
+        "A school",
+        "A herd"
+      ],
+      "fact": "Lions are the only cats that live in big family groups."
+    },
+    {
+      "level": 3,
+      "text": "What is a group of fish swimming together called?",
+      "picture": ":tropical-fish",
+      "answer": "A school",
+      "wrong": [
+        "A pack",
+        "A pride",
+        "A hive"
+      ],
+      "fact": "Swimming in a school helps to keep fish safe."
+    },
+    {
+      "level": 3,
+      "text": "How does a bat find its way in the dark?",
+      "picture": ":bat",
+      "answer": "It listens for echoes",
+      "wrong": [
+        "It uses a torch",
+        "It follows the stars",
+        "It feels with its feet"
+      ],
+      "fact": "A bat squeaks and listens to the sound bounce back."
+    },
+    {
+      "level": 3,
+      "text": "How many hearts does an octopus have?",
+      "picture": ":octopus",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "2",
+        "8"
+      ],
+      "fact": "Octopuses also have blue blood!"
+    },
+    {
+      "level": 3,
+      "text": "What do we call animals with a backbone?",
+      "picture": ":t-rex",
+      "answer": "Vertebrates",
+      "wrong": [
+        "Invertebrates",
+        "Insects",
+        "Shellfish"
+      ],
+      "fact": "You have a backbone, so you are a vertebrate too."
+    },
+    {
+      "level": 3,
+      "text": "Which animal can change colour?",
+      "picture": "-",
+      "answer": "Chameleon",
+      "wrong": [
+        "Goldfish",
+        "Rabbit",
+        "Penguin"
+      ],
+      "fact": "Chameleons change colour to show how they feel and to control their heat."
+    },
+    {
+      "level": 3,
+      "text": "What does \"extinct\" mean?",
+      "picture": ":sauropod",
+      "answer": "There are none left alive",
+      "wrong": [
+        "It is very big",
+        "It sleeps all winter",
+        "It lives in the sea"
+      ],
+      "fact": "Most dinosaurs died out about 66 million years ago."
+    },
+    {
+      "level": 3,
+      "text": "What do we call it when an animal sleeps all winter?",
+      "picture": ":hedgehog",
+      "answer": "Hibernation",
+      "wrong": [
+        "Migration",
+        "Vacation",
+        "Pollination"
+      ],
+      "fact": "Hedgehogs in cold countries hibernate until spring."
+    }
+  ],
+  "body": [
+    {
+      "level": 1,
+      "text": "What do you see with?",
+      "picture": "-",
+      "answer": ":eye",
+      "wrong": [
+        ":ear",
+        ":nose",
+        ":foot"
+      ],
+      "fact": "You blink thousands of times every day."
+    },
+    {
+      "level": 1,
+      "text": "What do you hear with?",
+      "picture": "-",
+      "answer": ":ear",
+      "wrong": [
+        ":eye",
+        ":tongue",
+        ":hand-with-fingers-splayed"
+      ],
+      "fact": "Your ears also help you to balance."
+    },
+    {
+      "level": 1,
+      "text": "What do you smell with?",
+      "picture": "-",
+      "answer": ":nose",
+      "wrong": [
+        ":ear",
+        ":foot",
+        ":eye"
+      ],
+      "fact": "Your nose helps you to taste food too."
+    },
+    {
+      "level": 1,
+      "text": "What do you taste with?",
+      "picture": "-",
+      "answer": ":tongue",
+      "wrong": [
+        ":ear",
+        ":eye",
+        ":foot"
+      ],
+      "fact": "Your tongue has thousands of taste buds."
+    },
+    {
+      "level": 1,
+      "text": "What do you wear on your feet?",
+      "picture": "-",
+      "answer": ":socks",
+      "wrong": [
+        ":glasses",
+        ":top-hat",
+        ":gloves"
+      ],
+      "fact": "Socks keep your feet warm and dry."
+    },
+    {
+      "level": 1,
+      "text": "What do you use to clean your teeth?",
+      "picture": "-",
+      "answer": ":toothbrush",
+      "wrong": [
+        ":hammer",
+        ":fork-and-knife",
+        ":pencil"
+      ],
+      "fact": "Brush your teeth twice a day, for two minutes."
+    },
+    {
+      "level": 1,
+      "text": "What do you use to wash your hands?",
+      "picture": "-",
+      "answer": ":soap",
+      "wrong": [
+        ":pencil",
+        ":scissors",
+        ":key"
+      ],
+      "fact": "Wash for as long as it takes to sing \"Happy Birthday\" twice."
+    },
+    {
+      "level": 1,
+      "text": "Where do you sleep?",
+      "picture": "-",
+      "answer": ":bed",
+      "wrong": [
+        ":bathtub",
+        ":chair",
+        ":toilet"
+      ],
+      "fact": "Your body grows and gets stronger when you sleep."
+    },
+    {
+      "level": 1,
+      "text": "How many fingers are on one hand?",
+      "picture": ":hand-with-fingers-splayed",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "4",
+        "10"
+      ],
+      "fact": "We count the thumb as one of the five."
+    },
+    {
+      "level": 1,
+      "text": "How many eyes do most people have?",
+      "picture": ":eyes",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "4"
+      ],
+      "fact": "Two eyes help you to tell how far away things are."
+    },
+    {
+      "level": 1,
+      "text": "What do you use to kick a ball?",
+      "picture": "-",
+      "answer": ":foot",
+      "wrong": [
+        ":ear",
+        ":nose",
+        ":hand-with-fingers-splayed"
+      ],
+      "fact": "Kicking a ball is good exercise."
+    },
+    {
+      "level": 1,
+      "text": "What do you use to bite food?",
+      "picture": "-",
+      "answer": ":tooth",
+      "wrong": [
+        ":ear",
+        ":foot",
+        ":eye"
+      ],
+      "fact": "Children have about 20 baby teeth."
+    },
+    {
+      "level": 1,
+      "text": "What helps you to see better?",
+      "picture": "-",
+      "answer": ":glasses",
+      "wrong": [
+        ":socks",
+        ":gloves",
+        ":crown"
+      ],
+      "fact": "Glasses help your eyes to see clearly."
+    },
+    {
+      "level": 1,
+      "text": "Which face is happy?",
+      "picture": "-",
+      "answer": ":grinning-face-with-big-eyes",
+      "wrong": [
+        ":crying-face",
+        ":angry-face",
+        ":sleeping-face"
+      ],
+      "fact": "Smiling can make other people smile too."
+    },
+    {
+      "level": 1,
+      "text": "Which face is sad?",
+      "picture": "-",
+      "answer": ":crying-face",
+      "wrong": [
+        ":grinning-face-with-big-eyes",
+        ":face-with-tears-of-joy",
+        ":sleeping-face"
+      ],
+      "fact": "It is okay to feel sad. Telling someone can help."
+    },
+    {
+      "level": 2,
+      "text": "What does your heart do?",
+      "picture": ":anatomical-heart",
+      "answer": "Pumps blood",
+      "wrong": [
+        "Helps you see",
+        "Digests food",
+        "Grows hair"
+      ],
+      "fact": "Your heart beats about 100,000 times a day."
+    },
+    {
+      "level": 2,
+      "text": "What do you use to breathe?",
+      "picture": "-",
+      "answer": ":lungs",
+      "wrong": [
+        ":bone",
+        ":brain",
+        ":foot"
+      ],
+      "fact": "When you breathe in, your lungs fill up like balloons."
+    },
+    {
+      "level": 2,
+      "text": "What do you use to think?",
+      "picture": "-",
+      "answer": ":brain",
+      "wrong": [
+        ":bone",
+        ":lungs",
+        ":tooth"
+      ],
+      "fact": "Your brain keeps working even when you are asleep."
+    },
+    {
+      "level": 2,
+      "text": "What holds your body up?",
+      "picture": ":bone",
+      "answer": "Your skeleton",
+      "wrong": [
+        "Your hair",
+        "Your skin",
+        "Your blood"
+      ],
+      "fact": "Without bones you would be floppy, like jelly."
+    },
+    {
+      "level": 2,
+      "text": "How many senses do we usually learn about?",
+      "picture": ":ear",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "4",
+        "8"
+      ],
+      "fact": "Sight, hearing, smell, taste and touch."
+    },
+    {
+      "level": 2,
+      "text": "Where does food go after you swallow it?",
+      "picture": ":cooked-rice",
+      "answer": "Your stomach",
+      "wrong": [
+        "Your lungs",
+        "Your brain",
+        "Your heart"
+      ],
+      "fact": "Your stomach mixes and mashes your food."
+    },
+    {
+      "level": 2,
+      "text": "Which part of your leg bends in the middle?",
+      "picture": ":leg",
+      "answer": "Knee",
+      "wrong": [
+        "Elbow",
+        "Wrist",
+        "Neck"
+      ],
+      "fact": "Your knee works like the hinge on a door."
+    },
+    {
+      "level": 2,
+      "text": "Which part of your arm bends in the middle?",
+      "picture": ":flexed-biceps",
+      "answer": "Elbow",
+      "wrong": [
+        "Knee",
+        "Ankle",
+        "Hip"
+      ],
+      "fact": "You cannot lick your own elbow. Well, most people can't!"
+    },
+    {
+      "level": 2,
+      "text": "What should you do before you eat?",
+      "picture": ":soap",
+      "answer": "Wash your hands",
+      "wrong": [
+        "Take a nap",
+        "Brush your hair",
+        "Put on a hat"
+      ],
+      "fact": "Washing gets rid of germs that can make you ill."
+    },
+    {
+      "level": 2,
+      "text": "What covers the whole outside of your body?",
+      "picture": "-",
+      "answer": "Skin",
+      "wrong": [
+        "Bones",
+        "Teeth",
+        "Muscles"
+      ],
+      "fact": "Skin is the largest organ of your body."
+    },
+    {
+      "level": 2,
+      "text": "What should you do when you sneeze?",
+      "picture": ":sneezing-face",
+      "answer": "Cover your nose and mouth",
+      "wrong": [
+        "Close your ears",
+        "Jump up and down",
+        "Hold your breath"
+      ],
+      "fact": "Sneeze into a tissue or your elbow."
+    },
+    {
+      "level": 2,
+      "text": "How many toes do most people have?",
+      "picture": ":foot",
+      "answer": "10",
+      "wrong": [
+        "5",
+        "8",
+        "12"
+      ],
+      "fact": "Your toes help you to balance when you walk."
+    },
+    {
+      "level": 2,
+      "text": "What happens to your baby teeth?",
+      "picture": ":tooth",
+      "answer": "They fall out and new ones grow",
+      "wrong": [
+        "They turn into bones",
+        "They stay forever",
+        "They shrink"
+      ],
+      "fact": "Most children lose their first tooth when they are about six."
+    },
+    {
+      "level": 2,
+      "text": "Which is the best drink when you are thirsty?",
+      "picture": "-",
+      "answer": "Water",
+      "wrong": [
+        "Fizzy drink",
+        "Coffee",
+        "Milkshake"
+      ],
+      "fact": "More than half of your body is water."
+    },
+    {
+      "level": 2,
+      "text": "What protects your head when you ride a bike?",
+      "picture": ":bicycle",
+      "answer": "A helmet",
+      "wrong": [
+        "A scarf",
+        "A crown",
+        "A ribbon"
+      ],
+      "fact": "Always do up the strap on your helmet."
+    },
+    {
+      "level": 3,
+      "text": "About how many bones does a grown-up have?",
+      "picture": ":bone",
+      "answer": "206",
+      "wrong": [
+        "50",
+        "100",
+        "1,000"
+      ],
+      "fact": "Babies are born with more bones. Some join together as they grow."
+    },
+    {
+      "level": 3,
+      "text": "What is the largest organ inside your body?",
+      "picture": "-",
+      "answer": "Liver",
+      "wrong": [
+        "Heart",
+        "Stomach",
+        "Brain"
+      ],
+      "fact": "Your liver helps to clean your blood."
+    },
+    {
+      "level": 3,
+      "text": "What carries oxygen around your body?",
+      "picture": ":drop-of-blood",
+      "answer": "Blood",
+      "wrong": [
+        "Hair",
+        "Bones",
+        "Skin"
+      ],
+      "fact": "Red blood cells pick up oxygen in your lungs."
+    },
+    {
+      "level": 3,
+      "text": "Where is the smallest bone in your body?",
+      "picture": "-",
+      "answer": "In your ear",
+      "wrong": [
+        "In your toe",
+        "In your finger",
+        "In your nose"
+      ],
+      "fact": "It is called the stirrup, and it is smaller than a grain of rice."
+    },
+    {
+      "level": 3,
+      "text": "What do your muscles do?",
+      "picture": ":flexed-biceps",
+      "answer": "Help you to move",
+      "wrong": [
+        "Help you to hear",
+        "Make your blood",
+        "Digest your food"
+      ],
+      "fact": "You use lots of muscles just to smile."
+    },
+    {
+      "level": 3,
+      "text": "What is the bone around your brain called?",
+      "picture": ":brain",
+      "answer": "Skull",
+      "wrong": [
+        "Rib",
+        "Spine",
+        "Hip"
+      ],
+      "fact": "Your skull is like a built-in helmet."
+    },
+    {
+      "level": 3,
+      "text": "Which bones protect your heart and lungs?",
+      "picture": ":lungs",
+      "answer": "Ribs",
+      "wrong": [
+        "Fingers",
+        "Knees",
+        "Toes"
+      ],
+      "fact": "Most people have 12 pairs of ribs."
+    },
+    {
+      "level": 3,
+      "text": "What do we call the black circle in your eye?",
+      "picture": ":eye",
+      "answer": "Pupil",
+      "wrong": [
+        "Lens",
+        "Iris",
+        "Eyelash"
+      ],
+      "fact": "Your pupils get bigger in the dark to let in more light."
+    },
+    {
+      "level": 3,
+      "text": "What is the coloured part of your eye called?",
+      "picture": ":eye",
+      "answer": "Iris",
+      "wrong": [
+        "Pupil",
+        "Eyelid",
+        "Tear"
+      ],
+      "fact": "Every person's iris has its own pattern."
+    },
+    {
+      "level": 3,
+      "text": "What can too much sugar do to your teeth?",
+      "picture": ":candy",
+      "answer": "Make holes in them",
+      "wrong": [
+        "Make them grow",
+        "Make them stronger",
+        "Turn them blue"
+      ],
+      "fact": "The holes are called cavities."
+    },
+    {
+      "level": 3,
+      "text": "Which vitamin does your skin make in sunshine?",
+      "picture": ":sun",
+      "answer": "Vitamin D",
+      "wrong": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin K"
+      ],
+      "fact": "Vitamin D helps to make your bones strong."
+    },
+    {
+      "level": 3,
+      "text": "What does your body do to cool down?",
+      "picture": ":hot-face",
+      "answer": "Sweats",
+      "wrong": [
+        "Shivers",
+        "Sneezes",
+        "Yawns"
+      ],
+      "fact": "When sweat dries, it takes heat away from your skin."
+    },
+    {
+      "level": 3,
+      "text": "What sends messages from your brain to your body?",
+      "picture": ":brain",
+      "answer": "Nerves",
+      "wrong": [
+        "Veins",
+        "Teeth",
+        "Nails"
+      ],
+      "fact": "Some nerve messages go faster than a racing car."
+    },
+    {
+      "level": 3,
+      "text": "What do your kidneys make?",
+      "picture": "-",
+      "answer": "Urine (wee)",
+      "wrong": [
+        "Blood",
+        "Tears",
+        "Spit"
+      ],
+      "fact": "Kidneys take waste and extra water out of your blood."
+    },
+    {
+      "level": 3,
+      "text": "What is the normal body temperature?",
+      "picture": ":thermometer",
+      "answer": "About 37 °C",
+      "wrong": [
+        "About 20 °C",
+        "About 50 °C",
+        "About 100 °C"
+      ],
+      "fact": "A higher temperature is called a fever."
+    }
+  ],
+  "food": [
+    {
+      "level": 1,
+      "text": "Which one is a fruit?",
+      "picture": "-",
+      "answer": ":banana",
+      "wrong": [
+        ":bread",
+        ":cheese-wedge",
+        ":egg"
+      ],
+      "fact": "Bananas grow in big bunches."
+    },
+    {
+      "level": 1,
+      "text": "Which one is a carrot?",
+      "picture": "-",
+      "answer": ":carrot",
+      "wrong": [
+        ":tomato",
+        ":broccoli",
+        ":cucumber"
+      ],
+      "fact": "The part of the carrot that we eat grows under the ground."
+    },
+    {
+      "level": 1,
+      "text": "Which food comes from a hen?",
+      "picture": ":chicken",
+      "answer": ":egg",
+      "wrong": [
+        ":bread",
+        ":red-apple",
+        ":cheese-wedge"
+      ],
+      "fact": "Some hens lay an egg nearly every day."
+    },
+    {
+      "level": 1,
+      "text": "Which one is very cold?",
+      "picture": "-",
+      "answer": ":ice-cream",
+      "wrong": [
+        ":pizza",
+        ":steaming-bowl",
+        ":hot-beverage"
+      ],
+      "fact": "Ice cream melts when it gets warm."
+    },
+    {
+      "level": 1,
+      "text": "Which one is yellow and sour?",
+      "picture": "-",
+      "answer": ":lemon",
+      "wrong": [
+        ":grapes",
+        ":strawberry",
+        ":watermelon"
+      ],
+      "fact": "Lemons can make your face go all funny!"
+    },
+    {
+      "level": 1,
+      "text": "What do rabbits love to nibble?",
+      "picture": ":rabbit",
+      "answer": ":leafy-green",
+      "wrong": [
+        ":pizza",
+        ":doughnut",
+        ":cheese-wedge"
+      ],
+      "fact": "Rabbits mostly eat grass and leaves."
+    },
+    {
+      "level": 1,
+      "text": "Which one is an apple?",
+      "picture": "-",
+      "answer": ":red-apple",
+      "wrong": [
+        ":pineapple",
+        ":cherries",
+        ":grapes"
+      ],
+      "fact": "Apples float in water."
+    },
+    {
+      "level": 1,
+      "text": "Which one is green like a little tree?",
+      "picture": "-",
+      "answer": ":broccoli",
+      "wrong": [
+        ":carrot",
+        ":tomato",
+        ":banana"
+      ],
+      "fact": "Broccoli is really a bunch of flower buds."
+    },
+    {
+      "level": 1,
+      "text": "Which one do we eat with a spoon?",
+      "picture": "-",
+      "answer": ":bowl-with-spoon",
+      "wrong": [
+        ":sandwich",
+        ":red-apple",
+        ":cookie"
+      ],
+      "fact": "A spoon is good for runny food."
+    },
+    {
+      "level": 1,
+      "text": "Which one is a pizza?",
+      "picture": "-",
+      "answer": ":pizza",
+      "wrong": [
+        ":hamburger",
+        ":taco",
+        ":sandwich"
+      ],
+      "fact": "Pizza comes from Italy."
+    },
+    {
+      "level": 1,
+      "text": "Which one is a drink?",
+      "picture": "-",
+      "answer": ":glass-of-milk",
+      "wrong": [
+        ":bread",
+        ":carrot",
+        ":cheese-wedge"
+      ],
+      "fact": "Milk is good for your bones and teeth."
+    },
+    {
+      "level": 1,
+      "text": "Which fruit has tiny seeds on the outside?",
+      "picture": "-",
+      "answer": ":strawberry",
+      "wrong": [
+        ":red-apple",
+        ":watermelon",
+        ":cherries"
+      ],
+      "fact": "One strawberry has about 200 seeds."
+    },
+    {
+      "level": 1,
+      "text": "Which one is green outside and red inside?",
+      "picture": "-",
+      "answer": ":watermelon",
+      "wrong": [
+        ":banana",
+        ":carrot",
+        ":lemon"
+      ],
+      "fact": "Watermelons are mostly water."
+    },
+    {
+      "level": 1,
+      "text": "Which one is a birthday treat?",
+      "picture": "-",
+      "answer": ":birthday-cake",
+      "wrong": [
+        ":broccoli",
+        ":onion",
+        ":potato"
+      ],
+      "fact": "People blow out the candles and make a wish."
+    },
+    {
+      "level": 1,
+      "text": "Which fruit has spiky leaves on top?",
+      "picture": "-",
+      "answer": ":pineapple",
+      "wrong": [
+        ":red-apple",
+        ":grapes",
+        ":peach"
+      ],
+      "fact": "A pineapple grows close to the ground, not on a tree."
+    },
+    {
+      "level": 2,
+      "text": "Where do apples grow?",
+      "picture": ":red-apple",
+      "answer": "On trees",
+      "wrong": [
+        "Under the ground",
+        "In the sea",
+        "On vines"
+      ],
+      "fact": "There are thousands of kinds of apple."
+    },
+    {
+      "level": 2,
+      "text": "Where do potatoes grow?",
+      "picture": ":potato",
+      "answer": "Under the ground",
+      "wrong": [
+        "On trees",
+        "In the sea",
+        "On bushes"
+      ],
+      "fact": "Chips are made from potatoes."
+    },
+    {
+      "level": 2,
+      "text": "What is bread made from?",
+      "picture": ":bread",
+      "answer": "Flour",
+      "wrong": [
+        "Milk",
+        "Rice",
+        "Sugar"
+      ],
+      "fact": "Flour is made by grinding up grains, like wheat."
+    },
+    {
+      "level": 2,
+      "text": "What is cheese made from?",
+      "picture": ":cheese-wedge",
+      "answer": "Milk",
+      "wrong": [
+        "Eggs",
+        "Flour",
+        "Honey"
+      ],
+      "fact": "Cheese can be made from the milk of cows, goats or sheep."
+    },
+    {
+      "level": 2,
+      "text": "What are chips (French fries) made from?",
+      "picture": ":french-fries",
+      "answer": "Potatoes",
+      "wrong": [
+        "Carrots",
+        "Bread",
+        "Cheese"
+      ],
+      "fact": "People all over the world love to eat chips."
+    },
+    {
+      "level": 2,
+      "text": "Which food do bees make?",
+      "picture": ":honeybee",
+      "answer": "Honey",
+      "wrong": [
+        "Jam",
+        "Sugar",
+        "Butter"
+      ],
+      "fact": "Bees visit many flowers to make one spoonful of honey."
+    },
+    {
+      "level": 2,
+      "text": "What do we call the first meal of the day?",
+      "picture": ":sunrise",
+      "answer": "Breakfast",
+      "wrong": [
+        "Lunch",
+        "Dinner",
+        "Supper"
+      ],
+      "fact": "The word means to \"break the fast\" after a long night."
+    },
+    {
+      "level": 2,
+      "text": "What are raisins made from?",
+      "picture": ":grapes",
+      "answer": "Dried grapes",
+      "wrong": [
+        "Dried plums",
+        "Dried apples",
+        "Dried cherries"
+      ],
+      "fact": "Grapes dry in the sun and become raisins."
+    },
+    {
+      "level": 2,
+      "text": "Which vegetable can make you cry when you cut it?",
+      "picture": "-",
+      "answer": ":onion",
+      "wrong": [
+        ":carrot",
+        ":potato",
+        ":cucumber"
+      ],
+      "fact": "Onions let out a gas that stings your eyes."
+    },
+    {
+      "level": 2,
+      "text": "Which one is a vegetable?",
+      "picture": "-",
+      "answer": ":carrot",
+      "wrong": [
+        ":strawberry",
+        ":banana",
+        ":cherries"
+      ],
+      "fact": "Eating many colours of fruit and vegetables is good for you."
+    },
+    {
+      "level": 2,
+      "text": "What is popcorn made from?",
+      "picture": ":popcorn",
+      "answer": "Corn",
+      "wrong": [
+        "Rice",
+        "Potatoes",
+        "Bread"
+      ],
+      "fact": "Water inside the corn turns to steam and makes it pop."
+    },
+    {
+      "level": 2,
+      "text": "What is chocolate made from?",
+      "picture": ":chocolate-bar",
+      "answer": "Cocoa beans",
+      "wrong": [
+        "Coffee beans",
+        "Grapes",
+        "Brown bread"
+      ],
+      "fact": "Cocoa beans grow inside big pods on trees."
+    },
+    {
+      "level": 2,
+      "text": "Which food is good for strong bones?",
+      "picture": ":bone",
+      "answer": "Milk and cheese",
+      "wrong": [
+        "Sweets",
+        "Chips",
+        "Fizzy drinks"
+      ],
+      "fact": "They have calcium in them, which helps bones to grow."
+    },
+    {
+      "level": 2,
+      "text": "Which grain is used to make sushi?",
+      "picture": ":sushi",
+      "answer": "Rice",
+      "wrong": [
+        "Corn",
+        "Oats",
+        "Wheat"
+      ],
+      "fact": "Sushi comes from Japan."
+    },
+    {
+      "level": 2,
+      "text": "What do we call someone who cooks in a restaurant?",
+      "picture": ":cook",
+      "answer": "A chef",
+      "wrong": [
+        "A pilot",
+        "A dentist",
+        "A farmer"
+      ],
+      "fact": "Many chefs wear a tall white hat."
+    },
+    {
+      "level": 3,
+      "text": "Which country does sushi come from?",
+      "picture": ":sushi",
+      "answer": "Japan",
+      "wrong": [
+        "Italy",
+        "Mexico",
+        "France"
+      ],
+      "fact": "Sushi rice is mixed with a little vinegar."
+    },
+    {
+      "level": 3,
+      "text": "Which country does pizza come from?",
+      "picture": ":pizza",
+      "answer": "Italy",
+      "wrong": [
+        "India",
+        "Japan",
+        "Brazil"
+      ],
+      "fact": "The city of Naples is famous for its pizza."
+    },
+    {
+      "level": 3,
+      "text": "Which country do tacos come from?",
+      "picture": ":taco",
+      "answer": "Mexico",
+      "wrong": [
+        "China",
+        "Egypt",
+        "Spain"
+      ],
+      "fact": "Tacos are made with a flat bread called a tortilla."
+    },
+    {
+      "level": 3,
+      "text": "Which vitamin are oranges famous for?",
+      "picture": ":tangerine",
+      "answer": "Vitamin C",
+      "wrong": [
+        "Vitamin D",
+        "Vitamin K",
+        "Vitamin B12"
+      ],
+      "fact": "Vitamin C helps cuts to heal."
+    },
+    {
+      "level": 3,
+      "text": "Which of these is really a fruit?",
+      "picture": "-",
+      "answer": ":tomato",
+      "wrong": [
+        ":carrot",
+        ":potato",
+        ":onion"
+      ],
+      "fact": "A fruit grows from a flower and has seeds inside."
+    },
+    {
+      "level": 3,
+      "text": "Which part of the carrot plant do we usually eat?",
+      "picture": ":carrot",
+      "answer": "The root",
+      "wrong": [
+        "The leaf",
+        "The flower",
+        "The seed"
+      ],
+      "fact": "Beetroot and radishes are roots too."
+    },
+    {
+      "level": 3,
+      "text": "What do plants use to make their own food?",
+      "picture": ":seedling",
+      "answer": "Sunlight, water and air",
+      "wrong": [
+        "Soil only",
+        "Sugar and milk",
+        "Moonlight"
+      ],
+      "fact": "This is called photosynthesis."
+    },
+    {
+      "level": 3,
+      "text": "Which food gives you the most protein?",
+      "picture": "-",
+      "answer": ":egg",
+      "wrong": [
+        ":lemon",
+        ":cucumber",
+        ":lollipop"
+      ],
+      "fact": "Protein helps your body to grow and mend itself."
+    },
+    {
+      "level": 3,
+      "text": "What makes bread dough rise?",
+      "picture": ":bread",
+      "answer": "Yeast",
+      "wrong": [
+        "Salt",
+        "Water",
+        "Butter"
+      ],
+      "fact": "Yeast is alive! It makes tiny bubbles of gas in the dough."
+    },
+    {
+      "level": 3,
+      "text": "What is tofu made from?",
+      "picture": "-",
+      "answer": "Soya beans",
+      "wrong": [
+        "Potatoes",
+        "Rice",
+        "Eggs"
+      ],
+      "fact": "Tofu has been eaten in China for about 2,000 years."
+    },
+    {
+      "level": 3,
+      "text": "Which spicy food has something called capsaicin in it?",
+      "picture": "-",
+      "answer": ":hot-pepper",
+      "wrong": [
+        ":cucumber",
+        ":banana",
+        ":grapes"
+      ],
+      "fact": "Birds cannot taste the heat in chillies."
+    },
+    {
+      "level": 3,
+      "text": "What does a vegetarian not eat?",
+      "picture": ":green-salad",
+      "answer": "Meat",
+      "wrong": [
+        "Fruit",
+        "Bread",
+        "Rice"
+      ],
+      "fact": "Many vegetarians still eat eggs and milk."
+    },
+    {
+      "level": 3,
+      "text": "What is a dried plum called?",
+      "picture": "-",
+      "answer": "Prune",
+      "wrong": [
+        "Raisin",
+        "Date",
+        "Fig"
+      ],
+      "fact": "Raisins are dried grapes, and prunes are dried plums."
+    },
+    {
+      "level": 3,
+      "text": "What do we call food that grows without man-made chemicals?",
+      "picture": ":leafy-green",
+      "answer": "Organic",
+      "wrong": [
+        "Frozen",
+        "Instant",
+        "Canned"
+      ],
+      "fact": "Organic farmers use natural ways to feed the soil."
+    },
+    {
+      "level": 3,
+      "text": "Why do we keep milk in the fridge?",
+      "picture": ":glass-of-milk",
+      "answer": "Cold slows down germs",
+      "wrong": [
+        "It tastes sweeter",
+        "It gets thicker",
+        "It turns into cheese"
+      ],
+      "fact": "Germs grow fast in warm food."
+    }
+  ],
+  "shapes": [
+    {
+      "level": 1,
+      "text": "Which one is a circle?",
+      "picture": "-",
+      "answer": ":s-circle",
+      "wrong": [
+        ":s-square",
+        ":s-triangle",
+        ":s-star"
+      ],
+      "fact": "A circle is round, like a wheel."
+    },
+    {
+      "level": 1,
+      "text": "Which one is a square?",
+      "picture": "-",
+      "answer": ":s-square",
+      "wrong": [
+        ":s-circle",
+        ":s-triangle",
+        ":s-heart"
+      ],
+      "fact": "A square has four sides that are all the same length."
+    },
+    {
+      "level": 1,
+      "text": "Which one is a triangle?",
+      "picture": "-",
+      "answer": ":s-triangle",
+      "wrong": [
+        ":s-square",
+        ":s-circle",
+        ":s-star"
+      ],
+      "fact": "A triangle has three sides and three corners."
+    },
+    {
+      "level": 1,
+      "text": "Which one is a star?",
+      "picture": "-",
+      "answer": ":s-star",
+      "wrong": [
+        ":s-heart",
+        ":s-circle",
+        ":s-square"
+      ],
+      "fact": "We draw stars with points, but real stars are round."
+    },
+    {
+      "level": 1,
+      "text": "Which one is a heart?",
+      "picture": "-",
+      "answer": ":s-heart",
+      "wrong": [
+        ":s-star",
+        ":s-triangle",
+        ":s-circle"
+      ],
+      "fact": "People draw hearts to say \"I love you\"."
+    },
+    {
+      "level": 1,
+      "text": "Which one is red?",
+      "picture": "-",
+      "answer": ":c-red",
+      "wrong": [
+        ":c-blue",
+        ":c-green",
+        ":c-yellow"
+      ],
+      "fact": "Strawberries and tomatoes are red."
+    },
+    {
+      "level": 1,
+      "text": "Which one is blue?",
+      "picture": "-",
+      "answer": ":c-blue",
+      "wrong": [
+        ":c-red",
+        ":c-yellow",
+        ":c-orange"
+      ],
+      "fact": "A clear sky in the day is blue."
+    },
+    {
+      "level": 1,
+      "text": "Which one is green?",
+      "picture": "-",
+      "answer": ":c-green",
+      "wrong": [
+        ":c-purple",
+        ":c-red",
+        ":c-blue"
+      ],
+      "fact": "Most leaves are green."
+    },
+    {
+      "level": 1,
+      "text": "Which one is yellow?",
+      "picture": "-",
+      "answer": ":c-yellow",
+      "wrong": [
+        ":c-green",
+        ":c-blue",
+        ":c-pink"
+      ],
+      "fact": "Bananas turn yellow when they are ripe."
+    },
+    {
+      "level": 1,
+      "text": "Which one is purple?",
+      "picture": "-",
+      "answer": ":c-purple",
+      "wrong": [
+        ":c-yellow",
+        ":c-green",
+        ":c-orange"
+      ],
+      "fact": "Some grapes are purple."
+    },
+    {
+      "level": 1,
+      "text": "What colour is a ripe banana?",
+      "picture": ":banana",
+      "answer": ":c-yellow",
+      "wrong": [
+        ":c-blue",
+        ":c-pink",
+        ":c-purple"
+      ],
+      "fact": "Bananas are green before they are ripe."
+    },
+    {
+      "level": 1,
+      "text": "What colour is a frog like this one?",
+      "picture": ":frog",
+      "answer": ":c-green",
+      "wrong": [
+        ":c-red",
+        ":c-purple",
+        ":c-orange"
+      ],
+      "fact": "Green helps a frog to hide in the leaves."
+    },
+    {
+      "level": 1,
+      "text": "Which one is round like a ball?",
+      "picture": "-",
+      "answer": ":soccer-ball",
+      "wrong": [
+        ":books",
+        ":door",
+        ":envelope"
+      ],
+      "fact": "A round shape can roll in every direction."
+    },
+    {
+      "level": 1,
+      "text": "What colour is this carrot?",
+      "picture": ":carrot",
+      "answer": ":c-orange",
+      "wrong": [
+        ":c-blue",
+        ":c-green",
+        ":c-pink"
+      ],
+      "fact": "Some carrots are purple, yellow or white!"
+    },
+    {
+      "level": 1,
+      "text": "Which one is black?",
+      "picture": "-",
+      "answer": ":c-black",
+      "wrong": [
+        ":c-white",
+        ":c-yellow",
+        ":c-pink"
+      ],
+      "fact": "The night sky looks black."
+    },
+    {
+      "level": 2,
+      "text": "How many sides does a triangle have?",
+      "picture": ":s-triangle",
+      "answer": "3",
+      "wrong": [
+        "4",
+        "5",
+        "2"
+      ],
+      "fact": "\"Tri\" means three, like the three wheels on a tricycle."
+    },
+    {
+      "level": 2,
+      "text": "How many corners does a square have?",
+      "picture": ":s-square",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "6"
+      ],
+      "fact": "All four corners of a square are the same."
+    },
+    {
+      "level": 2,
+      "text": "How many sides does a pentagon have?",
+      "picture": ":s-pentagon",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "6",
+        "8"
+      ],
+      "fact": "\"Penta\" means five."
+    },
+    {
+      "level": 2,
+      "text": "Which one is a rectangle?",
+      "picture": "-",
+      "answer": ":s-rectangle",
+      "wrong": [
+        ":s-oval",
+        ":s-triangle",
+        ":s-pentagon"
+      ],
+      "fact": "Most doors are rectangles."
+    },
+    {
+      "level": 2,
+      "text": "Which one is an oval?",
+      "picture": "-",
+      "answer": ":s-oval",
+      "wrong": [
+        ":s-square",
+        ":s-hexagon",
+        ":s-rectangle"
+      ],
+      "fact": "An oval looks like a stretched circle."
+    },
+    {
+      "level": 2,
+      "text": "Red and yellow make which colour?",
+      "picture": "-",
+      "answer": ":c-orange",
+      "wrong": [
+        ":c-green",
+        ":c-purple",
+        ":c-blue"
+      ],
+      "fact": "Try it with paint!"
+    },
+    {
+      "level": 2,
+      "text": "Blue and yellow make which colour?",
+      "picture": "-",
+      "answer": ":c-green",
+      "wrong": [
+        ":c-orange",
+        ":c-purple",
+        ":c-pink"
+      ],
+      "fact": "The more yellow you add, the lighter the green."
+    },
+    {
+      "level": 2,
+      "text": "Red and blue make which colour?",
+      "picture": "-",
+      "answer": ":c-purple",
+      "wrong": [
+        ":c-green",
+        ":c-orange",
+        ":c-yellow"
+      ],
+      "fact": "Purple used to be a colour for kings and queens."
+    },
+    {
+      "level": 2,
+      "text": "Red and white make which colour?",
+      "picture": "-",
+      "answer": ":c-pink",
+      "wrong": [
+        ":c-purple",
+        ":c-orange",
+        ":c-green"
+      ],
+      "fact": "Adding white makes any colour lighter."
+    },
+    {
+      "level": 2,
+      "text": "What shape is a slice of pizza?",
+      "picture": ":pizza",
+      "answer": "Like a triangle",
+      "wrong": [
+        "Like a star",
+        "Like a square",
+        "Like a heart"
+      ],
+      "fact": "If you put all the slices together, you get a circle."
+    },
+    {
+      "level": 2,
+      "text": "What shape is a wheel?",
+      "picture": ":bicycle",
+      "answer": "Circle",
+      "wrong": [
+        "Square",
+        "Triangle",
+        "Star"
+      ],
+      "fact": "Wheels are circles so that they roll smoothly."
+    },
+    {
+      "level": 2,
+      "text": "What shape is an egg?",
+      "picture": ":egg",
+      "answer": "Oval",
+      "wrong": [
+        "Square",
+        "Triangle",
+        "Star"
+      ],
+      "fact": "Because of its shape, an egg rolls in a little circle."
+    },
+    {
+      "level": 2,
+      "text": "How many corners does a circle have?",
+      "picture": ":s-circle",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "2",
+        "4"
+      ],
+      "fact": "A circle is one smooth curve with no corners."
+    },
+    {
+      "level": 2,
+      "text": "What do you get if you mix black and white paint?",
+      "picture": "-",
+      "answer": ":c-grey",
+      "wrong": [
+        ":c-brown",
+        ":c-pink",
+        ":c-blue"
+      ],
+      "fact": "More white makes a lighter grey."
+    },
+    {
+      "level": 2,
+      "text": "How many sides does a rectangle have?",
+      "picture": ":s-rectangle",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "6"
+      ],
+      "fact": "A rectangle has two long sides and two short sides."
+    },
+    {
+      "level": 3,
+      "text": "How many sides does a hexagon have?",
+      "picture": ":s-hexagon",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "7",
+        "8"
+      ],
+      "fact": "The cells in a honeycomb are hexagons."
+    },
+    {
+      "level": 3,
+      "text": "How many sides does an octagon have?",
+      "picture": ":s-octagon",
+      "answer": "8",
+      "wrong": [
+        "6",
+        "7",
+        "10"
+      ],
+      "fact": "\"Octo\" means eight, like the arms of an octopus."
+    },
+    {
+      "level": 3,
+      "text": "Which one is a hexagon?",
+      "picture": "-",
+      "answer": ":s-hexagon",
+      "wrong": [
+        ":s-pentagon",
+        ":s-octagon",
+        ":s-square"
+      ],
+      "fact": "Count the sides to check. A hexagon has six."
+    },
+    {
+      "level": 3,
+      "text": "What 3D shape is a football?",
+      "picture": ":soccer-ball",
+      "answer": "Sphere",
+      "wrong": [
+        "Cube",
+        "Cone",
+        "Cylinder"
+      ],
+      "fact": "The Earth is nearly a sphere too."
+    },
+    {
+      "level": 3,
+      "text": "What 3D shape is a dice?",
+      "picture": ":game-die",
+      "answer": "Cube",
+      "wrong": [
+        "Sphere",
+        "Cone",
+        "Pyramid"
+      ],
+      "fact": "A cube has six square faces."
+    },
+    {
+      "level": 3,
+      "text": "What 3D shape is a tin can?",
+      "picture": ":canned-food",
+      "answer": "Cylinder",
+      "wrong": [
+        "Cube",
+        "Cone",
+        "Sphere"
+      ],
+      "fact": "A cylinder has a circle at each end."
+    },
+    {
+      "level": 3,
+      "text": "What 3D shape holds an ice cream?",
+      "picture": ":soft-ice-cream",
+      "answer": "Cone",
+      "wrong": [
+        "Cube",
+        "Sphere",
+        "Cylinder"
+      ],
+      "fact": "A cone has a circle at one end and a point at the other."
+    },
+    {
+      "level": 3,
+      "text": "How many faces does a cube have?",
+      "picture": ":game-die",
+      "answer": "6",
+      "wrong": [
+        "4",
+        "8",
+        "12"
+      ],
+      "fact": "Opposite faces of a dice always add up to 7."
+    },
+    {
+      "level": 3,
+      "text": "How many colours do people say are in a rainbow?",
+      "picture": ":rainbow",
+      "answer": "7",
+      "wrong": [
+        "5",
+        "6",
+        "10"
+      ],
+      "fact": "Red, orange, yellow, green, blue, indigo and violet."
+    },
+    {
+      "level": 3,
+      "text": "What colour is at the top of a rainbow?",
+      "picture": ":rainbow",
+      "answer": ":c-red",
+      "wrong": [
+        ":c-blue",
+        ":c-green",
+        ":c-purple"
+      ],
+      "fact": "Red is always on the outside of the main rainbow."
+    },
+    {
+      "level": 3,
+      "text": "Which three are the primary paint colours?",
+      "picture": ":artist-palette",
+      "answer": "Red, yellow, blue",
+      "wrong": [
+        "Green, orange, purple",
+        "Black, white, grey",
+        "Pink, brown, gold"
+      ],
+      "fact": "Mixing primary colours gives you many other colours."
+    },
+    {
+      "level": 3,
+      "text": "Which shape has exactly one curved side and no corners?",
+      "picture": "-",
+      "answer": ":s-circle",
+      "wrong": [
+        ":s-triangle",
+        ":s-rectangle",
+        ":s-pentagon"
+      ],
+      "fact": "The line all the way round a circle is called the circumference."
+    },
+    {
+      "level": 3,
+      "text": "How many lines of symmetry does a square have?",
+      "picture": ":s-square",
+      "answer": "4",
+      "wrong": [
+        "1",
+        "2",
+        "3"
+      ],
+      "fact": "Fold a paper square in half in four different ways to see them."
+    },
+    {
+      "level": 3,
+      "text": "What do we call the distance across the middle of a circle?",
+      "picture": ":s-circle",
+      "answer": "Diameter",
+      "wrong": [
+        "Corner",
+        "Edge",
+        "Angle"
+      ],
+      "fact": "Half of the diameter is called the radius."
+    },
+    {
+      "level": 3,
+      "text": "What do we call the distance all the way around a shape?",
+      "picture": ":s-rectangle",
+      "answer": "Perimeter",
+      "wrong": [
+        "Area",
+        "Volume",
+        "Height"
+      ],
+      "fact": "To find the perimeter, add up all the sides."
+    }
+  ],
+  "space": [
+    {
+      "level": 1,
+      "text": "What shines in the sky in the daytime?",
+      "picture": "-",
+      "answer": ":sun",
+      "wrong": [
+        ":rocket",
+        ":umbrella",
+        ":light-bulb"
+      ],
+      "fact": "Never look straight at the Sun. It can hurt your eyes."
+    },
+    {
+      "level": 1,
+      "text": "Which one can you see at night?",
+      "picture": "-",
+      "answer": ":crescent-moon",
+      "wrong": [
+        ":rainbow",
+        ":sunflower",
+        ":sun-with-face"
+      ],
+      "fact": "The Moon looks bright because sunlight bounces off it."
+    },
+    {
+      "level": 1,
+      "text": "What do astronauts fly in?",
+      "picture": "-",
+      "answer": ":rocket",
+      "wrong": [
+        ":bus",
+        ":sailboat",
+        ":bicycle"
+      ],
+      "fact": "A rocket needs lots of power to leave the Earth."
+    },
+    {
+      "level": 1,
+      "text": "What do we use when it rains?",
+      "picture": "-",
+      "answer": ":umbrella",
+      "wrong": [
+        ":sunglasses",
+        ":telescope",
+        ":kite"
+      ],
+      "fact": "Rain is water falling from the clouds."
+    },
+    {
+      "level": 1,
+      "text": "What comes from the clouds?",
+      "picture": ":cloud",
+      "answer": "Rain",
+      "wrong": [
+        "Sand",
+        "Stars",
+        "Leaves"
+      ],
+      "fact": "Clouds are made of tiny drops of water."
+    },
+    {
+      "level": 1,
+      "text": "Which one has lots of colours in the sky?",
+      "picture": "-",
+      "answer": ":rainbow",
+      "wrong": [
+        ":cloud",
+        ":full-moon",
+        ":star"
+      ],
+      "fact": "You can see a rainbow when there is sun and rain together."
+    },
+    {
+      "level": 1,
+      "text": "Where do we live?",
+      "picture": "-",
+      "answer": ":globe-showing-asia-australia",
+      "wrong": [
+        ":full-moon",
+        ":sun",
+        ":ringed-planet"
+      ],
+      "fact": "Our home planet is called Earth."
+    },
+    {
+      "level": 1,
+      "text": "What is very cold and white?",
+      "picture": "-",
+      "answer": ":snowman",
+      "wrong": [
+        ":fire",
+        ":sun",
+        ":volcano"
+      ],
+      "fact": "Every snowman starts with a snowball."
+    },
+    {
+      "level": 1,
+      "text": "What helps us to see things far away in space?",
+      "picture": "-",
+      "answer": ":telescope",
+      "wrong": [
+        ":magnet",
+        ":scissors",
+        ":hammer"
+      ],
+      "fact": "A telescope makes faraway things look bigger."
+    },
+    {
+      "level": 1,
+      "text": "Is the Sun hot or cold?",
+      "picture": ":sun",
+      "answer": "Very hot",
+      "wrong": [
+        "Very cold",
+        "A little cold",
+        "Just warm"
+      ],
+      "fact": "The Sun is so hot that it glows."
+    },
+    {
+      "level": 1,
+      "text": "What twinkles in the night sky?",
+      "picture": "-",
+      "answer": ":star",
+      "wrong": [
+        ":cloud",
+        ":umbrella",
+        ":balloon"
+      ],
+      "fact": "Stars are huge. They look small because they are far away."
+    },
+    {
+      "level": 1,
+      "text": "What shape is the full Moon?",
+      "picture": ":full-moon",
+      "answer": "Round",
+      "wrong": [
+        "Square",
+        "Flat like paper",
+        "Pointy"
+      ],
+      "fact": "The Moon is round, like a ball."
+    },
+    {
+      "level": 1,
+      "text": "Who goes to space?",
+      "picture": "-",
+      "answer": ":astronaut",
+      "wrong": [
+        ":cook",
+        ":farmer",
+        ":firefighter"
+      ],
+      "fact": "Astronauts float around inside their spaceship."
+    },
+    {
+      "level": 1,
+      "text": "When do we see the Sun come up?",
+      "picture": ":sunrise",
+      "answer": "In the morning",
+      "wrong": [
+        "At midnight",
+        "At bedtime",
+        "After dinner"
+      ],
+      "fact": "This is called sunrise."
+    },
+    {
+      "level": 1,
+      "text": "What pushes a kite up into the sky?",
+      "picture": ":kite",
+      "answer": "The wind",
+      "wrong": [
+        "The Moon",
+        "The rain",
+        "The stars"
+      ],
+      "fact": "Wind is air that is moving."
+    },
+    {
+      "level": 2,
+      "text": "Which planet do we live on?",
+      "picture": ":globe-showing-asia-australia",
+      "answer": "Earth",
+      "wrong": [
+        "Mars",
+        "Venus",
+        "Saturn"
+      ],
+      "fact": "Most of the Earth is covered in water."
+    },
+    {
+      "level": 2,
+      "text": "Which planet is called the Red Planet?",
+      "picture": "-",
+      "answer": "Mars",
+      "wrong": [
+        "Earth",
+        "Neptune",
+        "Saturn"
+      ],
+      "fact": "Mars is red because its soil has rust in it."
+    },
+    {
+      "level": 2,
+      "text": "Which planet is famous for its big rings?",
+      "picture": ":ringed-planet",
+      "answer": "Saturn",
+      "wrong": [
+        "Mars",
+        "Mercury",
+        "Earth"
+      ],
+      "fact": "Saturn's rings are made of ice and rock."
+    },
+    {
+      "level": 2,
+      "text": "What is the Sun?",
+      "picture": ":sun",
+      "answer": "A star",
+      "wrong": [
+        "A planet",
+        "A moon",
+        "A cloud"
+      ],
+      "fact": "The Sun is the closest star to us."
+    },
+    {
+      "level": 2,
+      "text": "What goes around the Earth?",
+      "picture": ":globe-showing-asia-australia",
+      "answer": "The Moon",
+      "wrong": [
+        "The Sun",
+        "Mars",
+        "Saturn"
+      ],
+      "fact": "The Moon takes about a month to go around us."
+    },
+    {
+      "level": 2,
+      "text": "How many planets are in our Solar System?",
+      "picture": ":ringed-planet",
+      "answer": "8",
+      "wrong": [
+        "5",
+        "7",
+        "12"
+      ],
+      "fact": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."
+    },
+    {
+      "level": 2,
+      "text": "What do astronauts wear in space?",
+      "picture": ":astronaut",
+      "answer": "A spacesuit",
+      "wrong": [
+        "A raincoat",
+        "Pyjamas",
+        "A swimsuit"
+      ],
+      "fact": "A spacesuit gives astronauts air and keeps them safe."
+    },
+    {
+      "level": 2,
+      "text": "What is frozen water called?",
+      "picture": ":ice",
+      "answer": "Ice",
+      "wrong": [
+        "Steam",
+        "Sand",
+        "Glass"
+      ],
+      "fact": "Water freezes at 0 degrees Celsius."
+    },
+    {
+      "level": 2,
+      "text": "What makes day and night?",
+      "picture": ":last-quarter-moon-face",
+      "answer": "The Earth spinning",
+      "wrong": [
+        "The Sun switching off",
+        "The Moon spinning",
+        "The clouds moving"
+      ],
+      "fact": "The Earth spins around once every day."
+    },
+    {
+      "level": 2,
+      "text": "What do you often hear after lightning?",
+      "picture": ":cloud-with-lightning",
+      "answer": "Thunder",
+      "wrong": [
+        "Music",
+        "Bells",
+        "Birds"
+      ],
+      "fact": "Light travels faster than sound, so you see the flash first."
+    },
+    {
+      "level": 2,
+      "text": "What is a tornado?",
+      "picture": ":tornado",
+      "answer": "A fast spinning wind",
+      "wrong": [
+        "A big wave",
+        "A hot rock",
+        "A kind of snow"
+      ],
+      "fact": "A tornado looks like a spinning funnel."
+    },
+    {
+      "level": 2,
+      "text": "What do we call hot melted rock from a volcano?",
+      "picture": ":volcano",
+      "answer": "Lava",
+      "wrong": [
+        "Mud",
+        "Honey",
+        "Sand"
+      ],
+      "fact": "Lava cools down and turns into hard rock."
+    },
+    {
+      "level": 2,
+      "text": "Why do things fall down when we drop them?",
+      "picture": ":red-apple",
+      "answer": "Gravity",
+      "wrong": [
+        "Magic",
+        "Wind",
+        "Light"
+      ],
+      "fact": "Gravity pulls everything towards the ground."
+    },
+    {
+      "level": 2,
+      "text": "Which one is the hottest?",
+      "picture": "-",
+      "answer": ":sun",
+      "wrong": [
+        ":globe-showing-asia-australia",
+        ":full-moon",
+        ":snowman"
+      ],
+      "fact": "The Sun warms our whole planet."
+    },
+    {
+      "level": 2,
+      "text": "What do we call a group of stars that makes a picture?",
+      "picture": ":milky-way",
+      "answer": "A constellation",
+      "wrong": [
+        "A rainbow",
+        "A planet",
+        "A comet"
+      ],
+      "fact": "Sailors once used constellations to find their way."
+    },
+    {
+      "level": 3,
+      "text": "Which is the biggest planet in our Solar System?",
+      "picture": "-",
+      "answer": "Jupiter",
+      "wrong": [
+        "Earth",
+        "Mars",
+        "Saturn"
+      ],
+      "fact": "More than 1,000 Earths could fit inside Jupiter."
+    },
+    {
+      "level": 3,
+      "text": "Which planet is closest to the Sun?",
+      "picture": ":sun",
+      "answer": "Mercury",
+      "wrong": [
+        "Venus",
+        "Earth",
+        "Mars"
+      ],
+      "fact": "Mercury zooms around the Sun in just 88 days."
+    },
+    {
+      "level": 3,
+      "text": "Which is the hottest planet?",
+      "picture": "-",
+      "answer": "Venus",
+      "wrong": [
+        "Mercury",
+        "Mars",
+        "Jupiter"
+      ],
+      "fact": "Thick clouds trap the heat on Venus."
+    },
+    {
+      "level": 3,
+      "text": "How long does the Earth take to go around the Sun?",
+      "picture": ":globe-showing-asia-australia",
+      "answer": "One year",
+      "wrong": [
+        "One day",
+        "One month",
+        "One week"
+      ],
+      "fact": "Every birthday means you have been around the Sun again."
+    },
+    {
+      "level": 3,
+      "text": "What is the name of our galaxy?",
+      "picture": ":milky-way",
+      "answer": "The Milky Way",
+      "wrong": [
+        "The Big Star",
+        "Andromeda",
+        "The Solar System"
+      ],
+      "fact": "The Milky Way has more than 100 billion stars."
+    },
+    {
+      "level": 3,
+      "text": "Who was the first person to walk on the Moon?",
+      "picture": ":astronaut",
+      "answer": "Neil Armstrong",
+      "wrong": [
+        "Yuri Gagarin",
+        "Albert Einstein",
+        "Isaac Newton"
+      ],
+      "fact": "He stepped onto the Moon in July 1969."
+    },
+    {
+      "level": 3,
+      "text": "Who was the first person to travel to space?",
+      "picture": ":rocket",
+      "answer": "Yuri Gagarin",
+      "wrong": [
+        "Neil Armstrong",
+        "Marie Curie",
+        "Galileo Galilei"
+      ],
+      "fact": "He flew around the Earth in 1961."
+    },
+    {
+      "level": 3,
+      "text": "What is a comet made of?",
+      "picture": ":comet",
+      "answer": "Ice, dust and rock",
+      "wrong": [
+        "Fire and wood",
+        "Only metal",
+        "Clouds and rain"
+      ],
+      "fact": "Near the Sun, a comet warms up and grows a glowing tail."
+    },
+    {
+      "level": 3,
+      "text": "What do we call a scientist who studies the stars?",
+      "picture": ":telescope",
+      "answer": "Astronomer",
+      "wrong": [
+        "Dentist",
+        "Botanist",
+        "Chef"
+      ],
+      "fact": "Astronomers use giant telescopes on top of mountains."
+    },
+    {
+      "level": 3,
+      "text": "Why can't we hear sounds in space?",
+      "picture": "-",
+      "answer": "There is no air",
+      "wrong": [
+        "It is too dark",
+        "It is too cold",
+        "The stars are too loud"
+      ],
+      "fact": "Sound needs something like air or water to travel through."
+    },
+    {
+      "level": 3,
+      "text": "What is it called when the Moon blocks the Sun?",
+      "picture": ":new-moon-face",
+      "answer": "A solar eclipse",
+      "wrong": [
+        "A sunset",
+        "A full moon",
+        "A rainbow"
+      ],
+      "fact": "Always wear special eclipse glasses to watch one."
+    },
+    {
+      "level": 3,
+      "text": "What do we call water turning into a gas?",
+      "picture": ":cloud",
+      "answer": "Evaporation",
+      "wrong": [
+        "Freezing",
+        "Melting",
+        "Raining"
+      ],
+      "fact": "Puddles disappear because the water evaporates."
+    },
+    {
+      "level": 3,
+      "text": "Which gas do we need to breathe in to stay alive?",
+      "picture": ":lungs",
+      "answer": "Oxygen",
+      "wrong": [
+        "Helium",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "fact": "Plants and tiny sea creatures make oxygen for us."
+    },
+    {
+      "level": 3,
+      "text": "Which planet spins on its side?",
+      "picture": "-",
+      "answer": "Uranus",
+      "wrong": [
+        "Earth",
+        "Mars",
+        "Venus"
+      ],
+      "fact": "Scientists think something huge crashed into Uranus long ago."
+    },
+    {
+      "level": 3,
+      "text": "About how long does sunlight take to reach the Earth?",
+      "picture": ":sun",
+      "answer": "8 minutes",
+      "wrong": [
+        "1 second",
+        "1 day",
+        "1 year"
+      ],
+      "fact": "Light is the fastest thing we know."
+    }
+  ],
+  "words": [
+    {
+      "level": 1,
+      "text": "Which one starts with the letter B?",
+      "picture": "-",
+      "answer": ":banana",
+      "wrong": [
+        ":cat-face",
+        ":sun",
+        ":dog-face"
+      ],
+      "fact": "B is for banana, ball and bus."
+    },
+    {
+      "level": 1,
+      "text": "Which one starts with the letter C?",
+      "picture": "-",
+      "answer": ":cat-face",
+      "wrong": [
+        ":dog-face",
+        ":fish",
+        ":tiger"
+      ],
+      "fact": "C is for cat, car and cake."
+    },
+    {
+      "level": 1,
+      "text": "Which one starts with the letter S?",
+      "picture": "-",
+      "answer": ":sun",
+      "wrong": [
+        ":red-apple",
+        ":elephant",
+        ":key"
+      ],
+      "fact": "S is for sun, snake and star."
+    },
+    {
+      "level": 1,
+      "text": "Which one starts with the letter E?",
+      "picture": "-",
+      "answer": ":elephant",
+      "wrong": [
+        ":lion",
+        ":banana",
+        ":tiger"
+      ],
+      "fact": "E is for elephant, egg and ear."
+    },
+    {
+      "level": 1,
+      "text": "Which letter does \"apple\" start with?",
+      "picture": ":red-apple",
+      "answer": "A",
+      "wrong": [
+        "B",
+        "P",
+        "E"
+      ],
+      "fact": "A is the first letter of the alphabet."
+    },
+    {
+      "level": 1,
+      "text": "Which letter does \"fish\" start with?",
+      "picture": ":fish",
+      "answer": "F",
+      "wrong": [
+        "S",
+        "H",
+        "T"
+      ],
+      "fact": "F is for fish, frog and flower."
+    },
+    {
+      "level": 1,
+      "text": "Which letter does \"dog\" start with?",
+      "picture": ":dog-face",
+      "answer": "D",
+      "wrong": [
+        "B",
+        "G",
+        "C"
+      ],
+      "fact": "D is for dog, duck and drum."
+    },
+    {
+      "level": 1,
+      "text": "Which letter does \"moon\" start with?",
+      "picture": ":full-moon",
+      "answer": "M",
+      "wrong": [
+        "N",
+        "W",
+        "O"
+      ],
+      "fact": "M is for moon, monkey and milk."
+    },
+    {
+      "level": 1,
+      "text": "Which word matches the picture?",
+      "picture": ":cat-face",
+      "answer": "cat",
+      "wrong": [
+        "hat",
+        "cup",
+        "car"
+      ],
+      "fact": "C - A - T spells cat."
+    },
+    {
+      "level": 1,
+      "text": "Which word matches the picture?",
+      "picture": ":pig-face",
+      "answer": "pig",
+      "wrong": [
+        "big",
+        "pin",
+        "dig"
+      ],
+      "fact": "P - I - G spells pig."
+    },
+    {
+      "level": 1,
+      "text": "Which word matches the picture?",
+      "picture": ":sun",
+      "answer": "sun",
+      "wrong": [
+        "run",
+        "bus",
+        "son"
+      ],
+      "fact": "S - U - N spells sun."
+    },
+    {
+      "level": 1,
+      "text": "Which word matches the picture?",
+      "picture": ":bus",
+      "answer": "bus",
+      "wrong": [
+        "bat",
+        "sun",
+        "box"
+      ],
+      "fact": "B - U - S spells bus."
+    },
+    {
+      "level": 1,
+      "text": "Which letter comes after A?",
+      "picture": "-",
+      "answer": "B",
+      "wrong": [
+        "C",
+        "D",
+        "Z"
+      ],
+      "fact": "A, B, C, D..."
+    },
+    {
+      "level": 1,
+      "text": "What sounds like \"cat\"?",
+      "picture": ":cat-face",
+      "answer": "hat",
+      "wrong": [
+        "dog",
+        "sun",
+        "cup"
+      ],
+      "fact": "Cat and hat rhyme. They end with the same sound."
+    },
+    {
+      "level": 1,
+      "text": "Which letter comes after C?",
+      "picture": "-",
+      "answer": "D",
+      "wrong": [
+        "B",
+        "E",
+        "A"
+      ],
+      "fact": "A, B, C, D, E..."
+    },
+    {
+      "level": 2,
+      "text": "What is the opposite of \"big\"?",
+      "picture": ":elephant",
+      "answer": "small",
+      "wrong": [
+        "tall",
+        "fast",
+        "round"
+      ],
+      "fact": "Another word for small is \"little\"."
+    },
+    {
+      "level": 2,
+      "text": "What is the opposite of \"hot\"?",
+      "picture": ":fire",
+      "answer": "cold",
+      "wrong": [
+        "warm",
+        "dry",
+        "red"
+      ],
+      "fact": "Ice is cold, and fire is hot."
+    },
+    {
+      "level": 2,
+      "text": "What is the opposite of \"up\"?",
+      "picture": ":up-arrow",
+      "answer": "down",
+      "wrong": [
+        "over",
+        "left",
+        "in"
+      ],
+      "fact": "A lift goes up and down."
+    },
+    {
+      "level": 2,
+      "text": "What is the opposite of \"happy\"?",
+      "picture": ":grinning-face-with-big-eyes",
+      "answer": "sad",
+      "wrong": [
+        "kind",
+        "funny",
+        "glad"
+      ],
+      "fact": "Glad means the same as happy."
+    },
+    {
+      "level": 2,
+      "text": "How do you spell this?",
+      "picture": ":frog",
+      "answer": "frog",
+      "wrong": [
+        "forg",
+        "frug",
+        "frogg"
+      ],
+      "fact": "F - R - O - G spells frog."
+    },
+    {
+      "level": 2,
+      "text": "How do you spell this?",
+      "picture": ":fish",
+      "answer": "fish",
+      "wrong": [
+        "fihs",
+        "fich",
+        "fesh"
+      ],
+      "fact": "\"Sh\" makes one sound, like in ship and shell."
+    },
+    {
+      "level": 2,
+      "text": "How do you spell this?",
+      "picture": ":deciduous-tree",
+      "answer": "tree",
+      "wrong": [
+        "tre",
+        "trea",
+        "teer"
+      ],
+      "fact": "Two e's together make a long \"ee\" sound."
+    },
+    {
+      "level": 2,
+      "text": "How do you spell this?",
+      "picture": ":shortcake",
+      "answer": "cake",
+      "wrong": [
+        "caek",
+        "kake",
+        "cakke"
+      ],
+      "fact": "The e at the end is silent. It makes the \"a\" sound long."
+    },
+    {
+      "level": 2,
+      "text": "Which word rhymes with \"star\"?",
+      "picture": ":star",
+      "answer": "car",
+      "wrong": [
+        "sun",
+        "sky",
+        "stop"
+      ],
+      "fact": "Star, car and jar all rhyme."
+    },
+    {
+      "level": 2,
+      "text": "Which word rhymes with \"bee\"?",
+      "picture": ":honeybee",
+      "answer": "tree",
+      "wrong": [
+        "bed",
+        "buzz",
+        "boy"
+      ],
+      "fact": "Bee, tree and three all rhyme."
+    },
+    {
+      "level": 2,
+      "text": "What do we say when someone gives us something?",
+      "picture": ":wrapped-gift",
+      "answer": "Thank you",
+      "wrong": [
+        "Goodbye",
+        "Sorry",
+        "Hello"
+      ],
+      "fact": "Kind words make people feel good."
+    },
+    {
+      "level": 2,
+      "text": "Which one is a doing word?",
+      "picture": "-",
+      "answer": "jump",
+      "wrong": [
+        "table",
+        "blue",
+        "happy"
+      ],
+      "fact": "Doing words are called verbs."
+    },
+    {
+      "level": 2,
+      "text": "Which one is the name of a thing?",
+      "picture": "-",
+      "answer": "chair",
+      "wrong": [
+        "run",
+        "quickly",
+        "green"
+      ],
+      "fact": "Words that name things are called nouns."
+    },
+    {
+      "level": 2,
+      "text": "More than one cat: one cat, two...?",
+      "picture": ":cat",
+      "answer": "cats",
+      "wrong": [
+        "cat",
+        "cates",
+        "cat's"
+      ],
+      "fact": "We often add \"s\" when there is more than one."
+    },
+    {
+      "level": 2,
+      "text": "Which letter is a vowel?",
+      "picture": "-",
+      "answer": "E",
+      "wrong": [
+        "B",
+        "T",
+        "M"
+      ],
+      "fact": "The vowels are A, E, I, O and U."
+    },
+    {
+      "level": 3,
+      "text": "How do you spell this?",
+      "picture": ":butterfly",
+      "answer": "butterfly",
+      "wrong": [
+        "buterfly",
+        "butterflie",
+        "buttrefly"
+      ],
+      "fact": "It is two words joined together: butter and fly."
+    },
+    {
+      "level": 3,
+      "text": "How do you spell this?",
+      "picture": ":elephant",
+      "answer": "elephant",
+      "wrong": [
+        "elefant",
+        "elephent",
+        "eliphant"
+      ],
+      "fact": "\"Ph\" makes an \"f\" sound, like in phone."
+    },
+    {
+      "level": 3,
+      "text": "How do you spell this?",
+      "picture": ":rainbow",
+      "answer": "rainbow",
+      "wrong": [
+        "ranebow",
+        "rainboe",
+        "reinbow"
+      ],
+      "fact": "Rain and bow join to make rainbow."
+    },
+    {
+      "level": 3,
+      "text": "How do you spell this?",
+      "picture": ":umbrella",
+      "answer": "umbrella",
+      "wrong": [
+        "umbrela",
+        "umbrellar",
+        "umbarella"
+      ],
+      "fact": "Remember the double \"l\" in umbrella."
+    },
+    {
+      "level": 3,
+      "text": "More than one mouse: one mouse, two...?",
+      "picture": ":mouse",
+      "answer": "mice",
+      "wrong": [
+        "mouses",
+        "mouse",
+        "mices"
+      ],
+      "fact": "Some words change completely, like foot and feet."
+    },
+    {
+      "level": 3,
+      "text": "More than one tooth: one tooth, two...?",
+      "picture": ":tooth",
+      "answer": "teeth",
+      "wrong": [
+        "tooths",
+        "toothes",
+        "teeths"
+      ],
+      "fact": "Tooth and teeth. Foot and feet. Goose and geese."
+    },
+    {
+      "level": 3,
+      "text": "Which word means the same as \"fast\"?",
+      "picture": ":racing-car",
+      "answer": "quick",
+      "wrong": [
+        "slow",
+        "heavy",
+        "loud"
+      ],
+      "fact": "Words that mean the same are called synonyms."
+    },
+    {
+      "level": 3,
+      "text": "Which word means the same as \"begin\"?",
+      "picture": "-",
+      "answer": "start",
+      "wrong": [
+        "finish",
+        "stop",
+        "wait"
+      ],
+      "fact": "Start and begin mean the same thing."
+    },
+    {
+      "level": 3,
+      "text": "What is the opposite of \"ancient\"?",
+      "picture": ":classical-building",
+      "answer": "modern",
+      "wrong": [
+        "old",
+        "huge",
+        "broken"
+      ],
+      "fact": "Ancient means very, very old."
+    },
+    {
+      "level": 3,
+      "text": "What is the opposite of \"brave\"?",
+      "picture": ":lion",
+      "answer": "scared",
+      "wrong": [
+        "strong",
+        "bold",
+        "clever"
+      ],
+      "fact": "Bold means nearly the same as brave."
+    },
+    {
+      "level": 3,
+      "text": "I ___ to school yesterday.",
+      "picture": ":school",
+      "answer": "went",
+      "wrong": [
+        "go",
+        "goes",
+        "going"
+      ],
+      "fact": "\"Went\" is the past tense of \"go\"."
+    },
+    {
+      "level": 3,
+      "text": "She ___ a book every night.",
+      "picture": ":open-book",
+      "answer": "reads",
+      "wrong": [
+        "read to",
+        "reading",
+        "are read"
+      ],
+      "fact": "We add \"s\" after he, she and it."
+    },
+    {
+      "level": 3,
+      "text": "Which word is an adjective?",
+      "picture": "-",
+      "answer": "beautiful",
+      "wrong": [
+        "slowly",
+        "swim",
+        "teacher"
+      ],
+      "fact": "Adjectives tell us more about a thing."
+    },
+    {
+      "level": 3,
+      "text": "Which mark goes at the end of a question?",
+      "picture": ":thinking-face",
+      "answer": "?",
+      "wrong": [
+        "!",
+        ",",
+        "."
+      ],
+      "fact": "A question mark shows that you are asking something."
+    },
+    {
+      "level": 3,
+      "text": "They live in ___ house over there.",
+      "picture": ":house",
+      "answer": "their",
+      "wrong": [
+        "there",
+        "they're",
+        "them"
+      ],
+      "fact": "\"Their\" means it belongs to them."
+    }
+  ]
+}

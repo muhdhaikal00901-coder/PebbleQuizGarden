@@ -1,0 +1,247 @@
+/* Pages/Quran */
+.mean {
+    border-top: 3px dashed var(--edge);
+    margin-top: 20px;
+    padding-top: 16px;
+    display: grid;
+    gap: 8px;
+    text-align: start;
+}
+.mean h2 {
+    font-weight: 400;
+    font-size: 26px;
+    margin: 0;
+}
+.mean .mh {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+}
+.mean button.mv {
+    background: var(--mist);
+    border-radius: 16px;
+    padding: 12px 16px;
+    font-size: clamp(18px, 2.3vw, 22px);
+    line-height: 1.4;
+    text-align: start;
+    display: flex;
+    gap: 12px;
+}
+.mv i {
+    font-style: normal;
+    color: var(--leafd);
+    min-width: 22px;
+}
+.mean .mv.on {
+    background: #ffe9ae;
+}
+.sur {
+    flex-direction: column;
+    gap: 0;
+    min-height: 96px;
+    padding: 6px 10px 10px;
+}
+.sur b {
+    font:
+        400 32px/1.7 Ara,
+        Nas,
+        serif;
+}
+.sur small {
+    font-size: 17px;
+    color: var(--soft);
+}
+.ayat {
+    background: #fffdf6;
+    border-radius: 28px;
+    box-shadow: 0 8px 0 var(--edge);
+    width: 100%;
+    max-width: 860px;
+    margin: auto;
+    padding: 18px clamp(18px, 5vw, 56px) 26px;
+    text-align: center;
+    color: #2b1b30;
+}
+.ayat p {
+    font:
+        400 clamp(28px, 4.6vw, 42px)/2.2 Qur,
+        serif;
+    margin: 0;
+    user-select: text;
+    -webkit-user-select: text;
+}
+.ayat .bas {
+    font-size: clamp(25px, 4vw, 36px);
+    color: var(--leafd);
+}
+.ayat .row {
+    display: flex;
+    justify-content: center;
+    margin-top: 14px;
+}
+.ayat .soon {
+    font: inherit;
+    font-size: 16px;
+    color: var(--soft);
+    line-height: 1.5;
+    margin-top: 12px;
+}
+@media (max-width: 700px) {
+    .keys.al {
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+    }
+}
+.wee .pk {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    line-height: 1.2;
+}
+.wee .pk i {
+    font-style: normal;
+    line-height: 1;
+    width: clamp(80px, 10vw, 108px);
+    font-size: clamp(54px, 7vw, 78px);
+    margin-bottom: 10px;
+}
+.wee small {
+    font-size: 17px;
+    margin-top: 4px;
+}
+@media (max-width: 700px) {
+    .packs.wee {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .wee .pk:first-child {
+        grid-column: 1/-1;
+    }
+}
+.jz {
+    display: grid;
+    grid-template-columns: repeat(10, minmax(0, 1fr));
+    gap: 12px 10px;
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto 18px;
+}
+.jz .b {
+    padding: 0;
+    min-height: 58px;
+    font-size: 24px;
+}
+.qh {
+    width: 100%;
+    max-width: 1000px;
+    margin: 6px auto 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 16px;
+    flex-wrap: wrap;
+}
+.qh h2 {
+    font-weight: 400;
+    font-size: 25px;
+    margin: 0;
+}
+.qh p {
+    margin: 0;
+    font-size: 17px;
+}
+.qh .b {
+    font-size: 18px;
+}
+.box2 {
+    background: #fff;
+    border-radius: 24px;
+    box-shadow: 0 7px 0 var(--edge);
+    padding: 16px 22px;
+}
+.qs {
+    margin: 0 auto 18px;
+    max-width: 1000px;
+}
+#player {
+    margin: 16px auto 0;
+    max-width: 560px;
+}
+#player audio {
+    width: 100%;
+    display: block;
+}
+.ayat {
+    position: relative;
+}
+.ay {
+    border-radius: 12px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+    cursor: pointer;
+    padding: 0.12em 0;
+    transition: background 0.2s;
+}
+.ay.on {
+    background: #ffe7a0;
+    mix-blend-mode: multiply;
+}
+.ay .w.on {
+    color: var(--corald);
+}
+.fixing .ay {
+    text-decoration: underline dotted 2px #c4b3cb;
+    text-underline-offset: 0.5em;
+}
+#ptr {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 30px;
+    height: 30px;
+    margin: -6px 0 0 -15px;
+    color: var(--coral);
+    pointer-events: none;
+    transition: transform 0.14s ease-out;
+    z-index: 2;
+}
+#ptr svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    filter: drop-shadow(0 2px 0 #fff);
+}
+.follow {
+    position: sticky;
+    top: -16px;
+    z-index: 3;
+    background: #fffdf6;
+    padding: 8px 0 10px;
+    margin: 0 -8px;
+}
+.follow .row {
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+.follow .b {
+    font-size: 17px;
+    min-height: 44px;
+    padding: 6px 14px;
+}
+.follow .soon {
+    margin-top: 8px;
+}
+.ayat .long {
+    text-align: justify;
+    text-align-last: center;
+}
+@media (max-width: 700px) {
+    .jz {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+    }
+    .jz .b {
+        min-height: 50px;
+    }
+}

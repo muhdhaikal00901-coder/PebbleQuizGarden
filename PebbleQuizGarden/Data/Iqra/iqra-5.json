@@ -1,0 +1,158 @@
+[
+  {
+    "howTo": {
+      "ms": "Tanda gigi kecil ialah syaddah. Tekan huruf itu, seperti membacanya dua kali.",
+      "en": "The small w shape is shaddah. Press on that letter, as if you read it twice.",
+      "id": "Tanda gigi kecil disebut tasydid. Tekan huruf itu, seperti membacanya dua kali."
+    },
+    "cells": [
+      {
+        "arabic": "أُمٌّ",
+        "sound": "ummun"
+      },
+      {
+        "arabic": "جَدٌّ",
+        "sound": "jaddun"
+      },
+      {
+        "arabic": "سُكَّرٌ",
+        "sound": "sukkarun"
+      },
+      {
+        "arabic": "تُفَّاحٌ",
+        "sound": "tuffaahun"
+      },
+      {
+        "arabic": "مُعَلِّمٌ",
+        "sound": "mu'allimun"
+      },
+      {
+        "arabic": "سَيَّارَةٌ",
+        "sound": "sayyaarotun"
+      },
+      {
+        "arabic": "دَرَّاجَةٌ",
+        "sound": "darroojatun"
+      },
+      {
+        "arabic": "رُمَّانٌ",
+        "sound": "rummaanun"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Alif lam qamariah. Bunyi lam dibaca dengan jelas.",
+      "en": "Moon letters. Say the l in al clearly.",
+      "id": "Alif lam qamariah. Bunyi lam dibaca dengan jelas."
+    },
+    "cells": [
+      {
+        "arabic": "الْقَمَرُ",
+        "sound": "al-qomaru"
+      },
+      {
+        "arabic": "الْبَيْتُ",
+        "sound": "al-baitu"
+      },
+      {
+        "arabic": "الْكِتَابُ",
+        "sound": "al-kitaabu"
+      },
+      {
+        "arabic": "الْمَسْجِدُ",
+        "sound": "al-masjidu"
+      },
+      {
+        "arabic": "الْوَلَدُ",
+        "sound": "al-waladu"
+      },
+      {
+        "arabic": "الْفِيلُ",
+        "sound": "al-fiilu"
+      },
+      {
+        "arabic": "الْبَابُ",
+        "sound": "al-baabu"
+      },
+      {
+        "arabic": "الْجَمَلُ",
+        "sound": "al-jamalu"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Alif lam syamsiah. Lam tidak dibaca, terus masuk ke huruf bersyaddah.",
+      "en": "Sun letters. Skip the l and go straight to the doubled letter.",
+      "id": "Alif lam syamsiah. Lam tidak dibaca, langsung masuk ke huruf bertasydid."
+    },
+    "cells": [
+      {
+        "arabic": "الشَّمْسُ",
+        "sound": "asy-syamsu"
+      },
+      {
+        "arabic": "السَّمَكُ",
+        "sound": "as-samaku"
+      },
+      {
+        "arabic": "النَّجْمُ",
+        "sound": "an-najmu"
+      },
+      {
+        "arabic": "التُّفَّاحُ",
+        "sound": "at-tuffaahu"
+      },
+      {
+        "arabic": "الدَّرْسُ",
+        "sound": "ad-darsu"
+      },
+      {
+        "arabic": "الرَّجُلُ",
+        "sound": "ar-rojulu"
+      },
+      {
+        "arabic": "الزَّيْتُ",
+        "sound": "az-zaitu"
+      },
+      {
+        "arabic": "الثَّوْبُ",
+        "sound": "ats-tsaubu"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Jika hamzah datang selepas bunyi panjang, panjangkan empat atau lima harakat.",
+      "en": "When hamza comes after a long sound, stretch it for four or five counts.",
+      "id": "Jika hamzah datang setelah bunyi panjang, panjangkan empat atau lima harakat."
+    },
+    "cells": [
+      {
+        "arabic": "جَاءَ",
+        "sound": "jaa'a"
+      },
+      {
+        "arabic": "مَاءٌ",
+        "sound": "maa'un"
+      },
+      {
+        "arabic": "سَمَاءٌ",
+        "sound": "samaa'un"
+      },
+      {
+        "arabic": "هَوَاءٌ",
+        "sound": "hawaa'un"
+      },
+      {
+        "arabic": "حِذَاءٌ",
+        "sound": "hidzaa'un"
+      },
+      {
+        "arabic": "دَوَاءٌ",
+        "sound": "dawaa'un"
+      }
+    ]
+  }
+]

@@ -1,0 +1,2712 @@
+{
+  "animals": [
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang berbunyi \"moo\"?",
+      "picture": "-",
+      "answer": ":cow-face",
+      "wrong": [
+        ":duck",
+        ":cat-face",
+        ":pig-face"
+      ],
+      "fact": "Lembu melenguh untuk bercakap dengan kawan-kawannya."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang boleh terbang?",
+      "picture": "-",
+      "answer": ":owl",
+      "wrong": [
+        ":turtle",
+        ":pig",
+        ":rabbit"
+      ],
+      "fact": "Bulu burung hantu sangat lembut, jadi ia terbang dengan senyap."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang hidup di laut?",
+      "picture": "-",
+      "answer": ":octopus",
+      "wrong": [
+        ":lion",
+        ":horse",
+        ":chicken"
+      ],
+      "fact": "Sotong kurita ada lapan lengan dan tiga jantung!"
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang berleher sangat panjang?",
+      "picture": "-",
+      "answer": ":giraffe",
+      "wrong": [
+        ":hedgehog",
+        ":frog",
+        ":pig"
+      ],
+      "fact": "Zirafah ialah haiwan darat yang paling tinggi."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang ada belalai?",
+      "picture": "-",
+      "answer": ":elephant",
+      "wrong": [
+        ":tiger",
+        ":zebra",
+        ":monkey"
+      ],
+      "fact": "Gajah guna belalai untuk minum, menghidu dan mengambil barang."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang berbelang hitam putih?",
+      "picture": "-",
+      "answer": ":zebra",
+      "wrong": [
+        ":giraffe",
+        ":camel",
+        ":elephant"
+      ],
+      "fact": "Setiap kuda belang ada corak belang yang tersendiri."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang berbunyi \"kuek\"?",
+      "picture": "-",
+      "answer": ":duck",
+      "wrong": [
+        ":dog-face",
+        ":frog",
+        ":horse"
+      ],
+      "fact": "Itik suka berenang di kolam."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang membawa cangkerang di belakangnya?",
+      "picture": "-",
+      "answer": ":turtle",
+      "wrong": [
+        ":rabbit",
+        ":fox",
+        ":owl"
+      ],
+      "fact": "Cangkerang ialah sebahagian daripada badan kura-kura. Ia tidak boleh ditanggalkan."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang melompat dan bertelinga panjang?",
+      "picture": "-",
+      "answer": ":rabbit",
+      "wrong": [
+        ":snake",
+        ":elephant",
+        ":penguin"
+      ],
+      "fact": "Arnab melompat tinggi apabila gembira."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang menyalak?",
+      "picture": "-",
+      "answer": ":dog-face",
+      "wrong": [
+        ":cow-face",
+        ":chicken",
+        ":monkey-face"
+      ],
+      "fact": "Anjing boleh menghidu jauh lebih baik daripada manusia."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang membuat madu?",
+      "picture": "-",
+      "answer": ":honeybee",
+      "wrong": [
+        ":butterfly",
+        ":ant",
+        ":lady-beetle"
+      ],
+      "fact": "Lebah membuat madu daripada nektar bunga yang manis."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang tiada kaki?",
+      "picture": "-",
+      "answer": ":snake",
+      "wrong": [
+        ":dog-face",
+        ":frog",
+        ":cat-face"
+      ],
+      "fact": "Ular menjalar menggunakan perutnya."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang bertelur untuk kita makan?",
+      "picture": "-",
+      "answer": ":chicken",
+      "wrong": [
+        ":cow",
+        ":pig",
+        ":horse"
+      ],
+      "fact": "Bayi ayam dipanggil anak ayam."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang suka memanjat dan berayun di pokok?",
+      "picture": "-",
+      "answer": ":monkey",
+      "wrong": [
+        ":cow",
+        ":penguin",
+        ":fish"
+      ],
+      "fact": "Banyak monyet guna ekor untuk mengimbangkan badan."
+    },
+    {
+      "level": 1,
+      "text": "Haiwan manakah yang berwarna jingga dan berbelang hitam?",
+      "picture": "-",
+      "answer": ":tiger",
+      "wrong": [
+        ":lion",
+        ":elephant",
+        ":panda"
+      ],
+      "fact": "Harimau suka berenang, walaupun ia keluarga kucing."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang paling banyak membantu anjing mencari barang?",
+      "picture": ":dog-face",
+      "answer": "Hidungnya",
+      "wrong": [
+        "Ekornya",
+        "Kukunya",
+        "Giginya"
+      ],
+      "fact": "Deria bau anjing jauh lebih tajam daripada kita."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang membantu kucing meraba jalan dalam gelap?",
+      "picture": ":cat-face",
+      "answer": "Misainya",
+      "wrong": [
+        "Ekornya",
+        "Kukunya",
+        "Giginya"
+      ],
+      "fact": "Misai memberitahu kucing sama ada sesuatu ruang cukup lebar."
+    },
+    {
+      "level": 2,
+      "text": "Ulat beluncas akan bertukar menjadi apa?",
+      "picture": ":bug",
+      "answer": "Rama-rama",
+      "wrong": [
+        "Burung",
+        "Labah-labah",
+        "Katak"
+      ],
+      "fact": "Perubahan ini dipanggil metamorfosis."
+    },
+    {
+      "level": 2,
+      "text": "Berapakah bilangan kaki labah-labah?",
+      "picture": ":spider",
+      "answer": "8",
+      "wrong": [
+        "6",
+        "4",
+        "10"
+      ],
+      "fact": "Labah-labah ada 8 kaki. Serangga ada 6 kaki."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang paling banyak dimakan oleh panda?",
+      "picture": ":panda",
+      "answer": "Buluh",
+      "wrong": [
+        "Ikan",
+        "Madu",
+        "Lobak merah"
+      ],
+      "fact": "Panda boleh makan buluh lebih daripada 10 jam sehari."
+    },
+    {
+      "level": 2,
+      "text": "Di manakah penguin tinggal?",
+      "picture": ":penguin",
+      "answer": "Kebanyakannya di selatan dunia",
+      "wrong": [
+        "Di Kutub Utara",
+        "Di atas pokok tinggi",
+        "Jauh di dalam gua"
+      ],
+      "fact": "Beruang kutub dan penguin liar tidak pernah berjumpa kerana tinggal di hujung dunia yang berlainan."
+    },
+    {
+      "level": 2,
+      "text": "Apakah nama anak katak yang masih berenang?",
+      "picture": ":frog",
+      "answer": "Berudu",
+      "wrong": [
+        "Anak itik",
+        "Anak ayam",
+        "Ulat"
+      ],
+      "fact": "Berudu akan tumbuh kaki dan hilang ekornya."
+    },
+    {
+      "level": 2,
+      "text": "Burung manakah yang tidak boleh terbang?",
+      "picture": "-",
+      "answer": ":penguin",
+      "wrong": [
+        ":owl",
+        ":duck",
+        ":eagle"
+      ],
+      "fact": "Penguin tidak boleh terbang, tetapi pandai berenang."
+    },
+    {
+      "level": 2,
+      "text": "Apakah minuman yang kita dapat daripada lembu?",
+      "picture": ":cow",
+      "answer": "Susu",
+      "wrong": [
+        "Jus",
+        "Teh",
+        "Madu"
+      ],
+      "fact": "Keju, mentega dan yogurt boleh dibuat daripada susu."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang paling banyak dimakan oleh lembu?",
+      "picture": ":cow",
+      "answer": "Rumput",
+      "wrong": [
+        "Daging",
+        "Ikan",
+        "Telur"
+      ],
+      "fact": "Lembu mengunyah makanannya berulang kali."
+    },
+    {
+      "level": 2,
+      "text": "Apakah isi bonggol unta?",
+      "picture": ":camel",
+      "answer": "Lemak",
+      "wrong": [
+        "Air",
+        "Pasir",
+        "Udara"
+      ],
+      "fact": "Lemak itu memberi unta tenaga apabila tiada makanan."
+    },
+    {
+      "level": 2,
+      "text": "Haiwan manakah yang berjaga pada waktu malam?",
+      "picture": "-",
+      "answer": ":owl",
+      "wrong": [
+        ":chicken",
+        ":butterfly",
+        ":rooster"
+      ],
+      "fact": "Haiwan yang aktif pada waktu malam dipanggil haiwan nokturnal."
+    },
+    {
+      "level": 2,
+      "text": "Berapakah bilangan kaki serangga?",
+      "picture": ":ant",
+      "answer": "6",
+      "wrong": [
+        "8",
+        "4",
+        "2"
+      ],
+      "fact": "Semut, lebah dan rama-rama ialah serangga."
+    },
+    {
+      "level": 2,
+      "text": "Ikan bernafas menggunakan apa?",
+      "picture": ":fish",
+      "answer": "Insang",
+      "wrong": [
+        "Paru-paru",
+        "Ekor",
+        "Sirip"
+      ],
+      "fact": "Insang mengambil oksigen daripada air."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang ada di dalam kantung kanggaru?",
+      "picture": ":kangaroo",
+      "answer": "Anaknya",
+      "wrong": [
+        "Makanannya",
+        "Mainannya",
+        "Air"
+      ],
+      "fact": "Anak kanggaru sangat kecil semasa dilahirkan."
+    },
+    {
+      "level": 3,
+      "text": "Apakah haiwan terbesar di dunia?",
+      "picture": ":whale",
+      "answer": "Paus biru",
+      "wrong": [
+        "Gajah Afrika",
+        "Jerung putih",
+        "Zirafah"
+      ],
+      "fact": "Paus biru boleh lebih panjang daripada dua buah bas."
+    },
+    {
+      "level": 3,
+      "text": "Apakah haiwan darat yang paling laju?",
+      "picture": "-",
+      "answer": "Cheetah",
+      "wrong": [
+        "Singa",
+        "Kuda",
+        "Kanggaru"
+      ],
+      "fact": "Cheetah boleh berlari hampir selaju kereta di lebuh raya."
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama haiwan yang makan tumbuhan sahaja?",
+      "picture": ":cow",
+      "answer": "Herbivor",
+      "wrong": [
+        "Karnivor",
+        "Omnivor",
+        "Serangga"
+      ],
+      "fact": "Lembu, arnab dan gajah ialah herbivor."
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama haiwan yang makan daging sahaja?",
+      "picture": ":lion",
+      "answer": "Karnivor",
+      "wrong": [
+        "Herbivor",
+        "Omnivor",
+        "Mamalia"
+      ],
+      "fact": "Singa ialah karnivor yang bergigi tajam."
+    },
+    {
+      "level": 3,
+      "text": "Yang manakah mamalia?",
+      "picture": "-",
+      "answer": ":dolphin",
+      "wrong": [
+        ":shark",
+        ":fish",
+        ":octopus"
+      ],
+      "fact": "Ikan lumba-lumba bernafas dengan udara dan menyusukan anaknya."
+    },
+    {
+      "level": 3,
+      "text": "Yang manakah reptilia?",
+      "picture": "-",
+      "answer": ":crocodile",
+      "wrong": [
+        ":frog",
+        ":dolphin",
+        ":penguin"
+      ],
+      "fact": "Reptilia berkulit sisik. Kebanyakannya bertelur."
+    },
+    {
+      "level": 3,
+      "text": "Yang manakah amfibia?",
+      "picture": "-",
+      "answer": ":frog",
+      "wrong": [
+        ":snake",
+        ":turtle",
+        ":fish"
+      ],
+      "fact": "Amfibia bermula hidup di air dan boleh hidup di darat apabila dewasa."
+    },
+    {
+      "level": 3,
+      "text": "Singa manakah yang ada surai besar?",
+      "picture": ":lion",
+      "answer": "Singa jantan",
+      "wrong": [
+        "Singa betina",
+        "Anak singa",
+        "Semua singa"
+      ],
+      "fact": "Singa hidup dalam kumpulan keluarga yang besar."
+    },
+    {
+      "level": 3,
+      "text": "Apakah yang menutupi badan ikan?",
+      "picture": ":tropical-fish",
+      "answer": "Sisik",
+      "wrong": [
+        "Bulu pelepah",
+        "Bulu biri-biri",
+        "Rambut"
+      ],
+      "fact": "Sisik melindungi ikan seperti baju besi."
+    },
+    {
+      "level": 3,
+      "text": "Bagaimanakah kelawar mencari jalan dalam gelap?",
+      "picture": ":bat",
+      "answer": "Mendengar gema",
+      "wrong": [
+        "Guna lampu suluh",
+        "Mengikut bintang",
+        "Meraba dengan kaki"
+      ],
+      "fact": "Kelawar berbunyi dan mendengar bunyi itu melantun kembali."
+    },
+    {
+      "level": 3,
+      "text": "Berapakah bilangan jantung sotong kurita?",
+      "picture": ":octopus",
+      "answer": "3",
+      "wrong": [
+        "1",
+        "2",
+        "8"
+      ],
+      "fact": "Darah sotong kurita juga berwarna biru!"
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama haiwan yang ada tulang belakang?",
+      "picture": ":t-rex",
+      "answer": "Vertebrata",
+      "wrong": [
+        "Invertebrata",
+        "Serangga",
+        "Kerang"
+      ],
+      "fact": "Kamu ada tulang belakang, jadi kamu juga vertebrata."
+    },
+    {
+      "level": 3,
+      "text": "Haiwan manakah yang boleh bertukar warna?",
+      "picture": "-",
+      "answer": "Sesumpah",
+      "wrong": [
+        "Ikan emas",
+        "Arnab",
+        "Penguin"
+      ],
+      "fact": "Sesumpah bertukar warna untuk menunjukkan perasaan dan mengawal suhu badan."
+    },
+    {
+      "level": 3,
+      "text": "Apakah maksud \"pupus\"?",
+      "picture": ":sauropod",
+      "answer": "Tiada lagi yang hidup",
+      "wrong": [
+        "Sangat besar",
+        "Tidur sepanjang musim sejuk",
+        "Hidup di laut"
+      ],
+      "fact": "Kebanyakan dinosaur pupus kira-kira 66 juta tahun dahulu."
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama tidur panjang haiwan pada musim sejuk?",
+      "picture": ":hedgehog",
+      "answer": "Hibernasi",
+      "wrong": [
+        "Migrasi",
+        "Percutian",
+        "Pendebungaan"
+      ],
+      "fact": "Landak kecil di negara sejuk berhibernasi hingga musim bunga."
+    }
+  ],
+  "body": [
+    {
+      "level": 1,
+      "text": "Kita melihat dengan apa?",
+      "picture": "-",
+      "answer": ":eye",
+      "wrong": [
+        ":ear",
+        ":nose",
+        ":foot"
+      ],
+      "fact": "Kamu berkelip beribu-ribu kali setiap hari."
+    },
+    {
+      "level": 1,
+      "text": "Kita mendengar dengan apa?",
+      "picture": "-",
+      "answer": ":ear",
+      "wrong": [
+        ":eye",
+        ":tongue",
+        ":hand-with-fingers-splayed"
+      ],
+      "fact": "Telinga juga membantu kamu mengimbangkan badan."
+    },
+    {
+      "level": 1,
+      "text": "Kita menghidu dengan apa?",
+      "picture": "-",
+      "answer": ":nose",
+      "wrong": [
+        ":ear",
+        ":foot",
+        ":eye"
+      ],
+      "fact": "Hidung juga membantu kamu merasa makanan."
+    },
+    {
+      "level": 1,
+      "text": "Kita merasa makanan dengan apa?",
+      "picture": "-",
+      "answer": ":tongue",
+      "wrong": [
+        ":ear",
+        ":eye",
+        ":foot"
+      ],
+      "fact": "Lidah ada beribu-ribu tunas rasa."
+    },
+    {
+      "level": 1,
+      "text": "Apakah yang kita pakai di kaki?",
+      "picture": "-",
+      "answer": ":socks",
+      "wrong": [
+        ":glasses",
+        ":top-hat",
+        ":gloves"
+      ],
+      "fact": "Stoking memastikan kaki panas dan kering."
+    },
+    {
+      "level": 1,
+      "text": "Apakah yang kita guna untuk membersihkan gigi?",
+      "picture": "-",
+      "answer": ":toothbrush",
+      "wrong": [
+        ":hammer",
+        ":fork-and-knife",
+        ":pencil"
+      ],
+      "fact": "Beruslah gigi dua kali sehari selama dua minit."
+    },
+    {
+      "level": 1,
+      "text": "Apakah yang kita guna untuk mencuci tangan?",
+      "picture": "-",
+      "answer": ":soap",
+      "wrong": [
+        ":pencil",
+        ":scissors",
+        ":key"
+      ],
+      "fact": "Cuci tangan sekurang-kurangnya 20 saat."
+    },
+    {
+      "level": 1,
+      "text": "Di manakah kita tidur?",
+      "picture": "-",
+      "answer": ":bed",
+      "wrong": [
+        ":bathtub",
+        ":chair",
+        ":toilet"
+      ],
+      "fact": "Badan membesar dan menjadi kuat semasa tidur."
+    },
+    {
+      "level": 1,
+      "text": "Berapakah bilangan jari pada sebelah tangan?",
+      "picture": ":hand-with-fingers-splayed",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "4",
+        "10"
+      ],
+      "fact": "Ibu jari dikira sebagai salah satu daripada lima."
+    },
+    {
+      "level": 1,
+      "text": "Berapakah bilangan mata kebanyakan orang?",
+      "picture": ":eyes",
+      "answer": "2",
+      "wrong": [
+        "1",
+        "3",
+        "4"
+      ],
+      "fact": "Dua mata membantu kita tahu jarak sesuatu benda."
+    },
+    {
+      "level": 1,
+      "text": "Kita menendang bola dengan apa?",
+      "picture": "-",
+      "answer": ":foot",
+      "wrong": [
+        ":ear",
+        ":nose",
+        ":hand-with-fingers-splayed"
+      ],
+      "fact": "Menendang bola ialah senaman yang baik."
+    },
+    {
+      "level": 1,
+      "text": "Kita menggigit makanan dengan apa?",
+      "picture": "-",
+      "answer": ":tooth",
+      "wrong": [
+        ":ear",
+        ":foot",
+        ":eye"
+      ],
+      "fact": "Kanak-kanak ada kira-kira 20 batang gigi susu."
+    },
+    {
+      "level": 1,
+      "text": "Apakah yang membantu kita melihat lebih jelas?",
+      "picture": "-",
+      "answer": ":glasses",
+      "wrong": [
+        ":socks",
+        ":gloves",
+        ":crown"
+      ],
+      "fact": "Cermin mata membantu mata melihat dengan terang."
+    },
+    {
+      "level": 1,
+      "text": "Wajah manakah yang gembira?",
+      "picture": "-",
+      "answer": ":grinning-face-with-big-eyes",
+      "wrong": [
+        ":crying-face",
+        ":angry-face",
+        ":sleeping-face"
+      ],
+      "fact": "Senyuman boleh membuat orang lain tersenyum juga."
+    },
+    {
+      "level": 1,
+      "text": "Wajah manakah yang sedih?",
+      "picture": "-",
+      "answer": ":crying-face",
+      "wrong": [
+        ":grinning-face-with-big-eyes",
+        ":face-with-tears-of-joy",
+        ":sleeping-face"
+      ],
+      "fact": "Tidak mengapa berasa sedih. Bercerita kepada seseorang boleh membantu."
+    },
+    {
+      "level": 2,
+      "text": "Apakah kerja jantung?",
+      "picture": ":anatomical-heart",
+      "answer": "Mengepam darah",
+      "wrong": [
+        "Membantu melihat",
+        "Mencerna makanan",
+        "Menumbuhkan rambut"
+      ],
+      "fact": "Jantung berdegup kira-kira 100,000 kali sehari."
+    },
+    {
+      "level": 2,
+      "text": "Kita bernafas dengan apa?",
+      "picture": "-",
+      "answer": ":lungs",
+      "wrong": [
+        ":bone",
+        ":brain",
+        ":foot"
+      ],
+      "fact": "Apabila menarik nafas, paru-paru mengembang seperti belon."
+    },
+    {
+      "level": 2,
+      "text": "Kita berfikir dengan apa?",
+      "picture": "-",
+      "answer": ":brain",
+      "wrong": [
+        ":bone",
+        ":lungs",
+        ":tooth"
+      ],
+      "fact": "Otak terus bekerja walaupun kamu tidur."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang menegakkan badan kita?",
+      "picture": ":bone",
+      "answer": "Rangka",
+      "wrong": [
+        "Rambut",
+        "Kulit",
+        "Darah"
+      ],
+      "fact": "Tanpa tulang, badan kita lembik seperti agar-agar."
+    },
+    {
+      "level": 2,
+      "text": "Berapakah bilangan deria yang biasa kita pelajari?",
+      "picture": ":ear",
+      "answer": "5",
+      "wrong": [
+        "3",
+        "4",
+        "8"
+      ],
+      "fact": "Lihat, dengar, hidu, rasa dan sentuh."
+    },
+    {
+      "level": 2,
+      "text": "Ke manakah makanan pergi selepas ditelan?",
+      "picture": ":cooked-rice",
+      "answer": "Perut",
+      "wrong": [
+        "Paru-paru",
+        "Otak",
+        "Jantung"
+      ],
+      "fact": "Perut mencampur dan melumatkan makanan."
+    },
+    {
+      "level": 2,
+      "text": "Bahagian tengah kaki yang boleh dibengkokkan ialah?",
+      "picture": ":leg",
+      "answer": "Lutut",
+      "wrong": [
+        "Siku",
+        "Pergelangan tangan",
+        "Leher"
+      ],
+      "fact": "Lutut berfungsi seperti engsel pintu."
+    },
+    {
+      "level": 2,
+      "text": "Bahagian tengah lengan yang boleh dibengkokkan ialah?",
+      "picture": ":flexed-biceps",
+      "answer": "Siku",
+      "wrong": [
+        "Lutut",
+        "Buku lali",
+        "Pinggul"
+      ],
+      "fact": "Kebanyakan orang tidak boleh menjilat siku sendiri!"
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang patut dibuat sebelum makan?",
+      "picture": ":soap",
+      "answer": "Cuci tangan",
+      "wrong": [
+        "Tidur sekejap",
+        "Sikat rambut",
+        "Pakai topi"
+      ],
+      "fact": "Mencuci tangan membuang kuman yang boleh menyebabkan sakit."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang menutupi seluruh bahagian luar badan?",
+      "picture": "-",
+      "answer": "Kulit",
+      "wrong": [
+        "Tulang",
+        "Gigi",
+        "Otot"
+      ],
+      "fact": "Kulit ialah organ terbesar badan kita."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang patut dibuat semasa bersin?",
+      "picture": ":sneezing-face",
+      "answer": "Tutup hidung dan mulut",
+      "wrong": [
+        "Tutup telinga",
+        "Melompat-lompat",
+        "Tahan nafas"
+      ],
+      "fact": "Bersinlah ke dalam tisu atau siku."
+    },
+    {
+      "level": 2,
+      "text": "Berapakah bilangan jari kaki kebanyakan orang?",
+      "picture": ":foot",
+      "answer": "10",
+      "wrong": [
+        "5",
+        "8",
+        "12"
+      ],
+      "fact": "Jari kaki membantu kamu berjalan dengan stabil."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang berlaku pada gigi susu?",
+      "picture": ":tooth",
+      "answer": "Gugur dan diganti gigi baharu",
+      "wrong": [
+        "Menjadi tulang",
+        "Kekal selamanya",
+        "Mengecil"
+      ],
+      "fact": "Kebanyakan kanak-kanak hilang gigi pertama pada umur kira-kira enam tahun."
+    },
+    {
+      "level": 2,
+      "text": "Apakah minuman terbaik apabila dahaga?",
+      "picture": "-",
+      "answer": "Air kosong",
+      "wrong": [
+        "Air bergas",
+        "Kopi",
+        "Susu kocak"
+      ],
+      "fact": "Lebih separuh daripada badan kita ialah air."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang melindungi kepala semasa menunggang basikal?",
+      "picture": ":bicycle",
+      "answer": "Topi keledar",
+      "wrong": [
+        "Selendang",
+        "Mahkota",
+        "Reben"
+      ],
+      "fact": "Sentiasa pasang tali topi keledar."
+    },
+    {
+      "level": 3,
+      "text": "Berapakah bilangan tulang orang dewasa?",
+      "picture": ":bone",
+      "answer": "206",
+      "wrong": [
+        "50",
+        "100",
+        "1,000"
+      ],
+      "fact": "Bayi ada lebih banyak tulang. Sebahagiannya bercantum apabila membesar."
+    },
+    {
+      "level": 3,
+      "text": "Apakah organ dalaman yang paling besar?",
+      "picture": "-",
+      "answer": "Hati",
+      "wrong": [
+        "Jantung",
+        "Perut",
+        "Otak"
+      ],
+      "fact": "Hati membantu membersihkan darah."
+    },
+    {
+      "level": 3,
+      "text": "Apakah yang membawa oksigen ke seluruh badan?",
+      "picture": ":drop-of-blood",
+      "answer": "Darah",
+      "wrong": [
+        "Rambut",
+        "Tulang",
+        "Kulit"
+      ],
+      "fact": "Sel darah merah mengambil oksigen di paru-paru."
+    },
+    {
+      "level": 3,
+      "text": "Di manakah tulang terkecil dalam badan?",
+      "picture": "-",
+      "answer": "Di dalam telinga",
+      "wrong": [
+        "Di jari kaki",
+        "Di jari tangan",
+        "Di dalam hidung"
+      ],
+      "fact": "Tulang ini lebih kecil daripada sebutir beras."
+    },
+    {
+      "level": 3,
+      "text": "Apakah kerja otot?",
+      "picture": ":flexed-biceps",
+      "answer": "Membantu bergerak",
+      "wrong": [
+        "Membantu mendengar",
+        "Membuat darah",
+        "Mencerna makanan"
+      ],
+      "fact": "Kamu guna banyak otot hanya untuk tersenyum."
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama tulang yang melindungi otak?",
+      "picture": ":brain",
+      "answer": "Tengkorak",
+      "wrong": [
+        "Tulang rusuk",
+        "Tulang belakang",
+        "Tulang pinggul"
+      ],
+      "fact": "Tengkorak seperti topi keledar semula jadi."
+    },
+    {
+      "level": 3,
+      "text": "Tulang manakah yang melindungi jantung dan paru-paru?",
+      "picture": ":lungs",
+      "answer": "Tulang rusuk",
+      "wrong": [
+        "Tulang jari",
+        "Tulang lutut",
+        "Tulang jari kaki"
+      ],
+      "fact": "Kebanyakan orang ada 12 pasang tulang rusuk."
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama bulatan hitam di mata?",
+      "picture": ":eye",
+      "answer": "Anak mata",
+      "wrong": [
+        "Kanta",
+        "Iris",
+        "Bulu mata"
+      ],
+      "fact": "Anak mata membesar dalam gelap supaya lebih banyak cahaya masuk."
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama bahagian mata yang berwarna?",
+      "picture": ":eye",
+      "answer": "Iris",
+      "wrong": [
+        "Anak mata",
+        "Kelopak mata",
+        "Air mata"
+      ],
+      "fact": "Setiap orang ada corak iris yang tersendiri."
+    },
+    {
+      "level": 3,
+      "text": "Apakah kesan terlalu banyak gula pada gigi?",
+      "picture": ":candy",
+      "answer": "Gigi berlubang",
+      "wrong": [
+        "Gigi memanjang",
+        "Gigi makin kuat",
+        "Gigi jadi biru"
+      ],
+      "fact": "Gula memberi makanan kepada bakteria yang merosakkan gigi."
+    },
+    {
+      "level": 3,
+      "text": "Vitamin apakah yang dihasilkan kulit di bawah cahaya matahari?",
+      "picture": ":sun",
+      "answer": "Vitamin D",
+      "wrong": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin K"
+      ],
+      "fact": "Vitamin D membantu menguatkan tulang."
+    },
+    {
+      "level": 3,
+      "text": "Apakah yang dibuat oleh badan untuk menyejukkan diri?",
+      "picture": ":hot-face",
+      "answer": "Berpeluh",
+      "wrong": [
+        "Menggigil",
+        "Bersin",
+        "Menguap"
+      ],
+      "fact": "Apabila peluh kering, haba keluar dari kulit."
+    },
+    {
+      "level": 3,
+      "text": "Apakah yang membawa pesanan dari otak ke badan?",
+      "picture": ":brain",
+      "answer": "Saraf",
+      "wrong": [
+        "Urat darah",
+        "Gigi",
+        "Kuku"
+      ],
+      "fact": "Ada pesanan saraf yang lebih laju daripada kereta lumba."
+    },
+    {
+      "level": 3,
+      "text": "Apakah yang dihasilkan oleh buah pinggang?",
+      "picture": "-",
+      "answer": "Air kencing",
+      "wrong": [
+        "Darah",
+        "Air mata",
+        "Air liur"
+      ],
+      "fact": "Buah pinggang membuang sisa dan air berlebihan dari darah."
+    },
+    {
+      "level": 3,
+      "text": "Berapakah suhu badan yang normal?",
+      "picture": ":thermometer",
+      "answer": "Kira-kira 37 °C",
+      "wrong": [
+        "Kira-kira 20 °C",
+        "Kira-kira 50 °C",
+        "Kira-kira 100 °C"
+      ],
+      "fact": "Suhu yang lebih tinggi dipanggil demam."
+    }
+  ],
+  "food": [
+    {
+      "level": 1,
+      "text": "Yang manakah buah?",
+      "picture": "-",
+      "answer": ":banana",
+      "wrong": [
+        ":bread",
+        ":cheese-wedge",
+        ":egg"
+      ],
+      "fact": "Pisang tumbuh dalam tandan yang besar."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah lobak merah?",
+      "picture": "-",
+      "answer": ":carrot",
+      "wrong": [
+        ":tomato",
+        ":broccoli",
+        ":cucumber"
+      ],
+      "fact": "Bahagian lobak merah yang kita makan tumbuh di dalam tanah."
+    },
+    {
+      "level": 1,
+      "text": "Makanan manakah yang datang daripada ayam betina?",
+      "picture": ":chicken",
+      "answer": ":egg",
+      "wrong": [
+        ":bread",
+        ":red-apple",
+        ":cheese-wedge"
+      ],
+      "fact": "Ada ayam yang bertelur hampir setiap hari."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah sangat sejuk?",
+      "picture": "-",
+      "answer": ":ice-cream",
+      "wrong": [
+        ":pizza",
+        ":steaming-bowl",
+        ":hot-beverage"
+      ],
+      "fact": "Aiskrim cair apabila panas."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah kuning dan masam?",
+      "picture": "-",
+      "answer": ":lemon",
+      "wrong": [
+        ":grapes",
+        ":strawberry",
+        ":watermelon"
+      ],
+      "fact": "Lemon boleh membuat muka kamu berkerut!"
+    },
+    {
+      "level": 1,
+      "text": "Apakah yang arnab suka makan?",
+      "picture": ":rabbit",
+      "answer": ":leafy-green",
+      "wrong": [
+        ":pizza",
+        ":doughnut",
+        ":cheese-wedge"
+      ],
+      "fact": "Arnab kebanyakannya makan rumput dan daun."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah epal?",
+      "picture": "-",
+      "answer": ":red-apple",
+      "wrong": [
+        ":pineapple",
+        ":cherries",
+        ":grapes"
+      ],
+      "fact": "Epal terapung di atas air."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah hijau seperti pokok kecil?",
+      "picture": "-",
+      "answer": ":broccoli",
+      "wrong": [
+        ":carrot",
+        ":tomato",
+        ":banana"
+      ],
+      "fact": "Brokoli sebenarnya sekumpulan kudup bunga."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah kita makan dengan sudu?",
+      "picture": "-",
+      "answer": ":bowl-with-spoon",
+      "wrong": [
+        ":sandwich",
+        ":red-apple",
+        ":cookie"
+      ],
+      "fact": "Sudu sesuai untuk makanan yang berkuah."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah piza?",
+      "picture": "-",
+      "answer": ":pizza",
+      "wrong": [
+        ":hamburger",
+        ":taco",
+        ":sandwich"
+      ],
+      "fact": "Piza berasal dari Itali."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah minuman?",
+      "picture": "-",
+      "answer": ":glass-of-milk",
+      "wrong": [
+        ":bread",
+        ":carrot",
+        ":cheese-wedge"
+      ],
+      "fact": "Susu baik untuk tulang dan gigi."
+    },
+    {
+      "level": 1,
+      "text": "Buah manakah yang ada biji kecil di luarnya?",
+      "picture": "-",
+      "answer": ":strawberry",
+      "wrong": [
+        ":red-apple",
+        ":watermelon",
+        ":cherries"
+      ],
+      "fact": "Sebiji strawberi ada kira-kira 200 biji benih."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah hijau di luar dan merah di dalam?",
+      "picture": "-",
+      "answer": ":watermelon",
+      "wrong": [
+        ":banana",
+        ":carrot",
+        ":lemon"
+      ],
+      "fact": "Tembikai kebanyakannya air."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah untuk hari jadi?",
+      "picture": "-",
+      "answer": ":birthday-cake",
+      "wrong": [
+        ":broccoli",
+        ":onion",
+        ":potato"
+      ],
+      "fact": "Orang meniup lilin dan membuat hajat."
+    },
+    {
+      "level": 1,
+      "text": "Buah manakah yang ada daun tajam di atasnya?",
+      "picture": "-",
+      "answer": ":pineapple",
+      "wrong": [
+        ":red-apple",
+        ":grapes",
+        ":peach"
+      ],
+      "fact": "Nanas tumbuh dekat dengan tanah, bukan di atas pokok."
+    },
+    {
+      "level": 2,
+      "text": "Di manakah epal tumbuh?",
+      "picture": ":red-apple",
+      "answer": "Di atas pokok",
+      "wrong": [
+        "Di dalam tanah",
+        "Di laut",
+        "Di pokok menjalar"
+      ],
+      "fact": "Ada beribu-ribu jenis epal."
+    },
+    {
+      "level": 2,
+      "text": "Di manakah kentang tumbuh?",
+      "picture": ":potato",
+      "answer": "Di dalam tanah",
+      "wrong": [
+        "Di atas pokok",
+        "Di laut",
+        "Di semak"
+      ],
+      "fact": "Kentang goreng dibuat daripada kentang."
+    },
+    {
+      "level": 2,
+      "text": "Roti dibuat daripada apa?",
+      "picture": ":bread",
+      "answer": "Tepung",
+      "wrong": [
+        "Susu",
+        "Beras",
+        "Gula"
+      ],
+      "fact": "Tepung dibuat dengan mengisar bijirin seperti gandum."
+    },
+    {
+      "level": 2,
+      "text": "Keju dibuat daripada apa?",
+      "picture": ":cheese-wedge",
+      "answer": "Susu",
+      "wrong": [
+        "Telur",
+        "Tepung",
+        "Madu"
+      ],
+      "fact": "Keju boleh dibuat daripada susu lembu, kambing atau biri-biri."
+    },
+    {
+      "level": 2,
+      "text": "Kentang goreng dibuat daripada apa?",
+      "picture": ":french-fries",
+      "answer": "Ubi kentang",
+      "wrong": [
+        "Lobak merah",
+        "Roti",
+        "Keju"
+      ],
+      "fact": "Orang di seluruh dunia suka kentang goreng."
+    },
+    {
+      "level": 2,
+      "text": "Makanan apakah yang dibuat oleh lebah?",
+      "picture": ":honeybee",
+      "answer": "Madu",
+      "wrong": [
+        "Jem",
+        "Gula",
+        "Mentega"
+      ],
+      "fact": "Lebah melawat banyak bunga untuk membuat sesudu madu."
+    },
+    {
+      "level": 2,
+      "text": "Apakah nama makanan pertama setiap hari?",
+      "picture": ":sunrise",
+      "answer": "Sarapan",
+      "wrong": [
+        "Makan tengah hari",
+        "Makan malam",
+        "Minum petang"
+      ],
+      "fact": "Sarapan memberi tenaga untuk memulakan hari."
+    },
+    {
+      "level": 2,
+      "text": "Kismis dibuat daripada apa?",
+      "picture": ":grapes",
+      "answer": "Anggur kering",
+      "wrong": [
+        "Plum kering",
+        "Epal kering",
+        "Ceri kering"
+      ],
+      "fact": "Anggur dijemur hingga menjadi kismis."
+    },
+    {
+      "level": 2,
+      "text": "Sayur manakah yang membuat kita menangis apabila dipotong?",
+      "picture": "-",
+      "answer": ":onion",
+      "wrong": [
+        ":carrot",
+        ":potato",
+        ":cucumber"
+      ],
+      "fact": "Bawang mengeluarkan gas yang memedihkan mata."
+    },
+    {
+      "level": 2,
+      "text": "Yang manakah sayur?",
+      "picture": "-",
+      "answer": ":carrot",
+      "wrong": [
+        ":strawberry",
+        ":banana",
+        ":cherries"
+      ],
+      "fact": "Makan buah dan sayur pelbagai warna baik untuk kamu."
+    },
+    {
+      "level": 2,
+      "text": "Bertih jagung dibuat daripada apa?",
+      "picture": ":popcorn",
+      "answer": "Jagung",
+      "wrong": [
+        "Beras",
+        "Kentang",
+        "Roti"
+      ],
+      "fact": "Air di dalam jagung menjadi wap lalu jagung meletup."
+    },
+    {
+      "level": 2,
+      "text": "Coklat dibuat daripada apa?",
+      "picture": ":chocolate-bar",
+      "answer": "Biji koko",
+      "wrong": [
+        "Biji kopi",
+        "Anggur",
+        "Roti perang"
+      ],
+      "fact": "Biji koko tumbuh di dalam buah besar pada pokok."
+    },
+    {
+      "level": 2,
+      "text": "Makanan manakah yang baik untuk tulang kuat?",
+      "picture": ":bone",
+      "answer": "Susu dan keju",
+      "wrong": [
+        "Gula-gula",
+        "Kerepek",
+        "Air bergas"
+      ],
+      "fact": "Susu dan keju ada kalsium untuk tulang."
+    },
+    {
+      "level": 2,
+      "text": "Bijirin manakah yang digunakan untuk membuat sushi?",
+      "picture": ":sushi",
+      "answer": "Beras",
+      "wrong": [
+        "Jagung",
+        "Oat",
+        "Gandum"
+      ],
+      "fact": "Sushi berasal dari Jepun."
+    },
+    {
+      "level": 2,
+      "text": "Apakah nama orang yang memasak di restoran?",
+      "picture": ":cook",
+      "answer": "Cef",
+      "wrong": [
+        "Juruterbang",
+        "Doktor gigi",
+        "Petani"
+      ],
+      "fact": "Ramai cef memakai topi putih yang tinggi."
+    },
+    {
+      "level": 3,
+      "text": "Sushi berasal dari negara mana?",
+      "picture": ":sushi",
+      "answer": "Jepun",
+      "wrong": [
+        "Itali",
+        "Mexico",
+        "Perancis"
+      ],
+      "fact": "Nasi sushi dicampur dengan sedikit cuka."
+    },
+    {
+      "level": 3,
+      "text": "Piza berasal dari negara mana?",
+      "picture": ":pizza",
+      "answer": "Itali",
+      "wrong": [
+        "India",
+        "Jepun",
+        "Brazil"
+      ],
+      "fact": "Bandar Naples terkenal dengan pizanya."
+    },
+    {
+      "level": 3,
+      "text": "Taco berasal dari negara mana?",
+      "picture": ":taco",
+      "answer": "Mexico",
+      "wrong": [
+        "China",
+        "Mesir",
+        "Sepanyol"
+      ],
+      "fact": "Taco dibuat dengan roti leper yang dipanggil tortilla."
+    },
+    {
+      "level": 3,
+      "text": "Oren terkenal dengan vitamin apa?",
+      "picture": ":tangerine",
+      "answer": "Vitamin C",
+      "wrong": [
+        "Vitamin D",
+        "Vitamin K",
+        "Vitamin B12"
+      ],
+      "fact": "Vitamin C membantu luka sembuh."
+    },
+    {
+      "level": 3,
+      "text": "Yang manakah sebenarnya buah?",
+      "picture": "-",
+      "answer": ":tomato",
+      "wrong": [
+        ":carrot",
+        ":potato",
+        ":onion"
+      ],
+      "fact": "Buah tumbuh daripada bunga dan ada biji di dalamnya."
+    },
+    {
+      "level": 3,
+      "text": "Bahagian lobak merah manakah yang biasa kita makan?",
+      "picture": ":carrot",
+      "answer": "Akar",
+      "wrong": [
+        "Daun",
+        "Bunga",
+        "Biji"
+      ],
+      "fact": "Lobak putih dan ubi bit juga akar."
+    },
+    {
+      "level": 3,
+      "text": "Tumbuhan guna apa untuk membuat makanannya?",
+      "picture": ":seedling",
+      "answer": "Cahaya, air dan udara",
+      "wrong": [
+        "Tanah sahaja",
+        "Gula dan susu",
+        "Cahaya bulan"
+      ],
+      "fact": "Proses ini dipanggil fotosintesis."
+    },
+    {
+      "level": 3,
+      "text": "Makanan manakah yang ada paling banyak protein?",
+      "picture": "-",
+      "answer": ":egg",
+      "wrong": [
+        ":lemon",
+        ":cucumber",
+        ":lollipop"
+      ],
+      "fact": "Protein membantu badan membesar dan membaiki diri."
+    },
+    {
+      "level": 3,
+      "text": "Apakah yang menaikkan doh roti?",
+      "picture": ":bread",
+      "answer": "Yis",
+      "wrong": [
+        "Garam",
+        "Air",
+        "Mentega"
+      ],
+      "fact": "Yis ialah hidupan! Ia menghasilkan buih gas kecil di dalam doh."
+    },
+    {
+      "level": 3,
+      "text": "Tauhu dibuat daripada apa?",
+      "picture": "-",
+      "answer": "Kacang soya",
+      "wrong": [
+        "Kentang",
+        "Beras",
+        "Telur"
+      ],
+      "fact": "Orang China telah makan tauhu selama kira-kira 2,000 tahun."
+    },
+    {
+      "level": 3,
+      "text": "Makanan pedas manakah yang mengandungi kapsaisin?",
+      "picture": "-",
+      "answer": ":hot-pepper",
+      "wrong": [
+        ":cucumber",
+        ":banana",
+        ":grapes"
+      ],
+      "fact": "Burung tidak dapat merasa pedas cili."
+    },
+    {
+      "level": 3,
+      "text": "Orang vegetarian tidak makan apa?",
+      "picture": ":green-salad",
+      "answer": "Daging",
+      "wrong": [
+        "Buah",
+        "Roti",
+        "Nasi"
+      ],
+      "fact": "Ramai vegetarian masih makan telur dan minum susu."
+    },
+    {
+      "level": 3,
+      "text": "Gula boleh dibuat daripada tumbuhan apa?",
+      "picture": "-",
+      "answer": "Tebu",
+      "wrong": [
+        "Buluh",
+        "Cili",
+        "Bayam"
+      ],
+      "fact": "Gula juga boleh dibuat daripada ubi bit gula."
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama makanan yang ditanam tanpa bahan kimia buatan?",
+      "picture": ":leafy-green",
+      "answer": "Organik",
+      "wrong": [
+        "Sejuk beku",
+        "Segera",
+        "Dalam tin"
+      ],
+      "fact": "Petani organik guna cara semula jadi untuk menyuburkan tanah."
+    },
+    {
+      "level": 3,
+      "text": "Mengapakah susu disimpan di dalam peti sejuk?",
+      "picture": ":glass-of-milk",
+      "answer": "Sejuk melambatkan kuman",
+      "wrong": [
+        "Rasanya lebih manis",
+        "Menjadi lebih pekat",
+        "Bertukar menjadi keju"
+      ],
+      "fact": "Kuman membiak dengan cepat dalam makanan yang suam."
+    }
+  ],
+  "shapes": [
+    {
+      "level": 1,
+      "text": "Yang manakah bulatan?",
+      "picture": "-",
+      "answer": ":s-circle",
+      "wrong": [
+        ":s-square",
+        ":s-triangle",
+        ":s-star"
+      ],
+      "fact": "Bulatan berbentuk seperti roda."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah segi empat sama?",
+      "picture": "-",
+      "answer": ":s-square",
+      "wrong": [
+        ":s-circle",
+        ":s-triangle",
+        ":s-heart"
+      ],
+      "fact": "Segi empat sama ada empat sisi yang sama panjang."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah segi tiga?",
+      "picture": "-",
+      "answer": ":s-triangle",
+      "wrong": [
+        ":s-square",
+        ":s-circle",
+        ":s-star"
+      ],
+      "fact": "Segi tiga ada tiga sisi dan tiga bucu."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah bintang?",
+      "picture": "-",
+      "answer": ":s-star",
+      "wrong": [
+        ":s-heart",
+        ":s-circle",
+        ":s-square"
+      ],
+      "fact": "Kita melukis bintang berbucu, tetapi bintang sebenar bulat."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah hati?",
+      "picture": "-",
+      "answer": ":s-heart",
+      "wrong": [
+        ":s-star",
+        ":s-triangle",
+        ":s-circle"
+      ],
+      "fact": "Orang melukis hati untuk berkata \"Saya sayang kamu\"."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah merah?",
+      "picture": "-",
+      "answer": ":c-red",
+      "wrong": [
+        ":c-blue",
+        ":c-green",
+        ":c-yellow"
+      ],
+      "fact": "Strawberi dan tomato berwarna merah."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah biru?",
+      "picture": "-",
+      "answer": ":c-blue",
+      "wrong": [
+        ":c-red",
+        ":c-yellow",
+        ":c-orange"
+      ],
+      "fact": "Langit yang cerah pada waktu siang berwarna biru."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah hijau?",
+      "picture": "-",
+      "answer": ":c-green",
+      "wrong": [
+        ":c-purple",
+        ":c-red",
+        ":c-blue"
+      ],
+      "fact": "Kebanyakan daun berwarna hijau."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah kuning?",
+      "picture": "-",
+      "answer": ":c-yellow",
+      "wrong": [
+        ":c-green",
+        ":c-blue",
+        ":c-pink"
+      ],
+      "fact": "Pisang menjadi kuning apabila masak."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah ungu?",
+      "picture": "-",
+      "answer": ":c-purple",
+      "wrong": [
+        ":c-yellow",
+        ":c-green",
+        ":c-orange"
+      ],
+      "fact": "Ada anggur yang berwarna ungu."
+    },
+    {
+      "level": 1,
+      "text": "Apakah warna pisang yang masak?",
+      "picture": ":banana",
+      "answer": ":c-yellow",
+      "wrong": [
+        ":c-blue",
+        ":c-pink",
+        ":c-purple"
+      ],
+      "fact": "Pisang berwarna hijau sebelum masak."
+    },
+    {
+      "level": 1,
+      "text": "Apakah warna katak ini?",
+      "picture": ":frog",
+      "answer": ":c-green",
+      "wrong": [
+        ":c-red",
+        ":c-purple",
+        ":c-orange"
+      ],
+      "fact": "Warna hijau membantu katak bersembunyi di celah daun."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah bulat seperti bola?",
+      "picture": "-",
+      "answer": ":soccer-ball",
+      "wrong": [
+        ":books",
+        ":door",
+        ":envelope"
+      ],
+      "fact": "Bentuk bulat boleh bergolek ke semua arah."
+    },
+    {
+      "level": 1,
+      "text": "Apakah warna lobak merah ini?",
+      "picture": ":carrot",
+      "answer": ":c-orange",
+      "wrong": [
+        ":c-blue",
+        ":c-green",
+        ":c-pink"
+      ],
+      "fact": "Ada juga lobak yang ungu, kuning atau putih!"
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah hitam?",
+      "picture": "-",
+      "answer": ":c-black",
+      "wrong": [
+        ":c-white",
+        ":c-yellow",
+        ":c-pink"
+      ],
+      "fact": "Langit malam kelihatan hitam."
+    },
+    {
+      "level": 2,
+      "text": "Berapakah bilangan sisi segi tiga?",
+      "picture": ":s-triangle",
+      "answer": "3",
+      "wrong": [
+        "4",
+        "5",
+        "2"
+      ],
+      "fact": "Namanya sendiri memberitahu kita: segi \"tiga\"."
+    },
+    {
+      "level": 2,
+      "text": "Berapakah bilangan bucu segi empat sama?",
+      "picture": ":s-square",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "6"
+      ],
+      "fact": "Keempat-empat bucunya sama besar."
+    },
+    {
+      "level": 2,
+      "text": "Berapakah bilangan sisi pentagon?",
+      "picture": ":s-pentagon",
+      "answer": "5",
+      "wrong": [
+        "4",
+        "6",
+        "8"
+      ],
+      "fact": "\"Penta\" bermaksud lima."
+    },
+    {
+      "level": 2,
+      "text": "Yang manakah segi empat tepat?",
+      "picture": "-",
+      "answer": ":s-rectangle",
+      "wrong": [
+        ":s-oval",
+        ":s-triangle",
+        ":s-pentagon"
+      ],
+      "fact": "Kebanyakan pintu berbentuk segi empat tepat."
+    },
+    {
+      "level": 2,
+      "text": "Yang manakah bujur?",
+      "picture": "-",
+      "answer": ":s-oval",
+      "wrong": [
+        ":s-square",
+        ":s-hexagon",
+        ":s-rectangle"
+      ],
+      "fact": "Bujur kelihatan seperti bulatan yang diregangkan."
+    },
+    {
+      "level": 2,
+      "text": "Merah campur kuning menjadi warna apa?",
+      "picture": "-",
+      "answer": ":c-orange",
+      "wrong": [
+        ":c-green",
+        ":c-purple",
+        ":c-blue"
+      ],
+      "fact": "Cubalah dengan cat!"
+    },
+    {
+      "level": 2,
+      "text": "Biru campur kuning menjadi warna apa?",
+      "picture": "-",
+      "answer": ":c-green",
+      "wrong": [
+        ":c-orange",
+        ":c-purple",
+        ":c-pink"
+      ],
+      "fact": "Lebih banyak kuning, lebih cerah hijaunya."
+    },
+    {
+      "level": 2,
+      "text": "Merah campur biru menjadi warna apa?",
+      "picture": "-",
+      "answer": ":c-purple",
+      "wrong": [
+        ":c-green",
+        ":c-orange",
+        ":c-yellow"
+      ],
+      "fact": "Dahulu, ungu ialah warna raja dan permaisuri."
+    },
+    {
+      "level": 2,
+      "text": "Merah campur putih menjadi warna apa?",
+      "picture": "-",
+      "answer": ":c-pink",
+      "wrong": [
+        ":c-purple",
+        ":c-orange",
+        ":c-green"
+      ],
+      "fact": "Putih menjadikan semua warna lebih cerah."
+    },
+    {
+      "level": 2,
+      "text": "Apakah bentuk sepotong piza?",
+      "picture": ":pizza",
+      "answer": "Segi tiga",
+      "wrong": [
+        "Bintang",
+        "Segi empat sama",
+        "Hati"
+      ],
+      "fact": "Jika semua potongan dicantumkan, jadilah bulatan."
+    },
+    {
+      "level": 2,
+      "text": "Apakah bentuk roda?",
+      "picture": ":bicycle",
+      "answer": "Bulatan",
+      "wrong": [
+        "Segi empat sama",
+        "Segi tiga",
+        "Bintang"
+      ],
+      "fact": "Roda bulat supaya boleh berpusing dengan lancar."
+    },
+    {
+      "level": 2,
+      "text": "Apakah bentuk telur?",
+      "picture": ":egg",
+      "answer": "Bujur",
+      "wrong": [
+        "Segi empat sama",
+        "Segi tiga",
+        "Bintang"
+      ],
+      "fact": "Kerana bentuknya, telur bergolek dalam bulatan kecil."
+    },
+    {
+      "level": 2,
+      "text": "Berapakah bilangan bucu bulatan?",
+      "picture": ":s-circle",
+      "answer": "0",
+      "wrong": [
+        "1",
+        "2",
+        "4"
+      ],
+      "fact": "Bulatan ialah satu garis lengkung tanpa bucu."
+    },
+    {
+      "level": 2,
+      "text": "Hitam campur putih menjadi warna apa?",
+      "picture": "-",
+      "answer": ":c-grey",
+      "wrong": [
+        ":c-brown",
+        ":c-pink",
+        ":c-blue"
+      ],
+      "fact": "Lebih banyak putih, lebih cerah kelabunya."
+    },
+    {
+      "level": 2,
+      "text": "Berapakah bilangan sisi segi empat tepat?",
+      "picture": ":s-rectangle",
+      "answer": "4",
+      "wrong": [
+        "3",
+        "5",
+        "6"
+      ],
+      "fact": "Ada dua sisi panjang dan dua sisi pendek."
+    },
+    {
+      "level": 3,
+      "text": "Berapakah bilangan sisi heksagon?",
+      "picture": ":s-hexagon",
+      "answer": "6",
+      "wrong": [
+        "5",
+        "7",
+        "8"
+      ],
+      "fact": "Petak sarang lebah berbentuk heksagon."
+    },
+    {
+      "level": 3,
+      "text": "Berapakah bilangan sisi oktagon?",
+      "picture": ":s-octagon",
+      "answer": "8",
+      "wrong": [
+        "6",
+        "7",
+        "10"
+      ],
+      "fact": "\"Okto\" bermaksud lapan."
+    },
+    {
+      "level": 3,
+      "text": "Yang manakah heksagon?",
+      "picture": "-",
+      "answer": ":s-hexagon",
+      "wrong": [
+        ":s-pentagon",
+        ":s-octagon",
+        ":s-square"
+      ],
+      "fact": "Kira sisinya. Heksagon ada enam sisi."
+    },
+    {
+      "level": 3,
+      "text": "Apakah bentuk 3D bola sepak?",
+      "picture": ":soccer-ball",
+      "answer": "Sfera",
+      "wrong": [
+        "Kubus",
+        "Kon",
+        "Silinder"
+      ],
+      "fact": "Bumi juga hampir berbentuk sfera."
+    },
+    {
+      "level": 3,
+      "text": "Apakah bentuk 3D dadu?",
+      "picture": ":game-die",
+      "answer": "Kubus",
+      "wrong": [
+        "Sfera",
+        "Kon",
+        "Piramid"
+      ],
+      "fact": "Kubus ada enam muka segi empat sama."
+    },
+    {
+      "level": 3,
+      "text": "Apakah bentuk 3D tin makanan?",
+      "picture": ":canned-food",
+      "answer": "Silinder",
+      "wrong": [
+        "Kubus",
+        "Kon",
+        "Sfera"
+      ],
+      "fact": "Silinder ada bulatan di kedua-dua hujung."
+    },
+    {
+      "level": 3,
+      "text": "Apakah bentuk 3D bekas aiskrim ini?",
+      "picture": ":soft-ice-cream",
+      "answer": "Kon",
+      "wrong": [
+        "Kubus",
+        "Sfera",
+        "Silinder"
+      ],
+      "fact": "Kon ada bulatan di satu hujung dan mata tajam di hujung lain."
+    },
+    {
+      "level": 3,
+      "text": "Berapakah bilangan muka kubus?",
+      "picture": ":game-die",
+      "answer": "6",
+      "wrong": [
+        "4",
+        "8",
+        "12"
+      ],
+      "fact": "Muka dadu yang bertentangan sentiasa berjumlah 7."
+    },
+    {
+      "level": 3,
+      "text": "Berapakah bilangan warna pelangi?",
+      "picture": ":rainbow",
+      "answer": "7",
+      "wrong": [
+        "5",
+        "6",
+        "10"
+      ],
+      "fact": "Merah, jingga, kuning, hijau, biru, indigo dan ungu."
+    },
+    {
+      "level": 3,
+      "text": "Apakah warna paling atas pada pelangi?",
+      "picture": ":rainbow",
+      "answer": ":c-red",
+      "wrong": [
+        ":c-blue",
+        ":c-green",
+        ":c-purple"
+      ],
+      "fact": "Merah sentiasa di bahagian luar pelangi utama."
+    },
+    {
+      "level": 3,
+      "text": "Yang manakah tiga warna asas cat?",
+      "picture": ":artist-palette",
+      "answer": "Merah, kuning, biru",
+      "wrong": [
+        "Hijau, jingga, ungu",
+        "Hitam, putih, kelabu",
+        "Merah jambu, coklat, emas"
+      ],
+      "fact": "Campuran warna asas menghasilkan banyak warna lain."
+    },
+    {
+      "level": 3,
+      "text": "Bentuk manakah yang ada satu sisi melengkung dan tiada bucu?",
+      "picture": "-",
+      "answer": ":s-circle",
+      "wrong": [
+        ":s-triangle",
+        ":s-rectangle",
+        ":s-pentagon"
+      ],
+      "fact": "Garis di sekeliling bulatan dipanggil lilitan."
+    },
+    {
+      "level": 3,
+      "text": "Berapakah bilangan garis simetri segi empat sama?",
+      "picture": ":s-square",
+      "answer": "4",
+      "wrong": [
+        "1",
+        "2",
+        "3"
+      ],
+      "fact": "Lipat kertas segi empat sama dengan empat cara untuk melihatnya."
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama jarak merentasi tengah bulatan?",
+      "picture": ":s-circle",
+      "answer": "Diameter",
+      "wrong": [
+        "Bucu",
+        "Tepi",
+        "Sudut"
+      ],
+      "fact": "Separuh daripada diameter dipanggil jejari."
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama jumlah jarak di sekeliling sesuatu bentuk?",
+      "picture": ":s-rectangle",
+      "answer": "Perimeter",
+      "wrong": [
+        "Luas",
+        "Isi padu",
+        "Tinggi"
+      ],
+      "fact": "Untuk mencari perimeter, tambahkan semua sisi."
+    }
+  ],
+  "space": [
+    {
+      "level": 1,
+      "text": "Apakah yang bersinar di langit pada waktu siang?",
+      "picture": "-",
+      "answer": ":sun",
+      "wrong": [
+        ":rocket",
+        ":umbrella",
+        ":light-bulb"
+      ],
+      "fact": "Jangan pandang terus ke arah Matahari. Ia boleh mencederakan mata."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah boleh dilihat pada waktu malam?",
+      "picture": "-",
+      "answer": ":crescent-moon",
+      "wrong": [
+        ":rainbow",
+        ":sunflower",
+        ":sun-with-face"
+      ],
+      "fact": "Bulan kelihatan terang kerana memantulkan cahaya Matahari."
+    },
+    {
+      "level": 1,
+      "text": "Angkasawan menaiki apa?",
+      "picture": "-",
+      "answer": ":rocket",
+      "wrong": [
+        ":bus",
+        ":sailboat",
+        ":bicycle"
+      ],
+      "fact": "Roket perlu banyak kuasa untuk meninggalkan Bumi."
+    },
+    {
+      "level": 1,
+      "text": "Apakah yang kita guna semasa hujan?",
+      "picture": "-",
+      "answer": ":umbrella",
+      "wrong": [
+        ":sunglasses",
+        ":telescope",
+        ":kite"
+      ],
+      "fact": "Hujan ialah air yang turun dari awan."
+    },
+    {
+      "level": 1,
+      "text": "Apakah yang turun dari awan?",
+      "picture": ":cloud",
+      "answer": "Hujan",
+      "wrong": [
+        "Pasir",
+        "Bintang",
+        "Daun"
+      ],
+      "fact": "Awan terdiri daripada titisan air yang sangat kecil."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah mempunyai banyak warna di langit?",
+      "picture": "-",
+      "answer": ":rainbow",
+      "wrong": [
+        ":cloud",
+        ":full-moon",
+        ":star"
+      ],
+      "fact": "Pelangi muncul apabila ada cahaya matahari dan hujan serentak."
+    },
+    {
+      "level": 1,
+      "text": "Di manakah kita tinggal?",
+      "picture": "-",
+      "answer": ":globe-showing-asia-australia",
+      "wrong": [
+        ":full-moon",
+        ":sun",
+        ":ringed-planet"
+      ],
+      "fact": "Planet kita bernama Bumi."
+    },
+    {
+      "level": 1,
+      "text": "Yang manakah putih dan sangat sejuk?",
+      "picture": "-",
+      "answer": ":snowman",
+      "wrong": [
+        ":fire",
+        ":sun",
+        ":volcano"
+      ],
+      "fact": "Setiap orang salji bermula dengan sebiji bola salji."
+    },
+    {
+      "level": 1,
+      "text": "Apakah yang membantu kita melihat benda jauh di angkasa?",
+      "picture": "-",
+      "answer": ":telescope",
+      "wrong": [
+        ":magnet",
+        ":scissors",
+        ":hammer"
+      ],
+      "fact": "Teleskop menjadikan benda jauh kelihatan lebih besar."
+    },
+    {
+      "level": 1,
+      "text": "Matahari panas atau sejuk?",
+      "picture": ":sun",
+      "answer": "Sangat panas",
+      "wrong": [
+        "Sangat sejuk",
+        "Sedikit sejuk",
+        "Suam sahaja"
+      ],
+      "fact": "Matahari begitu panas sehingga ia bercahaya."
+    },
+    {
+      "level": 1,
+      "text": "Apakah yang berkelip di langit malam?",
+      "picture": "-",
+      "answer": ":star",
+      "wrong": [
+        ":cloud",
+        ":umbrella",
+        ":balloon"
+      ],
+      "fact": "Bintang sangat besar. Ia nampak kecil kerana jauh."
+    },
+    {
+      "level": 1,
+      "text": "Apakah bentuk Bulan penuh?",
+      "picture": ":full-moon",
+      "answer": "Bulat",
+      "wrong": [
+        "Segi empat",
+        "Leper seperti kertas",
+        "Tajam"
+      ],
+      "fact": "Bulan bulat seperti bola."
+    },
+    {
+      "level": 1,
+      "text": "Siapakah yang pergi ke angkasa?",
+      "picture": "-",
+      "answer": ":astronaut",
+      "wrong": [
+        ":cook",
+        ":farmer",
+        ":firefighter"
+      ],
+      "fact": "Angkasawan terapung di dalam kapal angkasa."
+    },
+    {
+      "level": 1,
+      "text": "Bilakah Matahari terbit?",
+      "picture": ":sunrise",
+      "answer": "Pada waktu pagi",
+      "wrong": [
+        "Pada tengah malam",
+        "Pada waktu tidur",
+        "Selepas makan malam"
+      ],
+      "fact": "Matahari terbit di sebelah timur."
+    },
+    {
+      "level": 1,
+      "text": "Apakah yang menolak layang-layang ke langit?",
+      "picture": ":kite",
+      "answer": "Angin",
+      "wrong": [
+        "Bulan",
+        "Hujan",
+        "Bintang"
+      ],
+      "fact": "Angin ialah udara yang bergerak."
+    },
+    {
+      "level": 2,
+      "text": "Di planet manakah kita tinggal?",
+      "picture": ":globe-showing-asia-australia",
+      "answer": "Bumi",
+      "wrong": [
+        "Marikh",
+        "Zuhrah",
+        "Zuhal"
+      ],
+      "fact": "Sebahagian besar Bumi diliputi air."
+    },
+    {
+      "level": 2,
+      "text": "Planet manakah yang dipanggil Planet Merah?",
+      "picture": "-",
+      "answer": "Marikh",
+      "wrong": [
+        "Bumi",
+        "Neptun",
+        "Zuhal"
+      ],
+      "fact": "Marikh berwarna merah kerana tanahnya berkarat."
+    },
+    {
+      "level": 2,
+      "text": "Planet manakah yang terkenal dengan gelang besarnya?",
+      "picture": ":ringed-planet",
+      "answer": "Zuhal",
+      "wrong": [
+        "Marikh",
+        "Utarid",
+        "Bumi"
+      ],
+      "fact": "Gelang Zuhal terdiri daripada ais dan batu."
+    },
+    {
+      "level": 2,
+      "text": "Apakah sebenarnya Matahari?",
+      "picture": ":sun",
+      "answer": "Bintang",
+      "wrong": [
+        "Planet",
+        "Bulan",
+        "Awan"
+      ],
+      "fact": "Matahari ialah bintang yang paling dekat dengan kita."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang mengelilingi Bumi?",
+      "picture": ":globe-showing-asia-australia",
+      "answer": "Bulan",
+      "wrong": [
+        "Matahari",
+        "Marikh",
+        "Zuhal"
+      ],
+      "fact": "Bulan mengambil masa kira-kira sebulan untuk mengelilingi Bumi."
+    },
+    {
+      "level": 2,
+      "text": "Berapakah bilangan planet dalam Sistem Suria?",
+      "picture": ":ringed-planet",
+      "answer": "8",
+      "wrong": [
+        "5",
+        "7",
+        "12"
+      ],
+      "fact": "Utarid, Zuhrah, Bumi, Marikh, Musytari, Zuhal, Uranus dan Neptun."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang dipakai oleh angkasawan di angkasa?",
+      "picture": ":astronaut",
+      "answer": "Baju angkasa",
+      "wrong": [
+        "Baju hujan",
+        "Baju tidur",
+        "Baju renang"
+      ],
+      "fact": "Baju angkasa membekalkan udara dan melindungi angkasawan."
+    },
+    {
+      "level": 2,
+      "text": "Apakah nama air yang beku?",
+      "picture": ":ice",
+      "answer": "Ais",
+      "wrong": [
+        "Wap",
+        "Pasir",
+        "Kaca"
+      ],
+      "fact": "Air membeku pada 0 darjah Celsius."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang menyebabkan siang dan malam?",
+      "picture": ":last-quarter-moon-face",
+      "answer": "Bumi berputar",
+      "wrong": [
+        "Matahari dipadamkan",
+        "Bulan berputar",
+        "Awan bergerak"
+      ],
+      "fact": "Bumi berputar sekali setiap hari."
+    },
+    {
+      "level": 2,
+      "text": "Apakah yang biasa kita dengar selepas kilat?",
+      "picture": ":cloud-with-lightning",
+      "answer": "Guruh",
+      "wrong": [
+        "Muzik",
+        "Loceng",
+        "Burung"
+      ],
+      "fact": "Cahaya lebih laju daripada bunyi, jadi kita nampak kilat dahulu."
+    },
+    {
+      "level": 2,
+      "text": "Apakah itu puting beliung?",
+      "picture": ":tornado",
+      "answer": "Angin berpusing yang laju",
+      "wrong": [
+        "Ombak besar",
+        "Batu panas",
+        "Sejenis salji"
+      ],
+      "fact": "Puting beliung kelihatan seperti corong yang berpusing."
+    },
+    {
+      "level": 2,
+      "text": "Apakah nama batu cair yang panas dari gunung berapi?",
+      "picture": ":volcano",
+      "answer": "Lava",
+      "wrong": [
+        "Lumpur",
+        "Madu",
+        "Pasir"
+      ],
+      "fact": "Lava menyejuk dan menjadi batu yang keras."
+    },
+    {
+      "level": 2,
+      "text": "Mengapakah benda jatuh apabila dilepaskan?",
+      "picture": ":red-apple",
+      "answer": "Graviti",
+      "wrong": [
+        "Sihir",
+        "Angin",
+        "Cahaya"
+      ],
+      "fact": "Graviti menarik semua benda ke tanah."
+    },
+    {
+      "level": 2,
+      "text": "Yang manakah paling panas?",
+      "picture": "-",
+      "answer": ":sun",
+      "wrong": [
+        ":globe-showing-asia-australia",
+        ":full-moon",
+        ":snowman"
+      ],
+      "fact": "Matahari memanaskan seluruh planet kita."
+    },
+    {
+      "level": 2,
+      "text": "Apakah nama kumpulan bintang yang membentuk gambar?",
+      "picture": ":milky-way",
+      "answer": "Buruj",
+      "wrong": [
+        "Pelangi",
+        "Planet",
+        "Komet"
+      ],
+      "fact": "Dahulu, pelaut guna buruj untuk mencari jalan."
+    },
+    {
+      "level": 3,
+      "text": "Apakah planet terbesar dalam Sistem Suria?",
+      "picture": "-",
+      "answer": "Musytari",
+      "wrong": [
+        "Bumi",
+        "Marikh",
+        "Zuhal"
+      ],
+      "fact": "Lebih 1,000 Bumi boleh muat di dalam Musytari."
+    },
+    {
+      "level": 3,
+      "text": "Planet manakah yang paling dekat dengan Matahari?",
+      "picture": ":sun",
+      "answer": "Utarid",
+      "wrong": [
+        "Zuhrah",
+        "Bumi",
+        "Marikh"
+      ],
+      "fact": "Utarid mengelilingi Matahari dalam 88 hari sahaja."
+    },
+    {
+      "level": 3,
+      "text": "Apakah planet yang paling panas?",
+      "picture": "-",
+      "answer": "Zuhrah",
+      "wrong": [
+        "Utarid",
+        "Marikh",
+        "Musytari"
+      ],
+      "fact": "Awan tebal memerangkap haba di Zuhrah."
+    },
+    {
+      "level": 3,
+      "text": "Berapa lamakah Bumi mengelilingi Matahari?",
+      "picture": ":globe-showing-asia-australia",
+      "answer": "Satu tahun",
+      "wrong": [
+        "Satu hari",
+        "Satu bulan",
+        "Satu minggu"
+      ],
+      "fact": "Setiap hari jadi bermakna kamu telah mengelilingi Matahari sekali lagi."
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama galaksi kita?",
+      "picture": ":milky-way",
+      "answer": "Bima Sakti",
+      "wrong": [
+        "Bintang Besar",
+        "Andromeda",
+        "Sistem Suria"
+      ],
+      "fact": "Bima Sakti ada lebih 100 bilion bintang."
+    },
+    {
+      "level": 3,
+      "text": "Siapakah orang pertama berjalan di Bulan?",
+      "picture": ":astronaut",
+      "answer": "Neil Armstrong",
+      "wrong": [
+        "Yuri Gagarin",
+        "Albert Einstein",
+        "Isaac Newton"
+      ],
+      "fact": "Dia memijak Bulan pada Julai 1969."
+    },
+    {
+      "level": 3,
+      "text": "Siapakah orang pertama ke angkasa lepas?",
+      "picture": ":rocket",
+      "answer": "Yuri Gagarin",
+      "wrong": [
+        "Neil Armstrong",
+        "Marie Curie",
+        "Galileo Galilei"
+      ],
+      "fact": "Dia terbang mengelilingi Bumi pada tahun 1961."
+    },
+    {
+      "level": 3,
+      "text": "Komet terdiri daripada apa?",
+      "picture": ":comet",
+      "answer": "Ais, debu dan batu",
+      "wrong": [
+        "Api dan kayu",
+        "Logam sahaja",
+        "Awan dan hujan"
+      ],
+      "fact": "Berhampiran Matahari, komet menjadi panas dan berekor cerah."
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama ahli sains yang mengkaji bintang?",
+      "picture": ":telescope",
+      "answer": "Ahli astronomi",
+      "wrong": [
+        "Doktor gigi",
+        "Ahli botani",
+        "Tukang masak"
+      ],
+      "fact": "Mereka guna teleskop gergasi di puncak gunung."
+    },
+    {
+      "level": 3,
+      "text": "Mengapakah kita tidak boleh mendengar bunyi di angkasa?",
+      "picture": "-",
+      "answer": "Tiada udara",
+      "wrong": [
+        "Terlalu gelap",
+        "Terlalu sejuk",
+        "Bintang terlalu bising"
+      ],
+      "fact": "Bunyi perlu udara atau air untuk bergerak."
+    },
+    {
+      "level": 3,
+      "text": "Apakah namanya apabila Bulan melindungi Matahari?",
+      "picture": ":new-moon-face",
+      "answer": "Gerhana matahari",
+      "wrong": [
+        "Matahari terbenam",
+        "Bulan penuh",
+        "Pelangi"
+      ],
+      "fact": "Pakai cermin mata gerhana khas untuk melihatnya."
+    },
+    {
+      "level": 3,
+      "text": "Apakah nama proses air bertukar menjadi gas?",
+      "picture": ":cloud",
+      "answer": "Penyejatan",
+      "wrong": [
+        "Pembekuan",
+        "Peleburan",
+        "Hujan"
+      ],
+      "fact": "Lopak air hilang kerana airnya tersejat."
+    },
+    {
+      "level": 3,
+      "text": "Gas apakah yang kita sedut untuk hidup?",
+      "picture": ":lungs",
+      "answer": "Oksigen",
+      "wrong": [
+        "Helium",
+        "Karbon dioksida",
+        "Hidrogen"
+      ],
+      "fact": "Tumbuhan dan hidupan laut kecil menghasilkan oksigen."
+    },
+    {
+      "level": 3,
+      "text": "Planet manakah yang berputar secara mengiring?",
+      "picture": "-",
+      "answer": "Uranus",
+      "wrong": [
+        "Bumi",
+        "Marikh",
+        "Zuhrah"
+      ],
+      "fact": "Saintis percaya sesuatu yang besar pernah melanggar Uranus."
+    },
+    {
+      "level": 3,
+      "text": "Berapa lamakah cahaya Matahari sampai ke Bumi?",
+      "picture": ":sun",
+      "answer": "8 minit",
+      "wrong": [
+        "1 saat",
+        "1 hari",
+        "1 tahun"
+      ],
+      "fact": "Cahaya ialah benda paling laju yang kita tahu."
+    }
+  ]
+}

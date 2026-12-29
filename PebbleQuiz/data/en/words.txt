@@ -1,0 +1,45 @@
+1|Which one starts with the letter B?|-|:banana|:cat-face|:sun|:dog-face|B is for banana, ball and bus.
+1|Which one starts with the letter C?|-|:cat-face|:dog-face|:fish|:tiger|C is for cat, car and cake.
+1|Which one starts with the letter S?|-|:sun|:red-apple|:elephant|:key|S is for sun, snake and star.
+1|Which one starts with the letter E?|-|:elephant|:lion|:banana|:tiger|E is for elephant, egg and ear.
+1|Which letter does "apple" start with?|:red-apple|A|B|P|E|A is the first letter of the alphabet.
+1|Which letter does "fish" start with?|:fish|F|S|H|T|F is for fish, frog and flower.
+1|Which letter does "dog" start with?|:dog-face|D|B|G|C|D is for dog, duck and drum.
+1|Which letter does "moon" start with?|:full-moon|M|N|W|O|M is for moon, monkey and milk.
+1|Which word matches the picture?|:cat-face|cat|hat|cup|car|C - A - T spells cat.
+1|Which word matches the picture?|:pig-face|pig|big|pin|dig|P - I - G spells pig.
+1|Which word matches the picture?|:sun|sun|run|bus|son|S - U - N spells sun.
+1|Which word matches the picture?|:bus|bus|bat|sun|box|B - U - S spells bus.
+1|Which letter comes after A?|-|B|C|D|Z|A, B, C, D...
+1|What sounds like "cat"?|:cat-face|hat|dog|sun|cup|Cat and hat rhyme. They end with the same sound.
+1|Which letter comes after C?|-|D|B|E|A|A, B, C, D, E...
+2|What is the opposite of "big"?|:elephant|small|tall|fast|round|Another word for small is "little".
+2|What is the opposite of "hot"?|:fire|cold|warm|dry|red|Ice is cold, and fire is hot.
+2|What is the opposite of "up"?|:up-arrow|down|over|left|in|A lift goes up and down.
+2|What is the opposite of "happy"?|:grinning-face-with-big-eyes|sad|kind|funny|glad|Glad means the same as happy.
+2|How do you spell this?|:frog|frog|forg|frug|frogg|F - R - O - G spells frog.
+2|How do you spell this?|:fish|fish|fihs|fich|fesh|"Sh" makes one sound, like in ship and shell.
+2|How do you spell this?|:deciduous-tree|tree|tre|trea|teer|Two e's together make a long "ee" sound.
+2|How do you spell this?|:shortcake|cake|caek|kake|cakke|The e at the end is silent. It makes the "a" sound long.
+2|Which word rhymes with "star"?|:star|car|sun|sky|stop|Star, car and jar all rhyme.
+2|Which word rhymes with "bee"?|:honeybee|tree|bed|buzz|boy|Bee, tree and three all rhyme.
+2|What do we say when someone gives us something?|:wrapped-gift|Thank you|Goodbye|Sorry|Hello|Kind words make people feel good.
+2|Which one is a doing word?|-|jump|table|blue|happy|Doing words are called verbs.
+2|Which one is the name of a thing?|-|chair|run|quickly|green|Words that name things are called nouns.
+2|More than one cat: one cat, two...?|:cat|cats|cat|cates|cat's|We often add "s" when there is more than one.
+2|Which letter is a vowel?|-|E|B|T|M|The vowels are A, E, I, O and U.
+3|How do you spell this?|:butterfly|butterfly|buterfly|butterflie|buttrefly|It is two words joined together: butter and fly.
+3|How do you spell this?|:elephant|elephant|elefant|elephent|eliphant|"Ph" makes an "f" sound, like in phone.
+3|How do you spell this?|:rainbow|rainbow|ranebow|rainboe|reinbow|Rain and bow join to make rainbow.
+3|How do you spell this?|:umbrella|umbrella|umbrela|umbrellar|umbarella|Remember the double "l" in umbrella.
+3|More than one mouse: one mouse, two...?|:mouse|mice|mouses|mouse|mices|Some words change completely, like foot and feet.
+3|More than one tooth: one tooth, two...?|:tooth|teeth|tooths|toothes|teeths|Tooth and teeth. Foot and feet. Goose and geese.
+3|Which word means the same as "fast"?|:racing-car|quick|slow|heavy|loud|Words that mean the same are called synonyms.
+3|Which word means the same as "begin"?|-|start|finish|stop|wait|Start and begin mean the same thing.
+3|What is the opposite of "ancient"?|:classical-building|modern|old|huge|broken|Ancient means very, very old.
+3|What is the opposite of "brave"?|:lion|scared|strong|bold|clever|Bold means nearly the same as brave.
+3|I ___ to school yesterday.|:school|went|go|goes|going|"Went" is the past tense of "go".
+3|She ___ a book every night.|:open-book|reads|read to|reading|are read|We add "s" after he, she and it.
+3|Which word is an adjective?|-|beautiful|slowly|swim|teacher|Adjectives tell us more about a thing.
+3|Which mark goes at the end of a question?|:thinking-face|?|!|,|.|A question mark shows that you are asking something.
+3|They live in ___ house over there.|:house|their|there|they're|them|"Their" means it belongs to them.

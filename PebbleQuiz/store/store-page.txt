@@ -1,0 +1,25 @@
+TITLE
+Pebble's Quiz Garden
+
+SHORT DESCRIPTION
+Answer questions, grow flowers and win stickers with Pebble the snail. A calm quiz game for ages 4 to 9.
+
+FULL DESCRIPTION
+Every right answer grows a flower. Every try grows something.
+
+Pebble the snail crawls along the flower bed as your child answers ten short questions. Wrong answers are never punished. The game shows the right answer, shares a fun fact and moves on.
+
+- 8 topics: Animals, Colours & Shapes, Counting, Sums, Space & Sky, My Body, Food and Words
+- 7 languages: English, Bahasa Melayu, Bahasa Indonesia, 简体中文, ไทย, हिन्दी, தமிழ்
+- 3 levels for ages 4 to 5, 6 to 7 and 8 to 9
+- 270 written questions in each language (the Words topic always teaches English), plus number questions that change every time
+- 24 stickers to collect
+- Can read questions aloud, when Windows has a voice for that language
+- Hints, and a timer you can turn on or off
+- No adverts, no links, no purchases inside the game, no internet needed
+
+For Windows 10 and 11. Unzip and double-click to play. Nothing to install.
+
+ADD THIS ONLY AFTER GOOGLE TRANSLATE IS TURNED ON
+- 43 languages, with machine translation by Google Translate. Each language needs internet the first time it is used.
+Then change "no internet needed" above to "internet only needed to download a language".

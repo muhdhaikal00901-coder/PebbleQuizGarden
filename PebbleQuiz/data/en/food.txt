@@ -1,0 +1,45 @@
+1|Which one is a fruit?|-|:banana|:bread|:cheese-wedge|:egg|Bananas grow in big bunches.
+1|Which one is a carrot?|-|:carrot|:tomato|:broccoli|:cucumber|The part of the carrot that we eat grows under the ground.
+1|Which food comes from a hen?|:chicken|:egg|:bread|:red-apple|:cheese-wedge|Some hens lay an egg nearly every day.
+1|Which one is very cold?|-|:ice-cream|:pizza|:steaming-bowl|:hot-beverage|Ice cream melts when it gets warm.
+1|Which one is yellow and sour?|-|:lemon|:grapes|:strawberry|:watermelon|Lemons can make your face go all funny!
+1|What do rabbits love to nibble?|:rabbit|:leafy-green|:pizza|:doughnut|:cheese-wedge|Rabbits mostly eat grass and leaves.
+1|Which one is an apple?|-|:red-apple|:pineapple|:cherries|:grapes|Apples float in water.
+1|Which one is green like a little tree?|-|:broccoli|:carrot|:tomato|:banana|Broccoli is really a bunch of flower buds.
+1|Which one do we eat with a spoon?|-|:bowl-with-spoon|:sandwich|:red-apple|:cookie|A spoon is good for runny food.
+1|Which one is a pizza?|-|:pizza|:hamburger|:taco|:sandwich|Pizza comes from Italy.
+1|Which one is a drink?|-|:glass-of-milk|:bread|:carrot|:cheese-wedge|Milk is good for your bones and teeth.
+1|Which fruit has tiny seeds on the outside?|-|:strawberry|:red-apple|:watermelon|:cherries|One strawberry has about 200 seeds.
+1|Which one is green outside and red inside?|-|:watermelon|:banana|:carrot|:lemon|Watermelons are mostly water.
+1|Which one is a birthday treat?|-|:birthday-cake|:broccoli|:onion|:potato|People blow out the candles and make a wish.
+1|Which fruit has spiky leaves on top?|-|:pineapple|:red-apple|:grapes|:peach|A pineapple grows close to the ground, not on a tree.
+2|Where do apples grow?|:red-apple|On trees|Under the ground|In the sea|On vines|There are thousands of kinds of apple.
+2|Where do potatoes grow?|:potato|Under the ground|On trees|In the sea|On bushes|Chips are made from potatoes.
+2|What is bread made from?|:bread|Flour|Milk|Rice|Sugar|Flour is made by grinding up grains, like wheat.
+2|What is cheese made from?|:cheese-wedge|Milk|Eggs|Flour|Honey|Cheese can be made from the milk of cows, goats or sheep.
+2|What are chips (French fries) made from?|:french-fries|Potatoes|Carrots|Bread|Cheese|People all over the world love to eat chips.
+2|Which food do bees make?|:honeybee|Honey|Jam|Sugar|Butter|Bees visit many flowers to make one spoonful of honey.
+2|What do we call the first meal of the day?|:sunrise|Breakfast|Lunch|Dinner|Supper|The word means to "break the fast" after a long night.
+2|What are raisins made from?|:grapes|Dried grapes|Dried plums|Dried apples|Dried cherries|Grapes dry in the sun and become raisins.
+2|Which vegetable can make you cry when you cut it?|-|:onion|:carrot|:potato|:cucumber|Onions let out a gas that stings your eyes.
+2|Which one is a vegetable?|-|:carrot|:strawberry|:banana|:cherries|Eating many colours of fruit and vegetables is good for you.
+2|What is popcorn made from?|:popcorn|Corn|Rice|Potatoes|Bread|Water inside the corn turns to steam and makes it pop.
+2|What is chocolate made from?|:chocolate-bar|Cocoa beans|Coffee beans|Grapes|Brown bread|Cocoa beans grow inside big pods on trees.
+2|Which food is good for strong bones?|:bone|Milk and cheese|Sweets|Chips|Fizzy drinks|They have calcium in them, which helps bones to grow.
+2|Which grain is used to make sushi?|:sushi|Rice|Corn|Oats|Wheat|Sushi comes from Japan.
+2|What do we call someone who cooks in a restaurant?|:cook|A chef|A pilot|A dentist|A farmer|Many chefs wear a tall white hat.
+3|Which country does sushi come from?|:sushi|Japan|Italy|Mexico|France|Sushi rice is mixed with a little vinegar.
+3|Which country does pizza come from?|:pizza|Italy|India|Japan|Brazil|The city of Naples is famous for its pizza.
+3|Which country do tacos come from?|:taco|Mexico|China|Egypt|Spain|Tacos are made with a flat bread called a tortilla.
+3|Which vitamin are oranges famous for?|:tangerine|Vitamin C|Vitamin D|Vitamin K|Vitamin B12|Vitamin C helps cuts to heal.
+3|Which of these is really a fruit?|-|:tomato|:carrot|:potato|:onion|A fruit grows from a flower and has seeds inside.
+3|Which part of the carrot plant do we usually eat?|:carrot|The root|The leaf|The flower|The seed|Beetroot and radishes are roots too.
+3|What do plants use to make their own food?|:seedling|Sunlight, water and air|Soil only|Sugar and milk|Moonlight|This is called photosynthesis.
+3|Which food gives you the most protein?|-|:egg|:lemon|:cucumber|:lollipop|Protein helps your body to grow and mend itself.
+3|What makes bread dough rise?|:bread|Yeast|Salt|Water|Butter|Yeast is alive! It makes tiny bubbles of gas in the dough.
+3|What is tofu made from?|-|Soya beans|Potatoes|Rice|Eggs|Tofu has been eaten in China for about 2,000 years.
+3|Which spicy food has something called capsaicin in it?|-|:hot-pepper|:cucumber|:banana|:grapes|Birds cannot taste the heat in chillies.
+3|What does a vegetarian not eat?|:green-salad|Meat|Fruit|Bread|Rice|Many vegetarians still eat eggs and milk.
+3|What is a dried plum called?|-|Prune|Raisin|Date|Fig|Raisins are dried grapes, and prunes are dried plums.
+3|What do we call food that grows without man-made chemicals?|:leafy-green|Organic|Frozen|Instant|Canned|Organic farmers use natural ways to feed the soil.
+3|Why do we keep milk in the fridge?|:glass-of-milk|Cold slows down germs|It tastes sweeter|It gets thicker|It turns into cheese|Germs grow fast in warm food.

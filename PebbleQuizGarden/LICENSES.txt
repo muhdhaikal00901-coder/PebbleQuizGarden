@@ -1,0 +1,19 @@
+THINGS MADE BY OTHERS IN THIS GAME
+
+Pictures: Noto Emoji by Google. Apache License 2.0
+  https://www.apache.org/licenses/LICENSE-2.0
+Lettering: Fredoka, Mali, Baloo 2, Baloo Thambi 2, Baloo Bhaijaan 2, Noto Naskh Arabic, Amiri Quran, Noto Sans SC.
+  SIL Open Font License 1.1   https://openfontlicense.org
+  The fonts may be sold as part of the game, but not on their own.
+Quran text: The Noble Qur'an Encyclopedia, https://quranenc.com, through the package "quran-json" (CC BY).
+  Some marks are stored with other character codes so that they show correctly. The words are not changed.
+Voices, made with:
+  English, Chinese, Tamil: Kokoro. Apache License 2.0
+  Malay (voice 1), Indonesian, Hindi, Arabic: Supertonic 3. Open RAIL-M (has rules on harmful use)
+  Malay (voice 2): Kapas TTS. MIT License
+  The voice programs themselves are not included in the game.
+Recitation listener (voice/listener.json): trained on recitations given to the public domain (CC0)
+  by Copyright Free Sadaqah, https://github.com/Copyright-Free-Sadaqah, and on computer voices.
+Code libraries: Bootstrap, jQuery, jQuery Validation, Microsoft Entity Framework Core. MIT License
+  The licence files are in wwwroot/lib.
+PDF: QuestPDF, Community licence. Free for small companies only. Read https://www.questpdf.com/license

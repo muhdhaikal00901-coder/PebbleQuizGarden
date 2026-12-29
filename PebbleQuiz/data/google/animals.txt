@@ -1,0 +1,45 @@
+1|Which animal says "moo"?|-|:cow-face|:duck|:cat-face|:pig-face|Cows moo to talk to their friends.
+1|Which animal can fly?|-|:owl|:turtle|:pig|:rabbit|Owls have soft feathers, so they fly very quietly.
+1|Which animal lives in the sea?|-|:octopus|:lion|:horse|:chicken|An octopus has eight arms and three hearts!
+1|Which animal has a very long neck?|-|:giraffe|:hedgehog|:frog|:pig|Giraffes are the tallest animals on land.
+1|Which animal has a trunk?|-|:elephant|:tiger|:zebra|:monkey|Elephants use their trunks to drink, smell and pick things up.
+1|Which animal has black and white stripes?|-|:zebra|:giraffe|:camel|:elephant|Every zebra has its own pattern of stripes.
+1|Which animal says "quack"?|-|:duck|:dog-face|:frog|:horse|A baby duck is called a duckling.
+1|Which animal carries a shell on its back?|-|:turtle|:rabbit|:fox|:owl|A turtle's shell is part of its body. It can never take it off.
+1|Which animal hops and has long ears?|-|:rabbit|:snake|:elephant|:penguin|Rabbits hop high in the air when they are happy.
+1|Which animal says "woof"?|-|:dog-face|:cow-face|:chicken|:monkey-face|Dogs can smell much better than people can.
+1|Which animal makes honey?|-|:honeybee|:butterfly|:ant|:lady-beetle|Bees make honey from the sweet nectar in flowers.
+1|Which animal has no legs?|-|:snake|:dog-face|:frog|:cat-face|Snakes slide along on their tummies.
+1|Which animal lays eggs that we eat?|-|:chicken|:cow|:pig|:horse|A baby chicken is called a chick.
+1|Which animal loves to climb trees and swing?|-|:monkey|:cow|:penguin|:fish|Many monkeys use their tails to help them balance.
+1|Which animal is orange with black stripes?|-|:tiger|:lion|:elephant|:panda|Tigers love to swim, even though they are cats.
+2|What does a dog use most to find things?|:dog-face|Its nose|Its tail|Its claws|Its teeth|Dogs can smell much better than people.
+2|What helps a cat to feel its way in the dark?|:cat-face|Its whiskers|Its tail|Its claws|Its teeth|Whiskers tell a cat if a gap is wide enough.
+2|What does a caterpillar turn into?|:bug|A butterfly or moth|A bird|A spider|A frog|The change is called metamorphosis.
+2|How many legs does a spider have?|:spider|8|6|4|10|Spiders have 8 legs. Insects have 6.
+2|What does a panda eat most?|:panda|Bamboo|Fish|Honey|Carrots|Pandas can eat bamboo for more than 10 hours a day.
+2|Where do penguins live?|:penguin|Mostly in the south of the world|At the North Pole|Up in tall trees|Deep in caves|Wild polar bears and penguins never meet. They live at opposite ends of the world.
+2|What do we call a baby frog that swims?|:frog|Tadpole|Duckling|Lamb|Kid|Tadpoles grow legs and lose their tails.
+2|Which bird cannot fly?|-|:penguin|:owl|:duck|:eagle|Penguins cannot fly, but they are great swimmers.
+2|What does a cow give us to drink?|:cow|Milk|Juice|Tea|Honey|Cheese, butter and yoghurt can all be made from milk.
+2|What do cows eat most?|:cow|Grass|Meat|Fish|Eggs|Cows chew their food again and again.
+2|What is a camel's hump full of?|:camel|Fat|Water|Sand|Air|The fat in the hump gives a camel energy when there is no food.
+2|Which animal is awake at night?|-|:owl|:chicken|:butterfly|:rooster|Animals that wake up at night are called nocturnal.
+2|How many legs does an insect have?|:ant|6|8|4|2|Ants, bees and butterflies are all insects.
+2|What does a fish use to breathe?|:fish|Gills|Lungs|Its tail|Its fins|Gills take oxygen out of the water.
+2|What does a kangaroo keep in its pouch?|:kangaroo|Its baby|Its food|Its toys|Water|A baby kangaroo is called a joey.
+3|What is the biggest animal in the world?|:whale|Blue whale|African elephant|Great white shark|Giraffe|A blue whale can be longer than two buses.
+3|What is the fastest animal on land?|-|Cheetah|Lion|Horse|Kangaroo|A cheetah can run about as fast as a car on a big road.
+3|What do we call an animal that eats only plants?|:cow|Herbivore|Carnivore|Omnivore|Insect|Cows, rabbits and elephants are herbivores.
+3|What do we call an animal that eats only meat?|:lion|Carnivore|Herbivore|Omnivore|Mammal|Lions are carnivores with sharp teeth for eating meat.
+3|Which of these is a mammal?|-|:dolphin|:shark|:fish|:octopus|Dolphins breathe air and feed their babies milk.
+3|Which of these is a reptile?|-|:crocodile|:frog|:dolphin|:penguin|Reptiles have scaly skin. Most of them lay eggs.
+3|Which of these is an amphibian?|-|:frog|:snake|:turtle|:fish|Amphibians start life in water and can live on land when they grow up.
+3|Which lion has a big mane?|:lion|The male lion|The female lion|The baby lion|Every lion|Lions live in big family groups.
+3|What covers the body of a fish?|:tropical-fish|Scales|Feathers|Wool|Hair|Scales protect the fish like armour.
+3|How does a bat find its way in the dark?|:bat|It listens for echoes|It uses a torch|It follows the stars|It feels with its feet|A bat squeaks and listens to the sound bounce back.
+3|How many hearts does an octopus have?|:octopus|3|1|2|8|Octopuses also have blue blood!
+3|What do we call animals with a backbone?|:t-rex|Vertebrates|Invertebrates|Insects|Shellfish|You have a backbone, so you are a vertebrate too.
+3|Which animal can change colour?|-|Chameleon|Goldfish|Rabbit|Penguin|Chameleons change colour to show how they feel and to control their heat.
+3|What does "extinct" mean?|:sauropod|There are none left alive|It is very big|It sleeps all winter|It lives in the sea|Most dinosaurs died out about 66 million years ago.
+3|What do we call it when an animal sleeps all winter?|:hedgehog|Hibernation|Migration|Vacation|Pollination|Hedgehogs in cold countries hibernate until spring.

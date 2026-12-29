@@ -1,0 +1,37 @@
+HOW TO TURN ON GOOGLE TRANSLATE IN YOUR GAME
+============================================
+You do this once. It takes about 10 minutes. You need a free Google account.
+
+PART 1: MAKE THE TRANSLATOR
+1. Open https://sheets.google.com and make a new blank sheet. Name it "Pebble Translations".
+2. In the menu, click Extensions, then Apps Script.
+3. Delete everything in the box. Open Code.gs from this folder with Notepad, copy all of it, and paste it in.
+4. Click the Save icon.
+5. Go back to the sheet and reload the page. A new menu called "Pebble" appears.
+6. Click Pebble, then "Test Google Translate". Google asks for permission.
+   Google may warn that the app is not verified. That is because you made it yourself.
+   If you pasted the code from this folder, click Advanced, then "Go to ...", then Allow.
+   Click the menu item again if nothing happens. You should see a Malay sentence.
+
+PART 2: GET YOUR ADDRESS
+1. In the Apps Script page, click Deploy, then New deployment.
+2. Click the gear next to "Select type" and choose Web app.
+3. Set "Execute as" to Me. Set "Who has access" to Anyone. (NOT "Anyone with Google account".)
+4. Click Deploy, then copy the Web app URL. It starts with https://script.google.com and ends with /exec
+5. Paste the address in your web browser. It should say: Pebble translator is working.
+
+PART 3: PUT THE ADDRESS IN THE GAME
+1. Open google-translate.txt, which is next to PebbleQuizGarden.exe, with Notepad.
+2. Paste the address on the last line and save.
+3. Start the game and click the globe button. You now see 43 languages.
+4. Zip the whole folder again. That zip is what you sell. Keep google-translate.txt inside it.
+
+GOOD TO KNOW
+- The first player to pick a language waits while Google translates it. After that it is saved in your sheet
+  and is much faster for everyone. To save them the wait, use Pebble > "Translate a language now".
+- You can correct a bad translation: open the tab for that language and change column B.
+  Players get the change within about 14 days, or right away if they have not used that language yet.
+- Keep the sheet and the script. If you delete them, players cannot get new languages.
+- If you change Code.gs later: Deploy > Manage deployments > pencil icon > New version > Deploy.
+  That keeps the same address.
+- Without the address, or without internet, the game still works in its 7 built-in languages.

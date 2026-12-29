@@ -1,0 +1,23 @@
+@page
+@model PrivacyModel
+@{
+    Layout = null;
+    ViewData["Title"] = "Privacy Policy";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Pebble's Quiz Garden</title>
+    <link rel="icon" href="~/favicon.ico" />
+</head>
+<body style="font: 18px/1.6 sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; color: #3b2240">
+    <h1>@ViewData["Title"]</h1>
+    <p>The game does not ask for a name, an email address or an account.</p>
+    <p>Stars, stickers, settings and any recitation files that a parent adds are kept in the browser on this device. The game does not send them anywhere.</p>
+    <p>Only the person who manages the questions signs in. That uses one cookie, which is removed at logout.</p>
+    <p><a asp-page="/Index">Open the game</a></p>
+</body>
+</html>

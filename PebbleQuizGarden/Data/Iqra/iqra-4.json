@@ -1,0 +1,182 @@
+[
+  {
+    "howTo": {
+      "ms": "Baris dua ialah tanwin. Bunyinya an, in, un.",
+      "en": "Double marks are tanween. They say an, in, un.",
+      "id": "Baris dua disebut tanwin. Bunyinya an, in, un."
+    },
+    "cells": [
+      {
+        "arabic": "كِتَابًا",
+        "sound": "kitaaban"
+      },
+      {
+        "arabic": "كِتَابٍ",
+        "sound": "kitaabin"
+      },
+      {
+        "arabic": "كِتَابٌ",
+        "sound": "kitaabun"
+      },
+      {
+        "arabic": "قَلَمًا",
+        "sound": "qolaman"
+      },
+      {
+        "arabic": "قَلَمٍ",
+        "sound": "qolamin"
+      },
+      {
+        "arabic": "قَلَمٌ",
+        "sound": "qolamun"
+      },
+      {
+        "arabic": "بَابٌ",
+        "sound": "baabun"
+      },
+      {
+        "arabic": "وَلَدٌ",
+        "sound": "waladun"
+      },
+      {
+        "arabic": "قَمَرٌ",
+        "sound": "qomarun"
+      },
+      {
+        "arabic": "جَمَلٌ",
+        "sound": "jamalun"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Bulatan kecil ialah sukun. Huruf itu mati, tiada bunyi a, i atau u.",
+      "en": "The small circle is sukun. That letter has no a, i or u after it.",
+      "id": "Bulatan kecil disebut sukun. Huruf itu mati, tidak ada bunyi a, i atau u."
+    },
+    "cells": [
+      {
+        "arabic": "أَمْ",
+        "sound": "am"
+      },
+      {
+        "arabic": "أَنْ",
+        "sound": "an"
+      },
+      {
+        "arabic": "أَلْ",
+        "sound": "al"
+      },
+      {
+        "arabic": "أَسْ",
+        "sound": "as"
+      },
+      {
+        "arabic": "أَفْ",
+        "sound": "af"
+      },
+      {
+        "arabic": "أَكْ",
+        "sound": "ak"
+      },
+      {
+        "arabic": "شَمْسٌ",
+        "sound": "syamsun"
+      },
+      {
+        "arabic": "مَسْجِدٌ",
+        "sound": "masjidun"
+      },
+      {
+        "arabic": "مَكْتَبٌ",
+        "sound": "maktabun"
+      },
+      {
+        "arabic": "بَحْرٌ",
+        "sound": "bahrun"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Lima huruf ini dipantulkan apabila mati. Namanya qalqalah.",
+      "en": "These five letters bounce when they have a sukun. This is called qalqalah.",
+      "id": "Lima huruf ini dipantulkan ketika mati. Namanya qalqalah."
+    },
+    "cells": [
+      {
+        "arabic": "أَبْ",
+        "sound": "ab"
+      },
+      {
+        "arabic": "أَجْ",
+        "sound": "aj"
+      },
+      {
+        "arabic": "أَدْ",
+        "sound": "ad"
+      },
+      {
+        "arabic": "أَطْ",
+        "sound": "ath"
+      },
+      {
+        "arabic": "أَقْ",
+        "sound": "aq"
+      },
+      {
+        "arabic": "إِبْرَةٌ",
+        "sound": "ibrotun"
+      },
+      {
+        "arabic": "قِرْدٌ",
+        "sound": "qirdun"
+      },
+      {
+        "arabic": "مَدْرَسَةٌ",
+        "sound": "madrosatun"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Fathah diikuti ya mati berbunyi ai. Fathah diikuti wau mati berbunyi au.",
+      "en": "Fathah then ya with sukun says ai. Fathah then waw with sukun says au.",
+      "id": "Fathah diikuti ya mati berbunyi ai. Fathah diikuti wau mati berbunyi au."
+    },
+    "cells": [
+      {
+        "arabic": "بَيْتٌ",
+        "sound": "baitun"
+      },
+      {
+        "arabic": "لَيْلٌ",
+        "sound": "lailun"
+      },
+      {
+        "arabic": "عَيْنٌ",
+        "sound": "'ainun"
+      },
+      {
+        "arabic": "زَيْتٌ",
+        "sound": "zaitun"
+      },
+      {
+        "arabic": "يَوْمٌ",
+        "sound": "yaumun"
+      },
+      {
+        "arabic": "مَوْزٌ",
+        "sound": "mauzun"
+      },
+      {
+        "arabic": "لَوْنٌ",
+        "sound": "launun"
+      },
+      {
+        "arabic": "ثَوْبٌ",
+        "sound": "tsaubun"
+      }
+    ]
+  }
+]

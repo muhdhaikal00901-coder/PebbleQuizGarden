@@ -1,0 +1,46 @@
+# level|question|picture (or -)|right answer|wrong|wrong|wrong|fun fact
+1|Kita melihat dengan apa?|-|:eye|:ear|:nose|:foot|Kamu berkelip beribu-ribu kali setiap hari.
+1|Kita mendengar dengan apa?|-|:ear|:eye|:tongue|:hand-with-fingers-splayed|Telinga juga membantu kamu mengimbangkan badan.
+1|Kita menghidu dengan apa?|-|:nose|:ear|:foot|:eye|Hidung juga membantu kamu merasa makanan.
+1|Kita merasa makanan dengan apa?|-|:tongue|:ear|:eye|:foot|Lidah ada beribu-ribu tunas rasa.
+1|Apakah yang kita pakai di kaki?|-|:socks|:glasses|:top-hat|:gloves|Stoking memastikan kaki panas dan kering.
+1|Apakah yang kita guna untuk membersihkan gigi?|-|:toothbrush|:hammer|:fork-and-knife|:pencil|Beruslah gigi dua kali sehari selama dua minit.
+1|Apakah yang kita guna untuk mencuci tangan?|-|:soap|:pencil|:scissors|:key|Cuci tangan sekurang-kurangnya 20 saat.
+1|Di manakah kita tidur?|-|:bed|:bathtub|:chair|:toilet|Badan membesar dan menjadi kuat semasa tidur.
+1|Berapakah bilangan jari pada sebelah tangan?|:hand-with-fingers-splayed|5|3|4|10|Ibu jari dikira sebagai salah satu daripada lima.
+1|Berapakah bilangan mata kebanyakan orang?|:eyes|2|1|3|4|Dua mata membantu kita tahu jarak sesuatu benda.
+1|Kita menendang bola dengan apa?|-|:foot|:ear|:nose|:hand-with-fingers-splayed|Menendang bola ialah senaman yang baik.
+1|Kita menggigit makanan dengan apa?|-|:tooth|:ear|:foot|:eye|Kanak-kanak ada kira-kira 20 batang gigi susu.
+1|Apakah yang membantu kita melihat lebih jelas?|-|:glasses|:socks|:gloves|:crown|Cermin mata membantu mata melihat dengan terang.
+1|Wajah manakah yang gembira?|-|:grinning-face-with-big-eyes|:crying-face|:angry-face|:sleeping-face|Senyuman boleh membuat orang lain tersenyum juga.
+1|Wajah manakah yang sedih?|-|:crying-face|:grinning-face-with-big-eyes|:face-with-tears-of-joy|:sleeping-face|Tidak mengapa berasa sedih. Bercerita kepada seseorang boleh membantu.
+2|Apakah kerja jantung?|:anatomical-heart|Mengepam darah|Membantu melihat|Mencerna makanan|Menumbuhkan rambut|Jantung berdegup kira-kira 100,000 kali sehari.
+2|Kita bernafas dengan apa?|-|:lungs|:bone|:brain|:foot|Apabila menarik nafas, paru-paru mengembang seperti belon.
+2|Kita berfikir dengan apa?|-|:brain|:bone|:lungs|:tooth|Otak terus bekerja walaupun kamu tidur.
+2|Apakah yang menegakkan badan kita?|:bone|Rangka|Rambut|Kulit|Darah|Tanpa tulang, badan kita lembik seperti agar-agar.
+2|Berapakah bilangan deria yang biasa kita pelajari?|:ear|5|3|4|8|Lihat, dengar, hidu, rasa dan sentuh.
+2|Ke manakah makanan pergi selepas ditelan?|:cooked-rice|Perut|Paru-paru|Otak|Jantung|Perut mencampur dan melumatkan makanan.
+2|Bahagian tengah kaki yang boleh dibengkokkan ialah?|:leg|Lutut|Siku|Pergelangan tangan|Leher|Lutut berfungsi seperti engsel pintu.
+2|Bahagian tengah lengan yang boleh dibengkokkan ialah?|:flexed-biceps|Siku|Lutut|Buku lali|Pinggul|Kebanyakan orang tidak boleh menjilat siku sendiri!
+2|Apakah yang patut dibuat sebelum makan?|:soap|Cuci tangan|Tidur sekejap|Sikat rambut|Pakai topi|Mencuci tangan membuang kuman yang boleh menyebabkan sakit.
+2|Apakah yang menutupi seluruh bahagian luar badan?|-|Kulit|Tulang|Gigi|Otot|Kulit ialah organ terbesar badan kita.
+2|Apakah yang patut dibuat semasa bersin?|:sneezing-face|Tutup hidung dan mulut|Tutup telinga|Melompat-lompat|Tahan nafas|Bersinlah ke dalam tisu atau siku.
+2|Berapakah bilangan jari kaki kebanyakan orang?|:foot|10|5|8|12|Jari kaki membantu kamu berjalan dengan stabil.
+2|Apakah yang berlaku pada gigi susu?|:tooth|Gugur dan diganti gigi baharu|Menjadi tulang|Kekal selamanya|Mengecil|Kebanyakan kanak-kanak hilang gigi pertama pada umur kira-kira enam tahun.
+2|Apakah minuman terbaik apabila dahaga?|-|Air kosong|Air bergas|Kopi|Susu kocak|Lebih separuh daripada badan kita ialah air.
+2|Apakah yang melindungi kepala semasa menunggang basikal?|:bicycle|Topi keledar|Selendang|Mahkota|Reben|Sentiasa pasang tali topi keledar.
+3|Berapakah bilangan tulang orang dewasa?|:bone|206|50|100|1,000|Bayi ada lebih banyak tulang. Sebahagiannya bercantum apabila membesar.
+3|Apakah organ dalaman yang paling besar?|-|Hati|Jantung|Perut|Otak|Hati membantu membersihkan darah.
+3|Apakah yang membawa oksigen ke seluruh badan?|:drop-of-blood|Darah|Rambut|Tulang|Kulit|Sel darah merah mengambil oksigen di paru-paru.
+3|Di manakah tulang terkecil dalam badan?|-|Di dalam telinga|Di jari kaki|Di jari tangan|Di dalam hidung|Tulang ini lebih kecil daripada sebutir beras.
+3|Apakah kerja otot?|:flexed-biceps|Membantu bergerak|Membantu mendengar|Membuat darah|Mencerna makanan|Kamu guna banyak otot hanya untuk tersenyum.
+3|Apakah nama tulang yang melindungi otak?|:brain|Tengkorak|Tulang rusuk|Tulang belakang|Tulang pinggul|Tengkorak seperti topi keledar semula jadi.
+3|Tulang manakah yang melindungi jantung dan paru-paru?|:lungs|Tulang rusuk|Tulang jari|Tulang lutut|Tulang jari kaki|Kebanyakan orang ada 12 pasang tulang rusuk.
+3|Apakah nama bulatan hitam di mata?|:eye|Anak mata|Kanta|Iris|Bulu mata|Anak mata membesar dalam gelap supaya lebih banyak cahaya masuk.
+3|Apakah nama bahagian mata yang berwarna?|:eye|Iris|Anak mata|Kelopak mata|Air mata|Setiap orang ada corak iris yang tersendiri.
+3|Apakah kesan terlalu banyak gula pada gigi?|:candy|Gigi berlubang|Gigi memanjang|Gigi makin kuat|Gigi jadi biru|Gula memberi makanan kepada bakteria yang merosakkan gigi.
+3|Vitamin apakah yang dihasilkan kulit di bawah cahaya matahari?|:sun|Vitamin D|Vitamin A|Vitamin C|Vitamin K|Vitamin D membantu menguatkan tulang.
+3|Apakah yang dibuat oleh badan untuk menyejukkan diri?|:hot-face|Berpeluh|Menggigil|Bersin|Menguap|Apabila peluh kering, haba keluar dari kulit.
+3|Apakah yang membawa pesanan dari otak ke badan?|:brain|Saraf|Urat darah|Gigi|Kuku|Ada pesanan saraf yang lebih laju daripada kereta lumba.
+3|Apakah yang dihasilkan oleh buah pinggang?|-|Air kencing|Darah|Air mata|Air liur|Buah pinggang membuang sisa dan air berlebihan dari darah.
+3|Berapakah suhu badan yang normal?|:thermometer|Kira-kira 37 °C|Kira-kira 20 °C|Kira-kira 50 °C|Kira-kira 100 °C|Suhu yang lebih tinggi dipanggil demam.

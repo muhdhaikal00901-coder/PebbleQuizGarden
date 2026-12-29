@@ -1,0 +1,56 @@
+/* Sky, hills, plants and confetti */
+#world {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(#86d3e6, #e3f6dc 88%);
+    overflow: hidden;
+}
+#world .orb {
+    position: absolute;
+    right: 7vw;
+    top: 26px;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: #ffe27a;
+    box-shadow: 0 0 0 28px #fff3b855;
+}
+#world .cl {
+    position: absolute;
+    left: 0;
+    animation: drift 90s linear infinite;
+    width: 140px;
+}
+#hills {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: var(--soil);
+    width: 100%;
+    height: 38%;
+}
+#ground {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: var(--soil);
+    background: #5b3a4b;
+    border-top: 14px solid #7a5063;
+}
+#life {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 340px;
+    pointer-events: none;
+}
+#bits {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9;
+}

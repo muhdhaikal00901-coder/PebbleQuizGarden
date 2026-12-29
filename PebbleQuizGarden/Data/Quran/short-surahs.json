@@ -1,0 +1,465 @@
+[
+  {
+    "number": 1,
+    "arabicName": "الفاتحة",
+    "name": "Al-Fatihah",
+    "verses": [
+      "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+      "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ",
+      "ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+      "مَٰلِكِ يَوۡمِ ٱلدِّينِ",
+      "إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ",
+      "ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ",
+      "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ"
+    ],
+    "meaning": {
+      "ms": [
+        "Dengan nama Allah, Yang Maha Pemurah, Maha Penyayang.",
+        "Segala puji bagi Allah, Tuhan sekalian alam.",
+        "Yang Maha Pemurah, Maha Penyayang.",
+        "Yang memiliki hari pembalasan.",
+        "Hanya kepada-Mu kami menyembah, dan hanya kepada-Mu kami memohon pertolongan.",
+        "Tunjukkanlah kami jalan yang lurus.",
+        "Iaitu jalan orang yang Engkau beri nikmat, bukan jalan orang yang dimurkai, dan bukan jalan orang yang sesat."
+      ],
+      "en": [
+        "In the name of Allah, the Most Kind, the Most Merciful.",
+        "All praise is for Allah, Lord of all the worlds.",
+        "The Most Kind, the Most Merciful.",
+        "Master of the Day of Judgement.",
+        "You alone we worship, and You alone we ask for help.",
+        "Guide us to the straight path.",
+        "The path of those You have blessed, not of those who earned anger, and not of those who lost the way."
+      ],
+      "id": [
+        "Dengan nama Allah, Yang Maha Pengasih, Maha Penyayang.",
+        "Segala puji bagi Allah, Tuhan seluruh alam.",
+        "Yang Maha Pengasih, Maha Penyayang.",
+        "Pemilik hari pembalasan.",
+        "Hanya kepada-Mu kami menyembah, dan hanya kepada-Mu kami meminta tolong.",
+        "Tunjukkanlah kami jalan yang lurus.",
+        "Yaitu jalan orang yang Engkau beri nikmat, bukan jalan orang yang dimurkai, dan bukan jalan orang yang tersesat."
+      ]
+    }
+  },
+  {
+    "number": 103,
+    "arabicName": "العصر",
+    "name": "Al-'Asr",
+    "verses": [
+      "وَٱلۡعَصۡرِ",
+      "إِنَّ ٱلۡإِنسَٰنَ لَفِي خُسۡرٍ",
+      "إِلَّا ٱلَّذِينَ ءَامَنُواْ وَعَمِلُواْ ٱلصَّـٰلِحَٰتِ وَتَوَاصَوۡاْ بِٱلۡحَقِّ وَتَوَاصَوۡاْ بِٱلصَّبۡرِ"
+    ],
+    "meaning": {
+      "ms": [
+        "Demi masa.",
+        "Sesungguhnya manusia itu dalam kerugian.",
+        "Kecuali orang yang beriman dan beramal soleh, serta saling berpesan dengan kebenaran dan saling berpesan dengan kesabaran."
+      ],
+      "en": [
+        "By time.",
+        "Surely people are in loss.",
+        "Except those who believe and do good deeds, and remind each other of the truth, and remind each other to be patient."
+      ],
+      "id": [
+        "Demi waktu.",
+        "Sungguh, manusia itu dalam kerugian.",
+        "Kecuali orang yang beriman dan berbuat baik, serta saling mengingatkan tentang kebenaran dan saling mengingatkan untuk bersabar."
+      ]
+    }
+  },
+  {
+    "number": 104,
+    "arabicName": "الهمزة",
+    "name": "Al-Humazah",
+    "verses": [
+      "وَيۡلࣱ لِّكُلِّ هُمَزَةࣲ لُّمَزَةٍ",
+      "ٱلَّذِي جَمَعَ مَالࣰا وَعَدَّدَهُۥ",
+      "يَحۡسَبُ أَنَّ مَالَهُۥٓ أَخۡلَدَهُۥ",
+      "كَلَّاۖ لَيُنۢبَذَنَّ فِي ٱلۡحُطَمَةِ",
+      "وَمَآ أَدۡرَىٰكَ مَا ٱلۡحُطَمَةُ",
+      "نَارُ ٱللَّهِ ٱلۡمُوقَدَةُ",
+      "ٱلَّتِي تَطَّلِعُ عَلَى ٱلۡأَفۡـِٔدَةِ",
+      "إِنَّهَا عَلَيۡهِم مُّؤۡصَدَةࣱ",
+      "فِي عَمَدࣲ مُّمَدَّدَةِۭ"
+    ],
+    "meaning": {
+      "ms": [
+        "Celakalah setiap pengumpat dan pencela.",
+        "Yang mengumpulkan harta dan asyik menghitungnya.",
+        "Dia menyangka hartanya akan membuatnya hidup kekal.",
+        "Tidak sekali-kali! Dia pasti akan dicampakkan ke dalam Hutamah.",
+        "Dan tahukah kamu apa itu Hutamah?",
+        "Itulah api Allah yang dinyalakan.",
+        "Yang menjulang sampai ke hati.",
+        "Sesungguhnya api itu ditutup rapat atas mereka.",
+        "Mereka terikat pada tiang-tiang yang panjang."
+      ],
+      "en": [
+        "Woe to everyone who gossips and mocks others.",
+        "Who gathers wealth and keeps counting it.",
+        "He thinks his wealth will make him live forever.",
+        "No! He will surely be thrown into the Crusher.",
+        "And what will tell you what the Crusher is?",
+        "It is the fire of Allah, set alight.",
+        "Which rises up to the hearts.",
+        "It will be closed in upon them.",
+        "In tall columns."
+      ],
+      "id": [
+        "Celakalah setiap pengumpat dan pencela.",
+        "Yang mengumpulkan harta dan sibuk menghitungnya.",
+        "Dia mengira hartanya akan membuatnya hidup selamanya.",
+        "Sekali-kali tidak! Dia pasti akan dilemparkan ke dalam Hutamah.",
+        "Dan tahukah kamu apa itu Hutamah?",
+        "Itulah api Allah yang dinyalakan.",
+        "Yang naik sampai ke hati.",
+        "Sungguh, api itu ditutup rapat atas mereka.",
+        "Mereka diikat pada tiang-tiang yang panjang."
+      ]
+    }
+  },
+  {
+    "number": 105,
+    "arabicName": "الفيل",
+    "name": "Al-Fil",
+    "verses": [
+      "أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِأَصۡحَٰبِ ٱلۡفِيلِ",
+      "أَلَمۡ يَجۡعَلۡ كَيۡدَهُمۡ فِي تَضۡلِيلࣲ",
+      "وَأَرۡسَلَ عَلَيۡهِمۡ طَيۡرًا أَبَابِيلَ",
+      "تَرۡمِيهِم بِحِجَارَةࣲ مِّن سِجِّيلࣲ",
+      "فَجَعَلَهُمۡ كَعَصۡفࣲ مَّأۡكُولِۭ"
+    ],
+    "meaning": {
+      "ms": [
+        "Tidakkah engkau melihat bagaimana Tuhanmu bertindak terhadap tentera bergajah?",
+        "Bukankah Dia telah menjadikan rancangan jahat mereka sia-sia?",
+        "Dan Dia menghantar kepada mereka burung-burung yang datang berkawan-kawan.",
+        "Yang melontar mereka dengan batu daripada tanah yang keras.",
+        "Lalu Dia menjadikan mereka seperti daun yang dimakan ulat."
+      ],
+      "en": [
+        "Have you not seen how your Lord dealt with the people of the elephant?",
+        "Did He not make their plan fail?",
+        "And He sent birds against them, flock after flock.",
+        "Throwing stones of baked clay at them.",
+        "So He made them like chewed up leaves."
+      ],
+      "id": [
+        "Tidakkah engkau melihat bagaimana Tuhanmu bertindak terhadap pasukan gajah?",
+        "Bukankah Dia telah membuat rencana jahat mereka sia-sia?",
+        "Dan Dia mengirim kepada mereka burung-burung yang datang berbondong-bondong.",
+        "Yang melempari mereka dengan batu dari tanah yang keras.",
+        "Lalu Dia menjadikan mereka seperti daun yang dimakan ulat."
+      ]
+    }
+  },
+  {
+    "number": 106,
+    "arabicName": "قريش",
+    "name": "Quraysh",
+    "verses": [
+      "لِإِيلَٰفِ قُرَيۡشٍ",
+      "إِۦلَٰفِهِمۡ رِحۡلَةَ ٱلشِّتَآءِ وَٱلصَّيۡفِ",
+      "فَلۡيَعۡبُدُواْ رَبَّ هَٰذَا ٱلۡبَيۡتِ",
+      "ٱلَّذِيٓ أَطۡعَمَهُم مِّن جُوعࣲ وَءَامَنَهُم مِّنۡ خَوۡفِۭ"
+    ],
+    "meaning": {
+      "ms": [
+        "Kerana kebiasaan kaum Quraisy.",
+        "Iaitu kebiasaan mereka mengembara pada musim sejuk dan musim panas.",
+        "Maka hendaklah mereka menyembah Tuhan Rumah ini, iaitu Kaabah.",
+        "Yang memberi mereka makan ketika lapar, dan memberi mereka aman daripada ketakutan."
+      ],
+      "en": [
+        "For the safe custom of the Quraysh.",
+        "Their custom of travelling in winter and in summer.",
+        "So let them worship the Lord of this House, the Kaaba.",
+        "Who fed them when they were hungry, and kept them safe from fear."
+      ],
+      "id": [
+        "Karena kebiasaan orang Quraisy.",
+        "Yaitu kebiasaan mereka bepergian pada musim dingin dan musim panas.",
+        "Maka hendaklah mereka menyembah Tuhan Rumah ini, yaitu Kakbah.",
+        "Yang memberi mereka makan ketika lapar, dan memberi mereka rasa aman dari ketakutan."
+      ]
+    }
+  },
+  {
+    "number": 107,
+    "arabicName": "الماعون",
+    "name": "Al-Ma'un",
+    "verses": [
+      "أَرَءَيۡتَ ٱلَّذِي يُكَذِّبُ بِٱلدِّينِ",
+      "فَذَٰلِكَ ٱلَّذِي يَدُعُّ ٱلۡيَتِيمَ",
+      "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ",
+      "فَوَيۡلࣱ لِّلۡمُصَلِّينَ",
+      "ٱلَّذِينَ هُمۡ عَن صَلَاتِهِمۡ سَاهُونَ",
+      "ٱلَّذِينَ هُمۡ يُرَآءُونَ",
+      "وَيَمۡنَعُونَ ٱلۡمَاعُونَ"
+    ],
+    "meaning": {
+      "ms": [
+        "Tahukah engkau orang yang mendustakan hari pembalasan?",
+        "Dialah orang yang mengherdik anak yatim.",
+        "Dan tidak menggalakkan orang memberi makan kepada orang miskin.",
+        "Maka celakalah orang yang solat,",
+        "iaitu mereka yang lalai daripada solat mereka.",
+        "Mereka yang beribadat hanya untuk dilihat orang.",
+        "Dan enggan memberi bantuan, walaupun yang kecil."
+      ],
+      "en": [
+        "Have you seen the one who denies the Judgement?",
+        "He is the one who pushes the orphan away.",
+        "And does not encourage feeding the poor.",
+        "So woe to those who pray,",
+        "but are careless about their prayer.",
+        "Those who only want to be seen.",
+        "And refuse to give even small help."
+      ],
+      "id": [
+        "Tahukah engkau orang yang mendustakan hari pembalasan?",
+        "Dialah orang yang menghardik anak yatim.",
+        "Dan tidak mendorong orang memberi makan orang miskin.",
+        "Maka celakalah orang yang salat,",
+        "yaitu mereka yang lalai terhadap salatnya.",
+        "Mereka yang beribadah hanya supaya dilihat orang.",
+        "Dan enggan memberi bantuan, walaupun kecil."
+      ]
+    }
+  },
+  {
+    "number": 108,
+    "arabicName": "الكوثر",
+    "name": "Al-Kawthar",
+    "verses": [
+      "إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ",
+      "فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ",
+      "إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ"
+    ],
+    "meaning": {
+      "ms": [
+        "Sesungguhnya Kami telah memberimu Al-Kauthar, nikmat yang sangat banyak.",
+        "Maka dirikanlah solat kerana Tuhanmu, dan berkorbanlah.",
+        "Sesungguhnya orang yang membencimu, dialah yang terputus."
+      ],
+      "en": [
+        "Surely We have given you Al-Kawthar, a great amount of good.",
+        "So pray to your Lord, and offer sacrifice.",
+        "Surely the one who hates you is the one cut off."
+      ],
+      "id": [
+        "Sungguh, Kami telah memberimu Al-Kausar, nikmat yang sangat banyak.",
+        "Maka laksanakanlah salat karena Tuhanmu, dan berkurbanlah.",
+        "Sungguh, orang yang membencimu, dialah yang terputus."
+      ]
+    }
+  },
+  {
+    "number": 109,
+    "arabicName": "الكافرون",
+    "name": "Al-Kafirun",
+    "verses": [
+      "قُلۡ يَـٰٓأَيُّهَا ٱلۡكَٰفِرُونَ",
+      "لَآ أَعۡبُدُ مَا تَعۡبُدُونَ",
+      "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ",
+      "وَلَآ أَنَا۠ عَابِدࣱ مَّا عَبَدتُّمۡ",
+      "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ",
+      "لَكُمۡ دِينُكُمۡ وَلِيَ دِينِ"
+    ],
+    "meaning": {
+      "ms": [
+        "Katakanlah, wahai orang-orang kafir.",
+        "Aku tidak menyembah apa yang kamu sembah.",
+        "Dan kamu tidak menyembah apa yang aku sembah.",
+        "Dan aku tidak akan menyembah apa yang kamu sembah.",
+        "Dan kamu tidak akan menyembah apa yang aku sembah.",
+        "Bagimu agamamu, dan bagiku agamaku."
+      ],
+      "en": [
+        "Say, O you who do not believe.",
+        "I do not worship what you worship.",
+        "And you do not worship what I worship.",
+        "And I will not worship what you have worshipped.",
+        "And you will not worship what I worship.",
+        "You have your religion, and I have my religion."
+      ],
+      "id": [
+        "Katakanlah, wahai orang-orang kafir.",
+        "Aku tidak menyembah apa yang kamu sembah.",
+        "Dan kamu tidak menyembah apa yang aku sembah.",
+        "Dan aku tidak akan menyembah apa yang kamu sembah.",
+        "Dan kamu tidak akan menyembah apa yang aku sembah.",
+        "Untukmu agamamu, dan untukku agamaku."
+      ]
+    }
+  },
+  {
+    "number": 110,
+    "arabicName": "النصر",
+    "name": "An-Nasr",
+    "verses": [
+      "إِذَا جَآءَ نَصۡرُ ٱللَّهِ وَٱلۡفَتۡحُ",
+      "وَرَأَيۡتَ ٱلنَّاسَ يَدۡخُلُونَ فِي دِينِ ٱللَّهِ أَفۡوَاجࣰا",
+      "فَسَبِّحۡ بِحَمۡدِ رَبِّكَ وَٱسۡتَغۡفِرۡهُۚ إِنَّهُۥ كَانَ تَوَّابَۢا"
+    ],
+    "meaning": {
+      "ms": [
+        "Apabila datang pertolongan Allah dan kemenangan.",
+        "Dan engkau melihat manusia masuk ke dalam agama Allah beramai-ramai.",
+        "Maka bertasbihlah dengan memuji Tuhanmu, dan mohonlah ampun kepada-Nya. Sesungguhnya Dia Maha Penerima taubat."
+      ],
+      "en": [
+        "When the help of Allah comes, and the victory.",
+        "And you see people entering the religion of Allah in crowds.",
+        "Then praise your Lord and ask Him to forgive you. He always accepts those who turn back to Him."
+      ],
+      "id": [
+        "Apabila datang pertolongan Allah dan kemenangan.",
+        "Dan engkau melihat manusia masuk agama Allah berbondong-bondong.",
+        "Maka bertasbihlah dengan memuji Tuhanmu, dan mohonlah ampun kepada-Nya. Sungguh, Dia Maha Penerima tobat."
+      ]
+    }
+  },
+  {
+    "number": 111,
+    "arabicName": "المسد",
+    "name": "Al-Masad",
+    "verses": [
+      "تَبَّتۡ يَدَآ أَبِي لَهَبࣲ وَتَبَّ",
+      "مَآ أَغۡنَىٰ عَنۡهُ مَالُهُۥ وَمَا كَسَبَ",
+      "سَيَصۡلَىٰ نَارࣰا ذَاتَ لَهَبࣲ",
+      "وَٱمۡرَأَتُهُۥ حَمَّالَةَ ٱلۡحَطَبِ",
+      "فِي جِيدِهَا حَبۡلࣱ مِّن مَّسَدِۭ"
+    ],
+    "meaning": {
+      "ms": [
+        "Binasalah kedua-dua tangan Abu Lahab, dan binasalah dia.",
+        "Harta dan apa yang diusahakannya tidak berguna kepadanya.",
+        "Dia akan masuk ke dalam api yang menjulang.",
+        "Begitu juga isterinya, pembawa kayu api.",
+        "Di lehernya ada tali daripada sabut."
+      ],
+      "en": [
+        "May the hands of Abu Lahab be ruined, and ruined is he.",
+        "His wealth and all he earned did not help him.",
+        "He will enter a blazing fire.",
+        "And his wife too, the carrier of firewood.",
+        "Around her neck is a rope of palm fibre."
+      ],
+      "id": [
+        "Binasalah kedua tangan Abu Lahab, dan binasalah dia.",
+        "Harta dan apa yang dia usahakan tidak berguna baginya.",
+        "Dia akan masuk ke dalam api yang menyala-nyala.",
+        "Begitu juga istrinya, pembawa kayu bakar.",
+        "Di lehernya ada tali dari sabut."
+      ]
+    }
+  },
+  {
+    "number": 112,
+    "arabicName": "الإخلاص",
+    "name": "Al-Ikhlas",
+    "verses": [
+      "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
+      "ٱللَّهُ ٱلصَّمَدُ",
+      "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ",
+      "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ"
+    ],
+    "meaning": {
+      "ms": [
+        "Katakanlah, Dialah Allah, Yang Maha Esa.",
+        "Allah tempat bergantung segala sesuatu.",
+        "Dia tidak beranak dan tidak diperanakkan.",
+        "Dan tidak ada sesuatu pun yang setara dengan-Nya."
+      ],
+      "en": [
+        "Say, He is Allah, the One.",
+        "Allah, the One everyone depends on.",
+        "He has no child, and He was not born.",
+        "And there is nothing equal to Him."
+      ],
+      "id": [
+        "Katakanlah, Dialah Allah, Yang Maha Esa.",
+        "Allah tempat bergantung segala sesuatu.",
+        "Dia tidak beranak dan tidak diperanakkan.",
+        "Dan tidak ada sesuatu pun yang setara dengan-Nya."
+      ]
+    }
+  },
+  {
+    "number": 113,
+    "arabicName": "الفلق",
+    "name": "Al-Falaq",
+    "verses": [
+      "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ",
+      "مِن شَرِّ مَا خَلَقَ",
+      "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+      "وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ",
+      "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ"
+    ],
+    "meaning": {
+      "ms": [
+        "Katakanlah, aku berlindung kepada Tuhan yang menciptakan waktu subuh.",
+        "Daripada kejahatan makhluk yang Dia ciptakan.",
+        "Dan daripada kejahatan malam apabila gelap.",
+        "Dan daripada kejahatan ahli sihir yang meniup pada simpulan.",
+        "Dan daripada kejahatan orang yang dengki apabila dia dengki."
+      ],
+      "en": [
+        "Say, I seek safety with the Lord of the daybreak.",
+        "From the harm of what He has created.",
+        "And from the harm of the night when it grows dark.",
+        "And from the harm of those who blow on knots.",
+        "And from the harm of the jealous one when he is jealous."
+      ],
+      "id": [
+        "Katakanlah, aku berlindung kepada Tuhan yang menciptakan waktu subuh.",
+        "Dari kejahatan makhluk yang Dia ciptakan.",
+        "Dan dari kejahatan malam apabila gelap.",
+        "Dan dari kejahatan tukang sihir yang meniup pada buhul.",
+        "Dan dari kejahatan orang yang dengki apabila dia dengki."
+      ]
+    }
+  },
+  {
+    "number": 114,
+    "arabicName": "الناس",
+    "name": "An-Nas",
+    "verses": [
+      "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+      "مَلِكِ ٱلنَّاسِ",
+      "إِلَٰهِ ٱلنَّاسِ",
+      "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ",
+      "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ",
+      "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ"
+    ],
+    "meaning": {
+      "ms": [
+        "Katakanlah, aku berlindung kepada Tuhan manusia.",
+        "Raja manusia.",
+        "Tuhan yang disembah manusia.",
+        "Daripada kejahatan pembisik yang bersembunyi.",
+        "Yang membisikkan ke dalam hati manusia.",
+        "Daripada jin dan manusia."
+      ],
+      "en": [
+        "Say, I seek safety with the Lord of people.",
+        "The King of people.",
+        "The God of people.",
+        "From the harm of the whisperer who hides away.",
+        "Who whispers into the hearts of people.",
+        "From among jinn and people."
+      ],
+      "id": [
+        "Katakanlah, aku berlindung kepada Tuhan manusia.",
+        "Raja manusia.",
+        "Sembahan manusia.",
+        "Dari kejahatan pembisik yang bersembunyi.",
+        "Yang membisikkan ke dalam hati manusia.",
+        "Dari jin dan manusia."
+      ]
+    }
+  }
+]

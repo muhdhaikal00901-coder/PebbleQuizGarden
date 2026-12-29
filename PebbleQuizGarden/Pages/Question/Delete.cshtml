@@ -1,0 +1,51 @@
+@page
+@model PebbleQuizGarden.Pages.Question.DeleteModel
+@{
+    ViewData["Title"] = "Delete Question";
+}
+
+<div class="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-2xl mx-auto">
+        <!-- Header -->
+        <div class="mb-8">
+            <h1 class="text-3xl font-bold text-gray-900">Delete Question</h1>
+            <p class="mt-2 text-gray-600">@PebbleQuizGarden.Helpers.GameLists.Languages[Model.Question.Language], @PebbleQuizGarden.Helpers.GameLists.Topics[Model.Question.Topic], @PebbleQuizGarden.Helpers.GameLists.Levels[Model.Question.Level]</p>
+        </div>
+
+        <!-- Confirmation Card -->
+        <div class="bg-white shadow-md rounded-lg p-8">
+            <div class="mb-8 bg-red-50 border border-red-200 rounded-lg p-4 text-red-700">
+                @if (Model.CanDelete)
+                {
+                    <p>This action cannot be undone.</p>
+                }
+                else
+                {
+                    <p>This question cannot be deleted. A round needs @PebbleQuizGarden.Services.QuestionService.FewestInLevel questions in each level. Add another question first, or edit this one.</p>
+                }
+            </div>
+
+            <!-- Question Details -->
+            <div class="bg-gray-50 rounded-lg p-6 mb-8 space-y-2" dir="auto">
+                <p class="text-lg text-gray-900 font-semibold">@Model.Question.Text</p>
+                <p class="text-green-700">@Model.Question.Answer</p>
+                <p class="text-gray-600">@Model.Question.Wrong1, @Model.Question.Wrong2, @Model.Question.Wrong3</p>
+            </div>
+
+            @if (Model.CanDelete)
+            {
+            <form method="post">
+                <!-- Form Actions -->
+                <div class="flex items-center justify-between pt-6 border-t border-gray-200">
+                    <a asp-page="Index" asp-route-language="@Model.Question.Language" asp-route-topic="@Model.Question.Topic" class="px-4 py-2 text-gray-700 font-medium rounded-lg border border-gray-300 hover:bg-gray-50 transition-colors duration-200">Cancel</a>
+                    <button type="submit" class="px-6 py-2 bg-red-600 text-white font-medium rounded-lg hover:bg-red-700 transition-colors duration-200 shadow-sm">Delete Question</button>
+                </div>
+            </form>
+            }
+            else
+            {
+                <a asp-page="Index" asp-route-language="@Model.Question.Language" asp-route-topic="@Model.Question.Topic" class="text-blue-600 hover:underline">Back to the list</a>
+            }
+        </div>
+    </div>
+</div>

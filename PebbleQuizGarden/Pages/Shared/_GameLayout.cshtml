@@ -1,0 +1,54 @@
+@* Layout of the game. _Layout.cshtml is for the pages where you manage questions. *@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Pebble's Quiz Garden</title>
+    <meta name="description" content="A quiz game for children, with ABC, counting, Iqra and Al-Quran, in nine languages." />
+
+    <!-- The scripts load voices and Quran text from the first folder of the website -->
+    <base href="~/" />
+    <link rel="icon" href="~/favicon.ico" />
+
+    <!-- Styles: the order matters -->
+    <link rel="stylesheet" href="~/css/fonts.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/garden.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/home.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/quiz.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/little.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/iqra.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/quran.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/sticker.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/setting.css" asp-append-version="true" />
+</head>
+
+<body>
+    @RenderBody()
+
+    <!-- Scripts: the order matters, and site.js starts the game -->
+    <script src="~/js/core/align.js" asp-append-version="true"></script>
+    <script src="~/js/core/helpers.js" asp-append-version="true"></script>
+    <script src="~/js/core/lists.js" asp-append-version="true"></script>
+    <script src="~/js/core/state.js" asp-append-version="true"></script>
+    <script src="~/js/core/letters.js" asp-append-version="true"></script>
+    <script src="~/js/core/quran-text.js" asp-append-version="true"></script>
+    <script src="~/js/core/sound.js" asp-append-version="true"></script>
+    <script src="~/js/core/voice.js" asp-append-version="true"></script>
+    <script src="~/js/core/recitation.js" asp-append-version="true"></script>
+    <script src="~/js/core/pointer.js" asp-append-version="true"></script>
+    <script src="~/js/core/questions.js" asp-append-version="true"></script>
+    <script src="~/js/core/garden.js" asp-append-version="true"></script>
+    <script src="~/js/pages/home.js" asp-append-version="true"></script>
+    <script src="~/js/pages/quiz.js" asp-append-version="true"></script>
+    <script src="~/js/pages/little.js" asp-append-version="true"></script>
+    <script src="~/js/pages/quran.js" asp-append-version="true"></script>
+    <script src="~/js/pages/iqra.js" asp-append-version="true"></script>
+    <script src="~/js/pages/sticker.js" asp-append-version="true"></script>
+    <script src="~/js/pages/setting.js" asp-append-version="true"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

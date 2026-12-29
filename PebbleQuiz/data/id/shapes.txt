@@ -1,0 +1,46 @@
+# level|question|picture (or -)|right answer|wrong|wrong|wrong|fun fact
+1|Mana yang lingkaran?|-|:s-circle|:s-square|:s-triangle|:s-star|Lingkaran bentuknya seperti roda.
+1|Mana yang persegi?|-|:s-square|:s-circle|:s-triangle|:s-heart|Persegi punya empat sisi yang sama panjang.
+1|Mana yang segitiga?|-|:s-triangle|:s-square|:s-circle|:s-star|Segitiga punya tiga sisi dan tiga sudut.
+1|Mana yang bintang?|-|:s-star|:s-heart|:s-circle|:s-square|Kita menggambar bintang bersudut, tetapi bintang asli bulat.
+1|Mana yang hati?|-|:s-heart|:s-star|:s-triangle|:s-circle|Orang menggambar hati untuk berkata "Aku sayang kamu".
+1|Mana yang merah?|-|:c-red|:c-blue|:c-green|:c-yellow|Stroberi dan tomat berwarna merah.
+1|Mana yang biru?|-|:c-blue|:c-red|:c-yellow|:c-orange|Langit cerah di siang hari berwarna biru.
+1|Mana yang hijau?|-|:c-green|:c-purple|:c-red|:c-blue|Kebanyakan daun berwarna hijau.
+1|Mana yang kuning?|-|:c-yellow|:c-green|:c-blue|:c-pink|Pisang menjadi kuning saat matang.
+1|Mana yang ungu?|-|:c-purple|:c-yellow|:c-green|:c-orange|Ada anggur yang berwarna ungu.
+1|Apa warna pisang yang matang?|:banana|:c-yellow|:c-blue|:c-pink|:c-purple|Pisang berwarna hijau sebelum matang.
+1|Apa warna katak ini?|:frog|:c-green|:c-red|:c-purple|:c-orange|Warna hijau membantu katak bersembunyi di antara daun.
+1|Mana yang bulat seperti bola?|-|:soccer-ball|:books|:door|:envelope|Bentuk bulat bisa menggelinding ke segala arah.
+1|Apa warna wortel ini?|:carrot|:c-orange|:c-blue|:c-green|:c-pink|Ada juga wortel ungu, kuning, atau putih!
+1|Mana yang hitam?|-|:c-black|:c-white|:c-yellow|:c-pink|Langit malam terlihat hitam.
+2|Berapa jumlah sisi segitiga?|:s-triangle|3|4|5|2|Namanya sudah memberi tahu kita: segi "tiga".
+2|Berapa jumlah sudut persegi?|:s-square|4|3|5|6|Keempat sudutnya sama besar.
+2|Berapa jumlah sisi pentagon?|:s-pentagon|5|4|6|8|"Penta" berarti lima.
+2|Mana yang persegi panjang?|-|:s-rectangle|:s-oval|:s-triangle|:s-pentagon|Kebanyakan pintu berbentuk persegi panjang.
+2|Mana yang oval?|-|:s-oval|:s-square|:s-hexagon|:s-rectangle|Oval seperti lingkaran yang ditarik memanjang.
+2|Merah dicampur kuning menjadi warna apa?|-|:c-orange|:c-green|:c-purple|:c-blue|Cobalah dengan cat!
+2|Biru dicampur kuning menjadi warna apa?|-|:c-green|:c-orange|:c-purple|:c-pink|Makin banyak kuning, makin muda hijaunya.
+2|Merah dicampur biru menjadi warna apa?|-|:c-purple|:c-green|:c-orange|:c-yellow|Dahulu, ungu adalah warna raja dan ratu.
+2|Merah dicampur putih menjadi warna apa?|-|:c-pink|:c-purple|:c-orange|:c-green|Putih membuat semua warna menjadi lebih muda.
+2|Apa bentuk sepotong pizza?|:pizza|Segitiga|Bintang|Persegi|Hati|Jika semua potongan disatukan, jadilah lingkaran.
+2|Apa bentuk roda?|:bicycle|Lingkaran|Persegi|Segitiga|Bintang|Roda berbentuk lingkaran supaya berputar dengan lancar.
+2|Apa bentuk telur?|:egg|Oval|Persegi|Segitiga|Bintang|Karena bentuknya, telur menggelinding membentuk lingkaran kecil.
+2|Berapa jumlah sudut lingkaran?|:s-circle|0|1|2|4|Lingkaran adalah satu garis lengkung tanpa sudut.
+2|Hitam dicampur putih menjadi warna apa?|-|:c-grey|:c-brown|:c-pink|:c-blue|Makin banyak putih, makin muda abu-abunya.
+2|Berapa jumlah sisi persegi panjang?|:s-rectangle|4|3|5|6|Ada dua sisi panjang dan dua sisi pendek.
+3|Berapa jumlah sisi heksagon?|:s-hexagon|6|5|7|8|Kotak sarang lebah berbentuk heksagon.
+3|Berapa jumlah sisi oktagon?|:s-octagon|8|6|7|10|"Okto" berarti delapan.
+3|Mana yang heksagon?|-|:s-hexagon|:s-pentagon|:s-octagon|:s-square|Hitung sisinya. Heksagon punya enam sisi.
+3|Apa bentuk 3D bola sepak?|:soccer-ball|Bola|Kubus|Kerucut|Tabung|Bumi juga hampir berbentuk bola.
+3|Apa bentuk 3D dadu?|:game-die|Kubus|Bola|Kerucut|Limas|Kubus punya enam sisi persegi.
+3|Apa bentuk 3D kaleng makanan?|:canned-food|Tabung|Kubus|Kerucut|Bola|Tabung punya lingkaran di kedua ujungnya.
+3|Apa bentuk 3D wadah es krim ini?|:soft-ice-cream|Kerucut|Kubus|Bola|Tabung|Kerucut punya lingkaran di satu ujung dan titik lancip di ujung lain.
+3|Berapa jumlah sisi kubus?|:game-die|6|4|8|12|Dua sisi dadu yang berhadapan selalu berjumlah 7.
+3|Berapa jumlah warna pelangi?|:rainbow|7|5|6|10|Merah, jingga, kuning, hijau, biru, nila, dan ungu.
+3|Warna apa yang paling atas pada pelangi?|:rainbow|:c-red|:c-blue|:c-green|:c-purple|Merah selalu di bagian luar pelangi utama.
+3|Mana tiga warna primer cat?|:artist-palette|Merah, kuning, biru|Hijau, jingga, ungu|Hitam, putih, abu-abu|Merah muda, cokelat, emas|Campuran warna primer menghasilkan banyak warna lain.
+3|Bentuk mana yang punya satu sisi lengkung dan tanpa sudut?|-|:s-circle|:s-triangle|:s-rectangle|:s-pentagon|Garis yang mengelilingi lingkaran disebut keliling.
+3|Berapa jumlah garis simetri persegi?|:s-square|4|1|2|3|Lipat kertas persegi dengan empat cara untuk melihatnya.
+3|Apa nama jarak melintasi tengah lingkaran?|:s-circle|Diameter|Sudut|Tepi|Busur|Setengah dari diameter disebut jari-jari.
+3|Apa nama jumlah jarak di sekeliling suatu bentuk?|:s-rectangle|Keliling|Luas|Volume|Tinggi|Untuk mencari keliling, jumlahkan semua sisinya.

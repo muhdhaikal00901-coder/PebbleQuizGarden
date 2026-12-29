@@ -1,0 +1,46 @@
+# level|question|picture (or -)|right answer|wrong|wrong|wrong|fun fact
+1|Apakah yang bersinar di langit pada waktu siang?|-|:sun|:rocket|:umbrella|:light-bulb|Jangan pandang terus ke arah Matahari. Ia boleh mencederakan mata.
+1|Yang manakah boleh dilihat pada waktu malam?|-|:crescent-moon|:rainbow|:sunflower|:sun-with-face|Bulan kelihatan terang kerana memantulkan cahaya Matahari.
+1|Angkasawan menaiki apa?|-|:rocket|:bus|:sailboat|:bicycle|Roket perlu banyak kuasa untuk meninggalkan Bumi.
+1|Apakah yang kita guna semasa hujan?|-|:umbrella|:sunglasses|:telescope|:kite|Hujan ialah air yang turun dari awan.
+1|Apakah yang turun dari awan?|:cloud|Hujan|Pasir|Bintang|Daun|Awan terdiri daripada titisan air yang sangat kecil.
+1|Yang manakah mempunyai banyak warna di langit?|-|:rainbow|:cloud|:full-moon|:star|Pelangi muncul apabila ada cahaya matahari dan hujan serentak.
+1|Di manakah kita tinggal?|-|:globe-showing-asia-australia|:full-moon|:sun|:ringed-planet|Planet kita bernama Bumi.
+1|Yang manakah putih dan sangat sejuk?|-|:snowman|:fire|:sun|:volcano|Setiap orang salji bermula dengan sebiji bola salji.
+1|Apakah yang membantu kita melihat benda jauh di angkasa?|-|:telescope|:magnet|:scissors|:hammer|Teleskop menjadikan benda jauh kelihatan lebih besar.
+1|Matahari panas atau sejuk?|:sun|Sangat panas|Sangat sejuk|Sedikit sejuk|Suam sahaja|Matahari begitu panas sehingga ia bercahaya.
+1|Apakah yang berkelip di langit malam?|-|:star|:cloud|:umbrella|:balloon|Bintang sangat besar. Ia nampak kecil kerana jauh.
+1|Apakah bentuk Bulan penuh?|:full-moon|Bulat|Segi empat|Leper seperti kertas|Tajam|Bulan bulat seperti bola.
+1|Siapakah yang pergi ke angkasa?|-|:astronaut|:cook|:farmer|:firefighter|Angkasawan terapung di dalam kapal angkasa.
+1|Bilakah Matahari terbit?|:sunrise|Pada waktu pagi|Pada tengah malam|Pada waktu tidur|Selepas makan malam|Matahari terbit di sebelah timur.
+1|Apakah yang menolak layang-layang ke langit?|:kite|Angin|Bulan|Hujan|Bintang|Angin ialah udara yang bergerak.
+2|Di planet manakah kita tinggal?|:globe-showing-asia-australia|Bumi|Marikh|Zuhrah|Zuhal|Sebahagian besar Bumi diliputi air.
+2|Planet manakah yang dipanggil Planet Merah?|-|Marikh|Bumi|Neptun|Zuhal|Marikh berwarna merah kerana tanahnya berkarat.
+2|Planet manakah yang terkenal dengan gelang besarnya?|:ringed-planet|Zuhal|Marikh|Utarid|Bumi|Gelang Zuhal terdiri daripada ais dan batu.
+2|Apakah sebenarnya Matahari?|:sun|Bintang|Planet|Bulan|Awan|Matahari ialah bintang yang paling dekat dengan kita.
+2|Apakah yang mengelilingi Bumi?|:globe-showing-asia-australia|Bulan|Matahari|Marikh|Zuhal|Bulan mengambil masa kira-kira sebulan untuk mengelilingi Bumi.
+2|Berapakah bilangan planet dalam Sistem Suria?|:ringed-planet|8|5|7|12|Utarid, Zuhrah, Bumi, Marikh, Musytari, Zuhal, Uranus dan Neptun.
+2|Apakah yang dipakai oleh angkasawan di angkasa?|:astronaut|Baju angkasa|Baju hujan|Baju tidur|Baju renang|Baju angkasa membekalkan udara dan melindungi angkasawan.
+2|Apakah nama air yang beku?|:ice|Ais|Wap|Pasir|Kaca|Air membeku pada 0 darjah Celsius.
+2|Apakah yang menyebabkan siang dan malam?|:last-quarter-moon-face|Bumi berputar|Matahari dipadamkan|Bulan berputar|Awan bergerak|Bumi berputar sekali setiap hari.
+2|Apakah yang biasa kita dengar selepas kilat?|:cloud-with-lightning|Guruh|Muzik|Loceng|Burung|Cahaya lebih laju daripada bunyi, jadi kita nampak kilat dahulu.
+2|Apakah itu puting beliung?|:tornado|Angin berpusing yang laju|Ombak besar|Batu panas|Sejenis salji|Puting beliung kelihatan seperti corong yang berpusing.
+2|Apakah nama batu cair yang panas dari gunung berapi?|:volcano|Lava|Lumpur|Madu|Pasir|Lava menyejuk dan menjadi batu yang keras.
+2|Mengapakah benda jatuh apabila dilepaskan?|:red-apple|Graviti|Sihir|Angin|Cahaya|Graviti menarik semua benda ke tanah.
+2|Yang manakah paling panas?|-|:sun|:globe-showing-asia-australia|:full-moon|:snowman|Matahari memanaskan seluruh planet kita.
+2|Apakah nama kumpulan bintang yang membentuk gambar?|:milky-way|Buruj|Pelangi|Planet|Komet|Dahulu, pelaut guna buruj untuk mencari jalan.
+3|Apakah planet terbesar dalam Sistem Suria?|-|Musytari|Bumi|Marikh|Zuhal|Lebih 1,000 Bumi boleh muat di dalam Musytari.
+3|Planet manakah yang paling dekat dengan Matahari?|:sun|Utarid|Zuhrah|Bumi|Marikh|Utarid mengelilingi Matahari dalam 88 hari sahaja.
+3|Apakah planet yang paling panas?|-|Zuhrah|Utarid|Marikh|Musytari|Awan tebal memerangkap haba di Zuhrah.
+3|Berapa lamakah Bumi mengelilingi Matahari?|:globe-showing-asia-australia|Satu tahun|Satu hari|Satu bulan|Satu minggu|Setiap hari jadi bermakna kamu telah mengelilingi Matahari sekali lagi.
+3|Apakah nama galaksi kita?|:milky-way|Bima Sakti|Bintang Besar|Andromeda|Sistem Suria|Bima Sakti ada lebih 100 bilion bintang.
+3|Siapakah orang pertama berjalan di Bulan?|:astronaut|Neil Armstrong|Yuri Gagarin|Albert Einstein|Isaac Newton|Dia memijak Bulan pada Julai 1969.
+3|Siapakah orang pertama ke angkasa lepas?|:rocket|Yuri Gagarin|Neil Armstrong|Marie Curie|Galileo Galilei|Dia terbang mengelilingi Bumi pada tahun 1961.
+3|Komet terdiri daripada apa?|:comet|Ais, debu dan batu|Api dan kayu|Logam sahaja|Awan dan hujan|Berhampiran Matahari, komet menjadi panas dan berekor cerah.
+3|Apakah nama ahli sains yang mengkaji bintang?|:telescope|Ahli astronomi|Doktor gigi|Ahli botani|Tukang masak|Mereka guna teleskop gergasi di puncak gunung.
+3|Mengapakah kita tidak boleh mendengar bunyi di angkasa?|-|Tiada udara|Terlalu gelap|Terlalu sejuk|Bintang terlalu bising|Bunyi perlu udara atau air untuk bergerak.
+3|Apakah namanya apabila Bulan melindungi Matahari?|:new-moon-face|Gerhana matahari|Matahari terbenam|Bulan penuh|Pelangi|Pakai cermin mata gerhana khas untuk melihatnya.
+3|Apakah nama proses air bertukar menjadi gas?|:cloud|Penyejatan|Pembekuan|Peleburan|Hujan|Lopak air hilang kerana airnya tersejat.
+3|Gas apakah yang kita sedut untuk hidup?|:lungs|Oksigen|Helium|Karbon dioksida|Hidrogen|Tumbuhan dan hidupan laut kecil menghasilkan oksigen.
+3|Planet manakah yang berputar secara mengiring?|-|Uranus|Bumi|Marikh|Zuhrah|Saintis percaya sesuatu yang besar pernah melanggar Uranus.
+3|Berapa lamakah cahaya Matahari sampai ke Bumi?|:sun|8 minit|1 saat|1 hari|1 tahun|Cahaya ialah benda paling laju yang kita tahu.

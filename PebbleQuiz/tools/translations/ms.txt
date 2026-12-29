@@ -1,0 +1,345 @@
+[animals]
+Haiwan manakah yang berbunyi "moo"?|Lembu melenguh untuk bercakap dengan kawan-kawannya.
+Haiwan manakah yang boleh terbang?|Bulu burung hantu sangat lembut, jadi ia terbang dengan senyap.
+Haiwan manakah yang hidup di laut?|Sotong kurita ada lapan lengan dan tiga jantung!
+Haiwan manakah yang berleher sangat panjang?|Zirafah ialah haiwan darat yang paling tinggi.
+Haiwan manakah yang ada belalai?|Gajah guna belalai untuk minum, menghidu dan mengambil barang.
+Haiwan manakah yang berbelang hitam putih?|Setiap kuda belang ada corak belang yang tersendiri.
+Haiwan manakah yang berbunyi "kuek"?|Itik suka berenang di kolam.
+Haiwan manakah yang membawa cangkerang di belakangnya?|Cangkerang ialah sebahagian daripada badan kura-kura. Ia tidak boleh ditanggalkan.
+Haiwan manakah yang melompat dan bertelinga panjang?|Arnab melompat tinggi apabila gembira.
+Haiwan manakah yang menyalak?|Anjing boleh menghidu jauh lebih baik daripada manusia.
+Haiwan manakah yang membuat madu?|Lebah membuat madu daripada nektar bunga yang manis.
+Haiwan manakah yang tiada kaki?|Ular menjalar menggunakan perutnya.
+Haiwan manakah yang bertelur untuk kita makan?|Bayi ayam dipanggil anak ayam.
+Haiwan manakah yang suka memanjat dan berayun di pokok?|Banyak monyet guna ekor untuk mengimbangkan badan.
+Haiwan manakah yang berwarna jingga dan berbelang hitam?|Harimau suka berenang, walaupun ia keluarga kucing.
+Apakah yang paling banyak membantu anjing mencari barang?|Hidungnya|Ekornya|Kukunya|Giginya|Deria bau anjing jauh lebih tajam daripada kita.
+Apakah yang membantu kucing meraba jalan dalam gelap?|Misainya|Ekornya|Kukunya|Giginya|Misai memberitahu kucing sama ada sesuatu ruang cukup lebar.
+Ulat beluncas akan bertukar menjadi apa?|Rama-rama|Burung|Labah-labah|Katak|Perubahan ini dipanggil metamorfosis.
+Berapakah bilangan kaki labah-labah?|Labah-labah ada 8 kaki. Serangga ada 6 kaki.
+Apakah yang paling banyak dimakan oleh panda?|Buluh|Ikan|Madu|Lobak merah|Panda boleh makan buluh lebih daripada 10 jam sehari.
+Di manakah penguin tinggal?|Kebanyakannya di selatan dunia|Di Kutub Utara|Di atas pokok tinggi|Jauh di dalam gua|Beruang kutub dan penguin liar tidak pernah berjumpa kerana tinggal di hujung dunia yang berlainan.
+Apakah nama anak katak yang masih berenang?|Berudu|Anak itik|Anak ayam|Ulat|Berudu akan tumbuh kaki dan hilang ekornya.
+Burung manakah yang tidak boleh terbang?|Penguin tidak boleh terbang, tetapi pandai berenang.
+Apakah minuman yang kita dapat daripada lembu?|Susu|Jus|Teh|Madu|Keju, mentega dan yogurt boleh dibuat daripada susu.
+Apakah yang paling banyak dimakan oleh lembu?|Rumput|Daging|Ikan|Telur|Lembu mengunyah makanannya berulang kali.
+Apakah isi bonggol unta?|Lemak|Air|Pasir|Udara|Lemak itu memberi unta tenaga apabila tiada makanan.
+Haiwan manakah yang berjaga pada waktu malam?|Haiwan yang aktif pada waktu malam dipanggil haiwan nokturnal.
+Berapakah bilangan kaki serangga?|Semut, lebah dan rama-rama ialah serangga.
+Ikan bernafas menggunakan apa?|Insang|Paru-paru|Ekor|Sirip|Insang mengambil oksigen daripada air.
+Apakah yang ada di dalam kantung kanggaru?|Anaknya|Makanannya|Mainannya|Air|Anak kanggaru sangat kecil semasa dilahirkan.
+Apakah haiwan terbesar di dunia?|Paus biru|Gajah Afrika|Jerung putih|Zirafah|Paus biru boleh lebih panjang daripada dua buah bas.
+Apakah haiwan darat yang paling laju?|Cheetah|Singa|Kuda|Kanggaru|Cheetah boleh berlari hampir selaju kereta di lebuh raya.
+Apakah nama haiwan yang makan tumbuhan sahaja?|Herbivor|Karnivor|Omnivor|Serangga|Lembu, arnab dan gajah ialah herbivor.
+Apakah nama haiwan yang makan daging sahaja?|Karnivor|Herbivor|Omnivor|Mamalia|Singa ialah karnivor yang bergigi tajam.
+Yang manakah mamalia?|Ikan lumba-lumba bernafas dengan udara dan menyusukan anaknya.
+Yang manakah reptilia?|Reptilia berkulit sisik. Kebanyakannya bertelur.
+Yang manakah amfibia?|Amfibia bermula hidup di air dan boleh hidup di darat apabila dewasa.
+Singa manakah yang ada surai besar?|Singa jantan|Singa betina|Anak singa|Semua singa|Singa hidup dalam kumpulan keluarga yang besar.
+Apakah yang menutupi badan ikan?|Sisik|Bulu pelepah|Bulu biri-biri|Rambut|Sisik melindungi ikan seperti baju besi.
+Bagaimanakah kelawar mencari jalan dalam gelap?|Mendengar gema|Guna lampu suluh|Mengikut bintang|Meraba dengan kaki|Kelawar berbunyi dan mendengar bunyi itu melantun kembali.
+Berapakah bilangan jantung sotong kurita?|Darah sotong kurita juga berwarna biru!
+Apakah nama haiwan yang ada tulang belakang?|Vertebrata|Invertebrata|Serangga|Kerang|Kamu ada tulang belakang, jadi kamu juga vertebrata.
+Haiwan manakah yang boleh bertukar warna?|Sesumpah|Ikan emas|Arnab|Penguin|Sesumpah bertukar warna untuk menunjukkan perasaan dan mengawal suhu badan.
+Apakah maksud "pupus"?|Tiada lagi yang hidup|Sangat besar|Tidur sepanjang musim sejuk|Hidup di laut|Kebanyakan dinosaur pupus kira-kira 66 juta tahun dahulu.
+Apakah nama tidur panjang haiwan pada musim sejuk?|Hibernasi|Migrasi|Percutian|Pendebungaan|Landak kecil di negara sejuk berhibernasi hingga musim bunga.
+[shapes]
+Yang manakah bulatan?|Bulatan berbentuk seperti roda.
+Yang manakah segi empat sama?|Segi empat sama ada empat sisi yang sama panjang.
+Yang manakah segi tiga?|Segi tiga ada tiga sisi dan tiga bucu.
+Yang manakah bintang?|Kita melukis bintang berbucu, tetapi bintang sebenar bulat.
+Yang manakah hati?|Orang melukis hati untuk berkata "Saya sayang kamu".
+Yang manakah merah?|Strawberi dan tomato berwarna merah.
+Yang manakah biru?|Langit yang cerah pada waktu siang berwarna biru.
+Yang manakah hijau?|Kebanyakan daun berwarna hijau.
+Yang manakah kuning?|Pisang menjadi kuning apabila masak.
+Yang manakah ungu?|Ada anggur yang berwarna ungu.
+Apakah warna pisang yang masak?|Pisang berwarna hijau sebelum masak.
+Apakah warna katak ini?|Warna hijau membantu katak bersembunyi di celah daun.
+Yang manakah bulat seperti bola?|Bentuk bulat boleh bergolek ke semua arah.
+Apakah warna lobak merah ini?|Ada juga lobak yang ungu, kuning atau putih!
+Yang manakah hitam?|Langit malam kelihatan hitam.
+Berapakah bilangan sisi segi tiga?|Namanya sendiri memberitahu kita: segi "tiga".
+Berapakah bilangan bucu segi empat sama?|Keempat-empat bucunya sama besar.
+Berapakah bilangan sisi pentagon?|"Penta" bermaksud lima.
+Yang manakah segi empat tepat?|Kebanyakan pintu berbentuk segi empat tepat.
+Yang manakah bujur?|Bujur kelihatan seperti bulatan yang diregangkan.
+Merah campur kuning menjadi warna apa?|Cubalah dengan cat!
+Biru campur kuning menjadi warna apa?|Lebih banyak kuning, lebih cerah hijaunya.
+Merah campur biru menjadi warna apa?|Dahulu, ungu ialah warna raja dan permaisuri.
+Merah campur putih menjadi warna apa?|Putih menjadikan semua warna lebih cerah.
+Apakah bentuk sepotong piza?|Segi tiga|Bintang|Segi empat sama|Hati|Jika semua potongan dicantumkan, jadilah bulatan.
+Apakah bentuk roda?|Bulatan|Segi empat sama|Segi tiga|Bintang|Roda bulat supaya boleh berpusing dengan lancar.
+Apakah bentuk telur?|Bujur|Segi empat sama|Segi tiga|Bintang|Kerana bentuknya, telur bergolek dalam bulatan kecil.
+Berapakah bilangan bucu bulatan?|Bulatan ialah satu garis lengkung tanpa bucu.
+Hitam campur putih menjadi warna apa?|Lebih banyak putih, lebih cerah kelabunya.
+Berapakah bilangan sisi segi empat tepat?|Ada dua sisi panjang dan dua sisi pendek.
+Berapakah bilangan sisi heksagon?|Petak sarang lebah berbentuk heksagon.
+Berapakah bilangan sisi oktagon?|"Okto" bermaksud lapan.
+Yang manakah heksagon?|Kira sisinya. Heksagon ada enam sisi.
+Apakah bentuk 3D bola sepak?|Sfera|Kubus|Kon|Silinder|Bumi juga hampir berbentuk sfera.
+Apakah bentuk 3D dadu?|Kubus|Sfera|Kon|Piramid|Kubus ada enam muka segi empat sama.
+Apakah bentuk 3D tin makanan?|Silinder|Kubus|Kon|Sfera|Silinder ada bulatan di kedua-dua hujung.
+Apakah bentuk 3D bekas aiskrim ini?|Kon|Kubus|Sfera|Silinder|Kon ada bulatan di satu hujung dan mata tajam di hujung lain.
+Berapakah bilangan muka kubus?|Muka dadu yang bertentangan sentiasa berjumlah 7.
+Berapakah bilangan warna pelangi?|Merah, jingga, kuning, hijau, biru, indigo dan ungu.
+Apakah warna paling atas pada pelangi?|Merah sentiasa di bahagian luar pelangi utama.
+Yang manakah tiga warna asas cat?|Merah, kuning, biru|Hijau, jingga, ungu|Hitam, putih, kelabu|Merah jambu, coklat, emas|Campuran warna asas menghasilkan banyak warna lain.
+Bentuk manakah yang ada satu sisi melengkung dan tiada bucu?|Garis di sekeliling bulatan dipanggil lilitan.
+Berapakah bilangan garis simetri segi empat sama?|Lipat kertas segi empat sama dengan empat cara untuk melihatnya.
+Apakah nama jarak merentasi tengah bulatan?|Diameter|Bucu|Tepi|Sudut|Separuh daripada diameter dipanggil jejari.
+Apakah nama jumlah jarak di sekeliling sesuatu bentuk?|Perimeter|Luas|Isi padu|Tinggi|Untuk mencari perimeter, tambahkan semua sisi.
+[space]
+Apakah yang bersinar di langit pada waktu siang?|Jangan pandang terus ke arah Matahari. Ia boleh mencederakan mata.
+Yang manakah boleh dilihat pada waktu malam?|Bulan kelihatan terang kerana memantulkan cahaya Matahari.
+Angkasawan menaiki apa?|Roket perlu banyak kuasa untuk meninggalkan Bumi.
+Apakah yang kita guna semasa hujan?|Hujan ialah air yang turun dari awan.
+Apakah yang turun dari awan?|Hujan|Pasir|Bintang|Daun|Awan terdiri daripada titisan air yang sangat kecil.
+Yang manakah mempunyai banyak warna di langit?|Pelangi muncul apabila ada cahaya matahari dan hujan serentak.
+Di manakah kita tinggal?|Planet kita bernama Bumi.
+Yang manakah putih dan sangat sejuk?|Setiap orang salji bermula dengan sebiji bola salji.
+Apakah yang membantu kita melihat benda jauh di angkasa?|Teleskop menjadikan benda jauh kelihatan lebih besar.
+Matahari panas atau sejuk?|Sangat panas|Sangat sejuk|Sedikit sejuk|Suam sahaja|Matahari begitu panas sehingga ia bercahaya.
+Apakah yang berkelip di langit malam?|Bintang sangat besar. Ia nampak kecil kerana jauh.
+Apakah bentuk Bulan penuh?|Bulat|Segi empat|Leper seperti kertas|Tajam|Bulan bulat seperti bola.
+Siapakah yang pergi ke angkasa?|Angkasawan terapung di dalam kapal angkasa.
+Bilakah Matahari terbit?|Pada waktu pagi|Pada tengah malam|Pada waktu tidur|Selepas makan malam|Matahari terbit di sebelah timur.
+Apakah yang menolak layang-layang ke langit?|Angin|Bulan|Hujan|Bintang|Angin ialah udara yang bergerak.
+Di planet manakah kita tinggal?|Bumi|Marikh|Zuhrah|Zuhal|Sebahagian besar Bumi diliputi air.
+Planet manakah yang dipanggil Planet Merah?|Marikh|Bumi|Neptun|Zuhal|Marikh berwarna merah kerana tanahnya berkarat.
+Planet manakah yang terkenal dengan gelang besarnya?|Zuhal|Marikh|Utarid|Bumi|Gelang Zuhal terdiri daripada ais dan batu.
+Apakah sebenarnya Matahari?|Bintang|Planet|Bulan|Awan|Matahari ialah bintang yang paling dekat dengan kita.
+Apakah yang mengelilingi Bumi?|Bulan|Matahari|Marikh|Zuhal|Bulan mengambil masa kira-kira sebulan untuk mengelilingi Bumi.
+Berapakah bilangan planet dalam Sistem Suria?|Utarid, Zuhrah, Bumi, Marikh, Musytari, Zuhal, Uranus dan Neptun.
+Apakah yang dipakai oleh angkasawan di angkasa?|Baju angkasa|Baju hujan|Baju tidur|Baju renang|Baju angkasa membekalkan udara dan melindungi angkasawan.
+Apakah nama air yang beku?|Ais|Wap|Pasir|Kaca|Air membeku pada 0 darjah Celsius.
+Apakah yang menyebabkan siang dan malam?|Bumi berputar|Matahari dipadamkan|Bulan berputar|Awan bergerak|Bumi berputar sekali setiap hari.
+Apakah yang biasa kita dengar selepas kilat?|Guruh|Muzik|Loceng|Burung|Cahaya lebih laju daripada bunyi, jadi kita nampak kilat dahulu.
+Apakah itu puting beliung?|Angin berpusing yang laju|Ombak besar|Batu panas|Sejenis salji|Puting beliung kelihatan seperti corong yang berpusing.
+Apakah nama batu cair yang panas dari gunung berapi?|Lava|Lumpur|Madu|Pasir|Lava menyejuk dan menjadi batu yang keras.
+Mengapakah benda jatuh apabila dilepaskan?|Graviti|Sihir|Angin|Cahaya|Graviti menarik semua benda ke tanah.
+Yang manakah paling panas?|Matahari memanaskan seluruh planet kita.
+Apakah nama kumpulan bintang yang membentuk gambar?|Buruj|Pelangi|Planet|Komet|Dahulu, pelaut guna buruj untuk mencari jalan.
+Apakah planet terbesar dalam Sistem Suria?|Musytari|Bumi|Marikh|Zuhal|Lebih 1,000 Bumi boleh muat di dalam Musytari.
+Planet manakah yang paling dekat dengan Matahari?|Utarid|Zuhrah|Bumi|Marikh|Utarid mengelilingi Matahari dalam 88 hari sahaja.
+Apakah planet yang paling panas?|Zuhrah|Utarid|Marikh|Musytari|Awan tebal memerangkap haba di Zuhrah.
+Berapa lamakah Bumi mengelilingi Matahari?|Satu tahun|Satu hari|Satu bulan|Satu minggu|Setiap hari jadi bermakna kamu telah mengelilingi Matahari sekali lagi.
+Apakah nama galaksi kita?|Bima Sakti|Bintang Besar|Andromeda|Sistem Suria|Bima Sakti ada lebih 100 bilion bintang.
+Siapakah orang pertama berjalan di Bulan?|Neil Armstrong|Yuri Gagarin|Albert Einstein|Isaac Newton|Dia memijak Bulan pada Julai 1969.
+Siapakah orang pertama ke angkasa lepas?|Yuri Gagarin|Neil Armstrong|Marie Curie|Galileo Galilei|Dia terbang mengelilingi Bumi pada tahun 1961.
+Komet terdiri daripada apa?|Ais, debu dan batu|Api dan kayu|Logam sahaja|Awan dan hujan|Berhampiran Matahari, komet menjadi panas dan berekor cerah.
+Apakah nama ahli sains yang mengkaji bintang?|Ahli astronomi|Doktor gigi|Ahli botani|Tukang masak|Mereka guna teleskop gergasi di puncak gunung.
+Mengapakah kita tidak boleh mendengar bunyi di angkasa?|Tiada udara|Terlalu gelap|Terlalu sejuk|Bintang terlalu bising|Bunyi perlu udara atau air untuk bergerak.
+Apakah namanya apabila Bulan melindungi Matahari?|Gerhana matahari|Matahari terbenam|Bulan penuh|Pelangi|Pakai cermin mata gerhana khas untuk melihatnya.
+Apakah nama proses air bertukar menjadi gas?|Penyejatan|Pembekuan|Peleburan|Hujan|Lopak air hilang kerana airnya tersejat.
+Gas apakah yang kita sedut untuk hidup?|Oksigen|Helium|Karbon dioksida|Hidrogen|Tumbuhan dan hidupan laut kecil menghasilkan oksigen.
+Planet manakah yang berputar secara mengiring?|Uranus|Bumi|Marikh|Zuhrah|Saintis percaya sesuatu yang besar pernah melanggar Uranus.
+Berapa lamakah cahaya Matahari sampai ke Bumi?|8 minit|1 saat|1 hari|1 tahun|Cahaya ialah benda paling laju yang kita tahu.
+[body]
+Kita melihat dengan apa?|Kamu berkelip beribu-ribu kali setiap hari.
+Kita mendengar dengan apa?|Telinga juga membantu kamu mengimbangkan badan.
+Kita menghidu dengan apa?|Hidung juga membantu kamu merasa makanan.
+Kita merasa makanan dengan apa?|Lidah ada beribu-ribu tunas rasa.
+Apakah yang kita pakai di kaki?|Stoking memastikan kaki panas dan kering.
+Apakah yang kita guna untuk membersihkan gigi?|Beruslah gigi dua kali sehari selama dua minit.
+Apakah yang kita guna untuk mencuci tangan?|Cuci tangan sekurang-kurangnya 20 saat.
+Di manakah kita tidur?|Badan membesar dan menjadi kuat semasa tidur.
+Berapakah bilangan jari pada sebelah tangan?|Ibu jari dikira sebagai salah satu daripada lima.
+Berapakah bilangan mata kebanyakan orang?|Dua mata membantu kita tahu jarak sesuatu benda.
+Kita menendang bola dengan apa?|Menendang bola ialah senaman yang baik.
+Kita menggigit makanan dengan apa?|Kanak-kanak ada kira-kira 20 batang gigi susu.
+Apakah yang membantu kita melihat lebih jelas?|Cermin mata membantu mata melihat dengan terang.
+Wajah manakah yang gembira?|Senyuman boleh membuat orang lain tersenyum juga.
+Wajah manakah yang sedih?|Tidak mengapa berasa sedih. Bercerita kepada seseorang boleh membantu.
+Apakah kerja jantung?|Mengepam darah|Membantu melihat|Mencerna makanan|Menumbuhkan rambut|Jantung berdegup kira-kira 100,000 kali sehari.
+Kita bernafas dengan apa?|Apabila menarik nafas, paru-paru mengembang seperti belon.
+Kita berfikir dengan apa?|Otak terus bekerja walaupun kamu tidur.
+Apakah yang menegakkan badan kita?|Rangka|Rambut|Kulit|Darah|Tanpa tulang, badan kita lembik seperti agar-agar.
+Berapakah bilangan deria yang biasa kita pelajari?|Lihat, dengar, hidu, rasa dan sentuh.
+Ke manakah makanan pergi selepas ditelan?|Perut|Paru-paru|Otak|Jantung|Perut mencampur dan melumatkan makanan.
+Bahagian tengah kaki yang boleh dibengkokkan ialah?|Lutut|Siku|Pergelangan tangan|Leher|Lutut berfungsi seperti engsel pintu.
+Bahagian tengah lengan yang boleh dibengkokkan ialah?|Siku|Lutut|Buku lali|Pinggul|Kebanyakan orang tidak boleh menjilat siku sendiri!
+Apakah yang patut dibuat sebelum makan?|Cuci tangan|Tidur sekejap|Sikat rambut|Pakai topi|Mencuci tangan membuang kuman yang boleh menyebabkan sakit.
+Apakah yang menutupi seluruh bahagian luar badan?|Kulit|Tulang|Gigi|Otot|Kulit ialah organ terbesar badan kita.
+Apakah yang patut dibuat semasa bersin?|Tutup hidung dan mulut|Tutup telinga|Melompat-lompat|Tahan nafas|Bersinlah ke dalam tisu atau siku.
+Berapakah bilangan jari kaki kebanyakan orang?|Jari kaki membantu kamu berjalan dengan stabil.
+Apakah yang berlaku pada gigi susu?|Gugur dan diganti gigi baharu|Menjadi tulang|Kekal selamanya|Mengecil|Kebanyakan kanak-kanak hilang gigi pertama pada umur kira-kira enam tahun.
+Apakah minuman terbaik apabila dahaga?|Air kosong|Air bergas|Kopi|Susu kocak|Lebih separuh daripada badan kita ialah air.
+Apakah yang melindungi kepala semasa menunggang basikal?|Topi keledar|Selendang|Mahkota|Reben|Sentiasa pasang tali topi keledar.
+Berapakah bilangan tulang orang dewasa?|Bayi ada lebih banyak tulang. Sebahagiannya bercantum apabila membesar.
+Apakah organ dalaman yang paling besar?|Hati|Jantung|Perut|Otak|Hati membantu membersihkan darah.
+Apakah yang membawa oksigen ke seluruh badan?|Darah|Rambut|Tulang|Kulit|Sel darah merah mengambil oksigen di paru-paru.
+Di manakah tulang terkecil dalam badan?|Di dalam telinga|Di jari kaki|Di jari tangan|Di dalam hidung|Tulang ini lebih kecil daripada sebutir beras.
+Apakah kerja otot?|Membantu bergerak|Membantu mendengar|Membuat darah|Mencerna makanan|Kamu guna banyak otot hanya untuk tersenyum.
+Apakah nama tulang yang melindungi otak?|Tengkorak|Tulang rusuk|Tulang belakang|Tulang pinggul|Tengkorak seperti topi keledar semula jadi.
+Tulang manakah yang melindungi jantung dan paru-paru?|Tulang rusuk|Tulang jari|Tulang lutut|Tulang jari kaki|Kebanyakan orang ada 12 pasang tulang rusuk.
+Apakah nama bulatan hitam di mata?|Anak mata|Kanta|Iris|Bulu mata|Anak mata membesar dalam gelap supaya lebih banyak cahaya masuk.
+Apakah nama bahagian mata yang berwarna?|Iris|Anak mata|Kelopak mata|Air mata|Setiap orang ada corak iris yang tersendiri.
+Apakah kesan terlalu banyak gula pada gigi?|Gigi berlubang|Gigi memanjang|Gigi makin kuat|Gigi jadi biru|Gula memberi makanan kepada bakteria yang merosakkan gigi.
+Vitamin apakah yang dihasilkan kulit di bawah cahaya matahari?|Vitamin D|Vitamin A|Vitamin C|Vitamin K|Vitamin D membantu menguatkan tulang.
+Apakah yang dibuat oleh badan untuk menyejukkan diri?|Berpeluh|Menggigil|Bersin|Menguap|Apabila peluh kering, haba keluar dari kulit.
+Apakah yang membawa pesanan dari otak ke badan?|Saraf|Urat darah|Gigi|Kuku|Ada pesanan saraf yang lebih laju daripada kereta lumba.
+Apakah yang dihasilkan oleh buah pinggang?|Air kencing|Darah|Air mata|Air liur|Buah pinggang membuang sisa dan air berlebihan dari darah.
+Berapakah suhu badan yang normal?|Kira-kira 37 °C|Kira-kira 20 °C|Kira-kira 50 °C|Kira-kira 100 °C|Suhu yang lebih tinggi dipanggil demam.
+[food]
+Yang manakah buah?|Pisang tumbuh dalam tandan yang besar.
+Yang manakah lobak merah?|Bahagian lobak merah yang kita makan tumbuh di dalam tanah.
+Makanan manakah yang datang daripada ayam betina?|Ada ayam yang bertelur hampir setiap hari.
+Yang manakah sangat sejuk?|Aiskrim cair apabila panas.
+Yang manakah kuning dan masam?|Lemon boleh membuat muka kamu berkerut!
+Apakah yang arnab suka makan?|Arnab kebanyakannya makan rumput dan daun.
+Yang manakah epal?|Epal terapung di atas air.
+Yang manakah hijau seperti pokok kecil?|Brokoli sebenarnya sekumpulan kudup bunga.
+Yang manakah kita makan dengan sudu?|Sudu sesuai untuk makanan yang berkuah.
+Yang manakah piza?|Piza berasal dari Itali.
+Yang manakah minuman?|Susu baik untuk tulang dan gigi.
+Buah manakah yang ada biji kecil di luarnya?|Sebiji strawberi ada kira-kira 200 biji benih.
+Yang manakah hijau di luar dan merah di dalam?|Tembikai kebanyakannya air.
+Yang manakah untuk hari jadi?|Orang meniup lilin dan membuat hajat.
+Buah manakah yang ada daun tajam di atasnya?|Nanas tumbuh dekat dengan tanah, bukan di atas pokok.
+Di manakah epal tumbuh?|Di atas pokok|Di dalam tanah|Di laut|Di pokok menjalar|Ada beribu-ribu jenis epal.
+Di manakah kentang tumbuh?|Di dalam tanah|Di atas pokok|Di laut|Di semak|Kentang goreng dibuat daripada kentang.
+Roti dibuat daripada apa?|Tepung|Susu|Beras|Gula|Tepung dibuat dengan mengisar bijirin seperti gandum.
+Keju dibuat daripada apa?|Susu|Telur|Tepung|Madu|Keju boleh dibuat daripada susu lembu, kambing atau biri-biri.
+Kentang goreng dibuat daripada apa?|Ubi kentang|Lobak merah|Roti|Keju|Orang di seluruh dunia suka kentang goreng.
+Makanan apakah yang dibuat oleh lebah?|Madu|Jem|Gula|Mentega|Lebah melawat banyak bunga untuk membuat sesudu madu.
+Apakah nama makanan pertama setiap hari?|Sarapan|Makan tengah hari|Makan malam|Minum petang|Sarapan memberi tenaga untuk memulakan hari.
+Kismis dibuat daripada apa?|Anggur kering|Plum kering|Epal kering|Ceri kering|Anggur dijemur hingga menjadi kismis.
+Sayur manakah yang membuat kita menangis apabila dipotong?|Bawang mengeluarkan gas yang memedihkan mata.
+Yang manakah sayur?|Makan buah dan sayur pelbagai warna baik untuk kamu.
+Bertih jagung dibuat daripada apa?|Jagung|Beras|Kentang|Roti|Air di dalam jagung menjadi wap lalu jagung meletup.
+Coklat dibuat daripada apa?|Biji koko|Biji kopi|Anggur|Roti perang|Biji koko tumbuh di dalam buah besar pada pokok.
+Makanan manakah yang baik untuk tulang kuat?|Susu dan keju|Gula-gula|Kerepek|Air bergas|Susu dan keju ada kalsium untuk tulang.
+Bijirin manakah yang digunakan untuk membuat sushi?|Beras|Jagung|Oat|Gandum|Sushi berasal dari Jepun.
+Apakah nama orang yang memasak di restoran?|Cef|Juruterbang|Doktor gigi|Petani|Ramai cef memakai topi putih yang tinggi.
+Sushi berasal dari negara mana?|Jepun|Itali|Mexico|Perancis|Nasi sushi dicampur dengan sedikit cuka.
+Piza berasal dari negara mana?|Itali|India|Jepun|Brazil|Bandar Naples terkenal dengan pizanya.
+Taco berasal dari negara mana?|Mexico|China|Mesir|Sepanyol|Taco dibuat dengan roti leper yang dipanggil tortilla.
+Oren terkenal dengan vitamin apa?|Vitamin C|Vitamin D|Vitamin K|Vitamin B12|Vitamin C membantu luka sembuh.
+Yang manakah sebenarnya buah?|Buah tumbuh daripada bunga dan ada biji di dalamnya.
+Bahagian lobak merah manakah yang biasa kita makan?|Akar|Daun|Bunga|Biji|Lobak putih dan ubi bit juga akar.
+Tumbuhan guna apa untuk membuat makanannya?|Cahaya, air dan udara|Tanah sahaja|Gula dan susu|Cahaya bulan|Proses ini dipanggil fotosintesis.
+Makanan manakah yang ada paling banyak protein?|Protein membantu badan membesar dan membaiki diri.
+Apakah yang menaikkan doh roti?|Yis|Garam|Air|Mentega|Yis ialah hidupan! Ia menghasilkan buih gas kecil di dalam doh.
+Tauhu dibuat daripada apa?|Kacang soya|Kentang|Beras|Telur|Orang China telah makan tauhu selama kira-kira 2,000 tahun.
+Makanan pedas manakah yang mengandungi kapsaisin?|Burung tidak dapat merasa pedas cili.
+Orang vegetarian tidak makan apa?|Daging|Buah|Roti|Nasi|Ramai vegetarian masih makan telur dan minum susu.
+Gula boleh dibuat daripada tumbuhan apa?|Tebu|Buluh|Cili|Bayam|Gula juga boleh dibuat daripada ubi bit gula.
+Apakah nama makanan yang ditanam tanpa bahan kimia buatan?|Organik|Sejuk beku|Segera|Dalam tin|Petani organik guna cara semula jadi untuk menyuburkan tanah.
+Mengapakah susu disimpan di dalam peti sejuk?|Sejuk melambatkan kuman|Rasanya lebih manis|Menjadi lebih pekat|Bertukar menjadi keju|Kuman membiak dengan cepat dalam makanan yang suam.
+[ui]
+name=Bahasa Melayu
+title1=Taman Kuiz
+title2=Pebble
+tagline=Jawab soalan. Tanam bunga. Kumpul pelekat!
+play=Main
+stickers=Pelekat
+settings=Tetapan
+leave.q=Mahu keluar dari taman?
+leave.note=Pebble akan menunggu kamu di sini.
+stay=Tunggu
+leave=Keluar
+pick=Pilih paket benih
+animals=Haiwan
+shapes=Warna & Bentuk
+count=Mengira
+sums=Matematik
+space=Angkasa & Langit
+body=Badan Saya
+food=Makanan
+words=Bahasa Inggeris
+choose={0}: pilih tahap
+lv1=Benih
+lv2=Tunas
+lv3=Bunga
+ages=Umur {0} hingga {1}
+praise=Ya! Syabas!|Hebat!|Betul!|Bagus!|Tepat sekali!|Pandai!
+kind=Cubaan yang baik!|Hampir betul!|Belum tepat!
+answer=Jawapannya ialah {0}.
+next=Seterusnya
+finish=Selesai
+of={0} / {1}
+score=Markah {0}
+row={0} berturut-turut
+timeup=Masa tamat!
+stop.q=Henti kuiz ini?
+stop.note=Bunga pusingan ini tidak akan disimpan.
+keep=Terus main
+stop=Henti
+msg4=Sempurna! Semua bunga mekar!
+msg3=Taman yang hebat!
+msg2=Taman yang cantik!
+msg1=Taman kamu sedang membesar!
+msg0=Semua tukang kebun bermula kecil!
+right={0} daripada {1} betul
+run=Berturut-turut {0}
+best.new=Markah terbaik baharu!
+best=Markah terbaik {0}
+again=Lagi
+try=Cuba tahap {0}
+more=Paket benih lain
+won=Kamu dapat pelekat baharu!
+hooray=Hore!
+mystickers=Pelekat saya
+need1=1 bintang lagi untuk pelekat seterusnya
+need={0} bintang lagi untuk pelekat seterusnya
+all=Kamu sudah kumpul semuanya! Hebat!
+music=Muzik
+sounds=Kesan bunyi
+read=Baca soalan dengan kuat
+timer=Had masa
+full=Skrin penuh
+note.voice=Tiada suara untuk bahasa ini
+note.timer={0} saat setiap soalan
+note.full=Atau tekan F11
+startover=Mula semula
+about=Tentang permainan
+language=Bahasa
+choose.lang=Pilih bahasa
+grown=Untuk orang dewasa
+ask=Minta orang dewasa menjawab dahulu.
+wrongsum=Itu tidak betul. Ini soalan baharu.
+whatis=Berapakah {0}?
+cancel=Batal
+erase.q=Padam semua kemajuan?
+erase.note=Semua bintang, markah dan pelekat akan hilang selamanya.
+keepthem=Simpan
+erase=Padam
+about1=Untuk ibu bapa: tiada iklan, pautan atau pembelian. Permainan ini tidak menggunakan internet. Bintang dan tetapan disimpan di komputer ini sahaja.
+about2=Papan kekunci: 1 hingga 4 untuk menjawab, H untuk bantuan, R untuk dengar semula, Enter untuk seterusnya, Esc untuk kembali.
+close=Tutup
+say=tambah|tolak|darab|bahagi|sama dengan|berapa
+things=biji epal|ekor kumbang|biji strawberi|butir bintang|ekor ikan|ekor itik|biji belon|keping biskut
+n.count=Berapa {0} yang kamu nampak?
+n.countF=Sentuh satu demi satu semasa mengira. Jawapannya {0}.
+n.after=Nombor apakah selepas {0}?
+n.afterF=Satu lebih daripada {0} ialah {1}.
+n.before=Nombor apakah sebelum {0}?
+n.beforeF=Kira undur satu dari {0} untuk dapat {1}.
+n.between=Nombor apakah di antara {0} dengan {1}?
+n.big=Nombor manakah yang paling besar?
+n.small=Nombor manakah yang paling kecil?
+n.bigF=Lihat puluh dahulu, kemudian sa. Yang paling besar ialah {0}.
+n.smallF=Lihat puluh dahulu, kemudian sa. Yang paling kecil ialah {0}.
+n.next=Apakah nombor seterusnya?
+n.nextF=Nombor bertambah {0} setiap kali.
+n.tens=Berapa puluh ada dalam {0}?
+n.ones=Berapa sa ada dalam {0}?
+n.placeF={0} ialah {1} puluh dan {2} sa.
+n.even=Nombor manakah yang genap?
+n.odd=Nombor manakah yang ganjil?
+n.evenF=Nombor genap berakhir dengan 0, 2, 4, 6 atau 8.
+n.oddF=Nombor ganjil berakhir dengan 1, 3, 5, 7 atau 9.
+s.add=Mula dari {0} dan kira {1} lagi ke hadapan. {2}.
+s.sub=Mula dari {0} dan kira undur {1}. {2}.
+s.swap={0}. Kamu juga boleh tambah {1}.
+s.check=Semak dengan menambah: {0}.
+s.miss=Tolak {0} daripada {1} dan kamu dapat {2}.
+s.mul={0} kumpulan {1} menjadi {2}.
+s.div={0}, jadi {1}.
+s.two=Tambah puluh, tambah sa, kemudian gabungkan.
+g.work=Menterjemah dengan Google Translate
+g.fail=Google Translate tidak dapat dihubungi. Sila semak internet.
+g.saved=Terjemahan asal permainan akan digunakan.
+about1g=Untuk ibu bapa: tiada iklan, pautan atau pembelian. Internet hanya digunakan untuk mendapatkan terjemahan. Bintang dan tetapan disimpan di komputer ini sahaja.

@@ -1,0 +1,246 @@
+[
+  {
+    "howTo": {
+      "ms": "Garis kecil di bawah huruf ialah kasrah. Bunyinya i.",
+      "en": "The small line under a letter is kasrah. It says i.",
+      "id": "Garis kecil di bawah huruf disebut kasrah. Bunyinya i."
+    },
+    "cells": [
+      {
+        "arabic": "بِ",
+        "sound": "bi"
+      },
+      {
+        "arabic": "تِ",
+        "sound": "ti"
+      },
+      {
+        "arabic": "جِ",
+        "sound": "ji"
+      },
+      {
+        "arabic": "حِ",
+        "sound": "hi"
+      },
+      {
+        "arabic": "دِ",
+        "sound": "di"
+      },
+      {
+        "arabic": "رِ",
+        "sound": "ri"
+      },
+      {
+        "arabic": "سِ",
+        "sound": "si"
+      },
+      {
+        "arabic": "صِ",
+        "sound": "shi"
+      },
+      {
+        "arabic": "عِ",
+        "sound": "'i"
+      },
+      {
+        "arabic": "فِ",
+        "sound": "fi"
+      },
+      {
+        "arabic": "كِ",
+        "sound": "ki"
+      },
+      {
+        "arabic": "لِ",
+        "sound": "li"
+      },
+      {
+        "arabic": "مِ",
+        "sound": "mi"
+      },
+      {
+        "arabic": "نِ",
+        "sound": "ni"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Wau kecil di atas huruf ialah dammah. Bunyinya u.",
+      "en": "The small waw above a letter is dammah. It says u.",
+      "id": "Wau kecil di atas huruf disebut dammah. Bunyinya u."
+    },
+    "cells": [
+      {
+        "arabic": "بُ",
+        "sound": "bu"
+      },
+      {
+        "arabic": "تُ",
+        "sound": "tu"
+      },
+      {
+        "arabic": "جُ",
+        "sound": "ju"
+      },
+      {
+        "arabic": "حُ",
+        "sound": "hu"
+      },
+      {
+        "arabic": "دُ",
+        "sound": "du"
+      },
+      {
+        "arabic": "رُ",
+        "sound": "ru"
+      },
+      {
+        "arabic": "سُ",
+        "sound": "su"
+      },
+      {
+        "arabic": "صُ",
+        "sound": "shu"
+      },
+      {
+        "arabic": "عُ",
+        "sound": "'u"
+      },
+      {
+        "arabic": "فُ",
+        "sound": "fu"
+      },
+      {
+        "arabic": "كُ",
+        "sound": "ku"
+      },
+      {
+        "arabic": "لُ",
+        "sound": "lu"
+      },
+      {
+        "arabic": "مُ",
+        "sound": "mu"
+      },
+      {
+        "arabic": "نُ",
+        "sound": "nu"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Kasrah diikuti ya berbunyi i panjang. Dammah diikuti wau berbunyi u panjang.",
+      "en": "Kasrah then ya is a long i. Dammah then waw is a long u.",
+      "id": "Kasrah diikuti ya berbunyi i panjang. Dammah diikuti wau berbunyi u panjang."
+    },
+    "cells": [
+      {
+        "arabic": "بِي",
+        "sound": "bii"
+      },
+      {
+        "arabic": "جِي",
+        "sound": "jii"
+      },
+      {
+        "arabic": "دِي",
+        "sound": "dii"
+      },
+      {
+        "arabic": "سِي",
+        "sound": "sii"
+      },
+      {
+        "arabic": "فِي",
+        "sound": "fii"
+      },
+      {
+        "arabic": "مِي",
+        "sound": "mii"
+      },
+      {
+        "arabic": "بُو",
+        "sound": "buu"
+      },
+      {
+        "arabic": "جُو",
+        "sound": "juu"
+      },
+      {
+        "arabic": "دُو",
+        "sound": "duu"
+      },
+      {
+        "arabic": "سُو",
+        "sound": "suu"
+      },
+      {
+        "arabic": "فُو",
+        "sound": "fuu"
+      },
+      {
+        "arabic": "مُو",
+        "sound": "muu"
+      }
+    ]
+  },
+  {
+    "howTo": {
+      "ms": "Baca perkataan ini. Perhatikan a, i, u, serta panjang dan pendek.",
+      "en": "Read these words. Watch for a, i, u, and long or short.",
+      "id": "Baca kata-kata ini. Perhatikan a, i, u, serta panjang dan pendek."
+    },
+    "cells": [
+      {
+        "arabic": "شَرِبَ",
+        "sound": "syariba"
+      },
+      {
+        "arabic": "لَعِبَ",
+        "sound": "la'iba"
+      },
+      {
+        "arabic": "سَمِعَ",
+        "sound": "sami'a"
+      },
+      {
+        "arabic": "كُتِبَ",
+        "sound": "kutiba"
+      },
+      {
+        "arabic": "كِتَابُ",
+        "sound": "kitaabu"
+      },
+      {
+        "arabic": "كَبِيرُ",
+        "sound": "kabiiru"
+      },
+      {
+        "arabic": "صَغِيرُ",
+        "sound": "shoghiiru"
+      },
+      {
+        "arabic": "جَمِيلُ",
+        "sound": "jamiilu"
+      },
+      {
+        "arabic": "نُورُ",
+        "sound": "nuuru"
+      },
+      {
+        "arabic": "سُوقُ",
+        "sound": "suuqu"
+      },
+      {
+        "arabic": "عُيُونُ",
+        "sound": "'uyuunu"
+      },
+      {
+        "arabic": "حَلِيبُ",
+        "sound": "haliibu"
+      }
+    ]
+  }
+]

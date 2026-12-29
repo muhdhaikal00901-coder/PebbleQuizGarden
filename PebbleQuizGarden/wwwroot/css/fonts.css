@@ -1,0 +1,33 @@
+/* Lettering for each language */
+@font-face {
+    font-family: Fred;
+    src: url(../fonts/latin.woff2);
+}
+@font-face {
+    font-family: Mal;
+    src: url(../fonts/thai.woff2);
+}
+@font-face {
+    font-family: Bal;
+    src: url(../fonts/hindi.woff2);
+}
+@font-face {
+    font-family: Tam;
+    src: url(../fonts/tamil.woff2);
+}
+@font-face {
+    font-family: Ara;
+    src: url(../fonts/arabic.woff2);
+}
+@font-face {
+    font-family: Nas;
+    src: url(../fonts/jawi.woff2);
+}
+@font-face {
+    font-family: Qur;
+    src: url(../fonts/quran.woff2);
+}
+@font-face {
+    font-family: Noto;
+    src: url(../fonts/chinese.woff2);
+}

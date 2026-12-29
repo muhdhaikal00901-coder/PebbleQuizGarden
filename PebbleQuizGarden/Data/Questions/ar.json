@@ -1,0 +1,2262 @@
+{
+  "animals": [
+    {
+      "level": 1,
+      "text": "أي حيوان يقول \"مو\"؟",
+      "picture": "-",
+      "answer": ":cow-face",
+      "wrong1": ":duck",
+      "wrong2": ":cat-face",
+      "wrong3": ":pig-face",
+      "fact": "تخور البقرة لتتحدث مع أصدقائها."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان يستطيع الطيران؟",
+      "picture": "-",
+      "answer": ":owl",
+      "wrong1": ":turtle",
+      "wrong2": ":pig",
+      "wrong3": ":rabbit",
+      "fact": "ريش البومة ناعم جدًا، لذلك تطير بهدوء."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان يعيش في البحر؟",
+      "picture": "-",
+      "answer": ":octopus",
+      "wrong1": ":lion",
+      "wrong2": ":horse",
+      "wrong3": ":chicken",
+      "fact": "للأخطبوط ثماني أذرع وثلاثة قلوب!"
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان رقبته طويلة جدًا؟",
+      "picture": "-",
+      "answer": ":giraffe",
+      "wrong1": ":hedgehog",
+      "wrong2": ":frog",
+      "wrong3": ":pig",
+      "fact": "الزرافة أطول حيوان على اليابسة."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان له خرطوم؟",
+      "picture": "-",
+      "answer": ":elephant",
+      "wrong1": ":tiger",
+      "wrong2": ":zebra",
+      "wrong3": ":monkey",
+      "fact": "يستخدم الفيل خرطومه ليشرب ويشم ويحمل الأشياء."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان عليه خطوط سوداء وبيضاء؟",
+      "picture": "-",
+      "answer": ":zebra",
+      "wrong1": ":giraffe",
+      "wrong2": ":camel",
+      "wrong3": ":elephant",
+      "fact": "لكل حمار وحشي خطوط خاصة به."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان يقول \"كواك\"؟",
+      "picture": "-",
+      "answer": ":duck",
+      "wrong1": ":dog-face",
+      "wrong2": ":frog",
+      "wrong3": ":horse",
+      "fact": "تحب البطة السباحة في البركة."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان يحمل صدفة على ظهره؟",
+      "picture": "-",
+      "answer": ":turtle",
+      "wrong1": ":rabbit",
+      "wrong2": ":fox",
+      "wrong3": ":owl",
+      "fact": "الصدفة جزء من جسم السلحفاة، ولا تستطيع خلعها أبدًا."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان يقفز وله أذنان طويلتان؟",
+      "picture": "-",
+      "answer": ":rabbit",
+      "wrong1": ":snake",
+      "wrong2": ":elephant",
+      "wrong3": ":penguin",
+      "fact": "يقفز الأرنب عاليًا عندما يكون سعيدًا."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان ينبح؟",
+      "picture": "-",
+      "answer": ":dog-face",
+      "wrong1": ":cow-face",
+      "wrong2": ":chicken",
+      "wrong3": ":monkey-face",
+      "fact": "حاسة الشم عند الكلب أقوى بكثير من الإنسان."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان يصنع العسل؟",
+      "picture": "-",
+      "answer": ":honeybee",
+      "wrong1": ":butterfly",
+      "wrong2": ":ant",
+      "wrong3": ":lady-beetle",
+      "fact": "يصنع النحل العسل من رحيق الأزهار الحلو."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان ليس له أرجل؟",
+      "picture": "-",
+      "answer": ":snake",
+      "wrong1": ":dog-face",
+      "wrong2": ":frog",
+      "wrong3": ":cat-face",
+      "fact": "تزحف الأفعى على بطنها."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان نأكل بيضه؟",
+      "picture": "-",
+      "answer": ":chicken",
+      "wrong1": ":cow",
+      "wrong2": ":pig",
+      "wrong3": ":horse",
+      "fact": "صغير الدجاجة يسمى كتكوتًا."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان يحب تسلق الأشجار والتأرجح؟",
+      "picture": "-",
+      "answer": ":monkey",
+      "wrong1": ":cow",
+      "wrong2": ":penguin",
+      "wrong3": ":fish",
+      "fact": "تستخدم قرود كثيرة ذيولها للتوازن."
+    },
+    {
+      "level": 1,
+      "text": "أي حيوان برتقالي وعليه خطوط سوداء؟",
+      "picture": "-",
+      "answer": ":tiger",
+      "wrong1": ":lion",
+      "wrong2": ":elephant",
+      "wrong3": ":panda",
+      "fact": "يحب النمر السباحة مع أنه من عائلة القطط."
+    },
+    {
+      "level": 2,
+      "text": "ما أكثر شيء يستخدمه الكلب ليجد الأشياء؟",
+      "picture": ":dog-face",
+      "answer": "أنفه",
+      "wrong1": "ذيله",
+      "wrong2": "مخالبه",
+      "wrong3": "أسنانه",
+      "fact": "حاسة الشم عند الكلب أقوى بكثير من حاستنا."
+    },
+    {
+      "level": 2,
+      "text": "ما الذي يساعد القطة على تحسس طريقها في الظلام؟",
+      "picture": ":cat-face",
+      "answer": "شواربها",
+      "wrong1": "ذيلها",
+      "wrong2": "مخالبها",
+      "wrong3": "أسنانها",
+      "fact": "تخبر الشوارب القطة إن كان المكان واسعًا بما يكفي."
+    },
+    {
+      "level": 2,
+      "text": "إلى ماذا تتحول اليرقة؟",
+      "picture": ":bug",
+      "answer": "فراشة",
+      "wrong1": "عصفور",
+      "wrong2": "عنكبوت",
+      "wrong3": "ضفدع",
+      "fact": "يسمى هذا التغير بالتحول."
+    },
+    {
+      "level": 2,
+      "text": "كم رجلًا للعنكبوت؟",
+      "picture": ":spider",
+      "answer": "8",
+      "wrong1": "6",
+      "wrong2": "4",
+      "wrong3": "10",
+      "fact": "للعنكبوت 8 أرجل، وللحشرات 6 أرجل."
+    },
+    {
+      "level": 2,
+      "text": "ماذا يأكل الباندا أكثر شيء؟",
+      "picture": ":panda",
+      "answer": "الخيزران",
+      "wrong1": "السمك",
+      "wrong2": "العسل",
+      "wrong3": "الجزر",
+      "fact": "قد يأكل الباندا الخيزران أكثر من 10 ساعات في اليوم."
+    },
+    {
+      "level": 2,
+      "text": "أين تعيش معظم البطاريق؟",
+      "picture": ":penguin",
+      "answer": "في جنوب الأرض",
+      "wrong1": "في القطب الشمالي",
+      "wrong2": "على الأشجار العالية",
+      "wrong3": "في أعماق الكهوف",
+      "fact": "لا يلتقي الدب القطبي بالبطريق في الطبيعة أبدًا، فكل منهما يعيش في طرف من الأرض."
+    },
+    {
+      "level": 2,
+      "text": "ماذا نسمي صغير الضفدع الذي يسبح؟",
+      "picture": ":frog",
+      "answer": "شرغوف",
+      "wrong1": "كتكوت",
+      "wrong2": "خروف",
+      "wrong3": "دودة",
+      "fact": "تنمو للشرغوف أرجل ويختفي ذيله."
+    },
+    {
+      "level": 2,
+      "text": "أي طائر لا يستطيع الطيران؟",
+      "picture": "-",
+      "answer": ":penguin",
+      "wrong1": ":owl",
+      "wrong2": ":duck",
+      "wrong3": ":eagle",
+      "fact": "البطريق لا يطير، لكنه سباح ماهر."
+    },
+    {
+      "level": 2,
+      "text": "ماذا تعطينا البقرة لنشربه؟",
+      "picture": ":cow",
+      "answer": "الحليب",
+      "wrong1": "العصير",
+      "wrong2": "الشاي",
+      "wrong3": "العسل",
+      "fact": "نصنع الجبن والزبدة والزبادي من الحليب."
+    },
+    {
+      "level": 2,
+      "text": "ماذا تأكل البقرة أكثر شيء؟",
+      "picture": ":cow",
+      "answer": "العشب",
+      "wrong1": "اللحم",
+      "wrong2": "السمك",
+      "wrong3": "البيض",
+      "fact": "تمضغ البقرة طعامها مرات كثيرة."
+    },
+    {
+      "level": 2,
+      "text": "ماذا يوجد في سنام الجمل؟",
+      "picture": ":camel",
+      "answer": "دهون",
+      "wrong1": "ماء",
+      "wrong2": "رمل",
+      "wrong3": "هواء",
+      "fact": "تعطي الدهون الجمل طاقة عندما لا يجد طعامًا."
+    },
+    {
+      "level": 2,
+      "text": "أي حيوان يكون مستيقظًا في الليل؟",
+      "picture": "-",
+      "answer": ":owl",
+      "wrong1": ":chicken",
+      "wrong2": ":butterfly",
+      "wrong3": ":rooster",
+      "fact": "الحيوانات التي تنشط في الليل تسمى حيوانات ليلية."
+    },
+    {
+      "level": 2,
+      "text": "كم رجلًا للحشرة؟",
+      "picture": ":ant",
+      "answer": "6",
+      "wrong1": "8",
+      "wrong2": "4",
+      "wrong3": "2",
+      "fact": "النمل والنحل والفراشات كلها حشرات."
+    },
+    {
+      "level": 2,
+      "text": "بماذا تتنفس السمكة؟",
+      "picture": ":fish",
+      "answer": "الخياشيم",
+      "wrong1": "الرئتان",
+      "wrong2": "الذيل",
+      "wrong3": "الزعانف",
+      "fact": "تأخذ الخياشيم الأكسجين من الماء."
+    },
+    {
+      "level": 2,
+      "text": "ماذا يوجد في جيب الكنغر؟",
+      "picture": ":kangaroo",
+      "answer": "صغيره",
+      "wrong1": "طعامه",
+      "wrong2": "ألعابه",
+      "wrong3": "ماء",
+      "fact": "يكون صغير الكنغر ضئيلًا جدًا عند ولادته."
+    },
+    {
+      "level": 3,
+      "text": "ما أكبر حيوان في العالم؟",
+      "picture": ":whale",
+      "answer": "الحوت الأزرق",
+      "wrong1": "الفيل الأفريقي",
+      "wrong2": "القرش الأبيض",
+      "wrong3": "الزرافة",
+      "fact": "قد يكون الحوت الأزرق أطول من حافلتين."
+    },
+    {
+      "level": 3,
+      "text": "ما أسرع حيوان على اليابسة؟",
+      "picture": "-",
+      "answer": "الفهد الصياد",
+      "wrong1": "الأسد",
+      "wrong2": "الحصان",
+      "wrong3": "الكنغر",
+      "fact": "يجري الفهد الصياد بسرعة تقارب سرعة السيارة على الطريق السريع."
+    },
+    {
+      "level": 3,
+      "text": "ماذا نسمي الحيوان الذي يأكل النباتات فقط؟",
+      "picture": ":cow",
+      "answer": "آكل العشب",
+      "wrong1": "آكل اللحوم",
+      "wrong2": "آكل كل شيء",
+      "wrong3": "حشرة",
+      "fact": "البقرة والأرنب والفيل من آكلات العشب."
+    },
+    {
+      "level": 3,
+      "text": "ماذا نسمي الحيوان الذي يأكل اللحم فقط؟",
+      "picture": ":lion",
+      "answer": "آكل اللحوم",
+      "wrong1": "آكل العشب",
+      "wrong2": "آكل كل شيء",
+      "wrong3": "طائر",
+      "fact": "الأسد من آكلات اللحوم، وأسنانه حادة."
+    },
+    {
+      "level": 3,
+      "text": "أي هذه الحيوانات من الثدييات؟",
+      "picture": "-",
+      "answer": ":dolphin",
+      "wrong1": ":shark",
+      "wrong2": ":fish",
+      "wrong3": ":octopus",
+      "fact": "يتنفس الدلفين الهواء ويرضع صغاره الحليب."
+    },
+    {
+      "level": 3,
+      "text": "أي هذه الحيوانات من الزواحف؟",
+      "picture": "-",
+      "answer": ":crocodile",
+      "wrong1": ":frog",
+      "wrong2": ":dolphin",
+      "wrong3": ":penguin",
+      "fact": "جلد الزواحف مغطى بالحراشف، ومعظمها يضع البيض."
+    },
+    {
+      "level": 3,
+      "text": "أي هذه الحيوانات من البرمائيات؟",
+      "picture": "-",
+      "answer": ":frog",
+      "wrong1": ":snake",
+      "wrong2": ":turtle",
+      "wrong3": ":fish",
+      "fact": "تبدأ البرمائيات حياتها في الماء، ثم تعيش على اليابسة عندما تكبر."
+    },
+    {
+      "level": 3,
+      "text": "أي أسد له لبدة كبيرة؟",
+      "picture": ":lion",
+      "answer": "الأسد الذكر",
+      "wrong1": "اللبؤة",
+      "wrong2": "الشبل الصغير",
+      "wrong3": "كل الأسود",
+      "fact": "تعيش الأسود في عائلات كبيرة."
+    },
+    {
+      "level": 3,
+      "text": "ما الذي يغطي جسم السمكة؟",
+      "picture": ":tropical-fish",
+      "answer": "الحراشف",
+      "wrong1": "الريش",
+      "wrong2": "الصوف",
+      "wrong3": "الشعر",
+      "fact": "تحمي الحراشف السمكة مثل الدرع."
+    },
+    {
+      "level": 3,
+      "text": "كيف يجد الخفاش طريقه في الظلام؟",
+      "picture": ":bat",
+      "answer": "يستمع إلى الصدى",
+      "wrong1": "يستخدم مصباحًا",
+      "wrong2": "يتبع النجوم",
+      "wrong3": "يتحسس بقدميه",
+      "fact": "يصدر الخفاش صوتًا ثم يسمع ارتداده."
+    },
+    {
+      "level": 3,
+      "text": "كم قلبًا للأخطبوط؟",
+      "picture": ":octopus",
+      "answer": "3",
+      "wrong1": "1",
+      "wrong2": "2",
+      "wrong3": "8",
+      "fact": "ودم الأخطبوط أزرق أيضًا!"
+    },
+    {
+      "level": 3,
+      "text": "ماذا نسمي الحيوانات التي لها عمود فقري؟",
+      "picture": ":t-rex",
+      "answer": "الفقاريات",
+      "wrong1": "اللافقاريات",
+      "wrong2": "الحشرات",
+      "wrong3": "الأصداف",
+      "fact": "لك عمود فقري، إذن أنت من الفقاريات أيضًا."
+    },
+    {
+      "level": 3,
+      "text": "أي حيوان يستطيع تغيير لونه؟",
+      "picture": "-",
+      "answer": "الحرباء",
+      "wrong1": "السمكة الذهبية",
+      "wrong2": "الأرنب",
+      "wrong3": "البطريق",
+      "fact": "تغير الحرباء لونها لتظهر شعورها وتنظم حرارة جسمها."
+    },
+    {
+      "level": 3,
+      "text": "ما معنى كلمة \"منقرض\"؟",
+      "picture": ":sauropod",
+      "answer": "لم يبق منه أحد حي",
+      "wrong1": "كبير جدًا",
+      "wrong2": "ينام طوال الشتاء",
+      "wrong3": "يعيش في البحر",
+      "fact": "انقرضت معظم الديناصورات قبل نحو 66 مليون سنة."
+    },
+    {
+      "level": 3,
+      "text": "ماذا نسمي نوم الحيوان طوال الشتاء؟",
+      "picture": ":hedgehog",
+      "answer": "السبات",
+      "wrong1": "الهجرة",
+      "wrong2": "العطلة",
+      "wrong3": "التلقيح",
+      "fact": "في البلاد الباردة ينام القنفذ حتى الربيع."
+    }
+  ],
+  "shapes": [
+    {
+      "level": 1,
+      "text": "أي شكل هو الدائرة؟",
+      "picture": "-",
+      "answer": ":s-circle",
+      "wrong1": ":s-square",
+      "wrong2": ":s-triangle",
+      "wrong3": ":s-star",
+      "fact": "الدائرة مستديرة مثل العجلة."
+    },
+    {
+      "level": 1,
+      "text": "أي شكل هو المربع؟",
+      "picture": "-",
+      "answer": ":s-square",
+      "wrong1": ":s-circle",
+      "wrong2": ":s-triangle",
+      "wrong3": ":s-heart",
+      "fact": "للمربع أربعة أضلاع متساوية."
+    },
+    {
+      "level": 1,
+      "text": "أي شكل هو المثلث؟",
+      "picture": "-",
+      "answer": ":s-triangle",
+      "wrong1": ":s-square",
+      "wrong2": ":s-circle",
+      "wrong3": ":s-star",
+      "fact": "للمثلث ثلاثة أضلاع وثلاث زوايا."
+    },
+    {
+      "level": 1,
+      "text": "أي شكل هو النجمة؟",
+      "picture": "-",
+      "answer": ":s-star",
+      "wrong1": ":s-heart",
+      "wrong2": ":s-circle",
+      "wrong3": ":s-square",
+      "fact": "نرسم النجمة بأطراف مدببة، لكن النجوم الحقيقية كروية."
+    },
+    {
+      "level": 1,
+      "text": "أي شكل هو القلب؟",
+      "picture": "-",
+      "answer": ":s-heart",
+      "wrong1": ":s-star",
+      "wrong2": ":s-triangle",
+      "wrong3": ":s-circle",
+      "fact": "يرسم الناس القلب ليقولوا \"أحبك\"."
+    },
+    {
+      "level": 1,
+      "text": "أيها أحمر؟",
+      "picture": "-",
+      "answer": ":c-red",
+      "wrong1": ":c-blue",
+      "wrong2": ":c-green",
+      "wrong3": ":c-yellow",
+      "fact": "الفراولة والطماطم لونهما أحمر."
+    },
+    {
+      "level": 1,
+      "text": "أيها أزرق؟",
+      "picture": "-",
+      "answer": ":c-blue",
+      "wrong1": ":c-red",
+      "wrong2": ":c-yellow",
+      "wrong3": ":c-orange",
+      "fact": "السماء الصافية في النهار زرقاء."
+    },
+    {
+      "level": 1,
+      "text": "أيها أخضر؟",
+      "picture": "-",
+      "answer": ":c-green",
+      "wrong1": ":c-purple",
+      "wrong2": ":c-red",
+      "wrong3": ":c-blue",
+      "fact": "معظم أوراق الشجر خضراء."
+    },
+    {
+      "level": 1,
+      "text": "أيها أصفر؟",
+      "picture": "-",
+      "answer": ":c-yellow",
+      "wrong1": ":c-green",
+      "wrong2": ":c-blue",
+      "wrong3": ":c-pink",
+      "fact": "يصبح الموز أصفر عندما ينضج."
+    },
+    {
+      "level": 1,
+      "text": "أيها بنفسجي؟",
+      "picture": "-",
+      "answer": ":c-purple",
+      "wrong1": ":c-yellow",
+      "wrong2": ":c-green",
+      "wrong3": ":c-orange",
+      "fact": "بعض العنب لونه بنفسجي."
+    },
+    {
+      "level": 1,
+      "text": "ما لون الموزة الناضجة؟",
+      "picture": ":banana",
+      "answer": ":c-yellow",
+      "wrong1": ":c-blue",
+      "wrong2": ":c-pink",
+      "wrong3": ":c-purple",
+      "fact": "يكون الموز أخضر قبل أن ينضج."
+    },
+    {
+      "level": 1,
+      "text": "ما لون هذا الضفدع؟",
+      "picture": ":frog",
+      "answer": ":c-green",
+      "wrong1": ":c-red",
+      "wrong2": ":c-purple",
+      "wrong3": ":c-orange",
+      "fact": "يساعد اللون الأخضر الضفدع على الاختباء بين الأوراق."
+    },
+    {
+      "level": 1,
+      "text": "أيها مستدير مثل الكرة؟",
+      "picture": "-",
+      "answer": ":soccer-ball",
+      "wrong1": ":books",
+      "wrong2": ":door",
+      "wrong3": ":envelope",
+      "fact": "الشكل المستدير يتدحرج في كل اتجاه."
+    },
+    {
+      "level": 1,
+      "text": "ما لون هذه الجزرة؟",
+      "picture": ":carrot",
+      "answer": ":c-orange",
+      "wrong1": ":c-blue",
+      "wrong2": ":c-green",
+      "wrong3": ":c-pink",
+      "fact": "يوجد أيضًا جزر بنفسجي وأصفر وأبيض!"
+    },
+    {
+      "level": 1,
+      "text": "أيها أسود؟",
+      "picture": "-",
+      "answer": ":c-black",
+      "wrong1": ":c-white",
+      "wrong2": ":c-yellow",
+      "wrong3": ":c-pink",
+      "fact": "تبدو سماء الليل سوداء."
+    },
+    {
+      "level": 2,
+      "text": "كم ضلعًا للمثلث؟",
+      "picture": ":s-triangle",
+      "answer": "3",
+      "wrong1": "4",
+      "wrong2": "5",
+      "wrong3": "2",
+      "fact": "اسمه يخبرنا: \"مثلث\" من ثلاثة."
+    },
+    {
+      "level": 2,
+      "text": "كم زاوية للمربع؟",
+      "picture": ":s-square",
+      "answer": "4",
+      "wrong1": "3",
+      "wrong2": "5",
+      "wrong3": "6",
+      "fact": "زوايا المربع الأربع متساوية."
+    },
+    {
+      "level": 2,
+      "text": "كم ضلعًا للمخمس؟",
+      "picture": ":s-pentagon",
+      "answer": "5",
+      "wrong1": "4",
+      "wrong2": "6",
+      "wrong3": "8",
+      "fact": "اسمه يخبرنا: \"مخمس\" من خمسة."
+    },
+    {
+      "level": 2,
+      "text": "أي شكل هو المستطيل؟",
+      "picture": "-",
+      "answer": ":s-rectangle",
+      "wrong1": ":s-oval",
+      "wrong2": ":s-triangle",
+      "wrong3": ":s-pentagon",
+      "fact": "معظم الأبواب مستطيلة."
+    },
+    {
+      "level": 2,
+      "text": "أي شكل هو البيضاوي؟",
+      "picture": "-",
+      "answer": ":s-oval",
+      "wrong1": ":s-square",
+      "wrong2": ":s-hexagon",
+      "wrong3": ":s-rectangle",
+      "fact": "الشكل البيضاوي يشبه دائرة ممدودة."
+    },
+    {
+      "level": 2,
+      "text": "ماذا ينتج من خلط الأحمر والأصفر؟",
+      "picture": "-",
+      "answer": ":c-orange",
+      "wrong1": ":c-green",
+      "wrong2": ":c-purple",
+      "wrong3": ":c-blue",
+      "fact": "جرب ذلك بالألوان!"
+    },
+    {
+      "level": 2,
+      "text": "ماذا ينتج من خلط الأزرق والأصفر؟",
+      "picture": "-",
+      "answer": ":c-green",
+      "wrong1": ":c-orange",
+      "wrong2": ":c-purple",
+      "wrong3": ":c-pink",
+      "fact": "كلما زاد الأصفر أصبح الأخضر أفتح."
+    },
+    {
+      "level": 2,
+      "text": "ماذا ينتج من خلط الأحمر والأزرق؟",
+      "picture": "-",
+      "answer": ":c-purple",
+      "wrong1": ":c-green",
+      "wrong2": ":c-orange",
+      "wrong3": ":c-yellow",
+      "fact": "كان البنفسجي قديمًا لون الملوك والملكات."
+    },
+    {
+      "level": 2,
+      "text": "ماذا ينتج من خلط الأحمر والأبيض؟",
+      "picture": "-",
+      "answer": ":c-pink",
+      "wrong1": ":c-purple",
+      "wrong2": ":c-orange",
+      "wrong3": ":c-green",
+      "fact": "الأبيض يجعل كل لون أفتح."
+    },
+    {
+      "level": 2,
+      "text": "ما شكل قطعة البيتزا؟",
+      "picture": ":pizza",
+      "answer": "مثلث",
+      "wrong1": "نجمة",
+      "wrong2": "مربع",
+      "wrong3": "قلب",
+      "fact": "إذا جمعت كل القطع حصلت على دائرة."
+    },
+    {
+      "level": 2,
+      "text": "ما شكل العجلة؟",
+      "picture": ":bicycle",
+      "answer": "دائرة",
+      "wrong1": "مربع",
+      "wrong2": "مثلث",
+      "wrong3": "نجمة",
+      "fact": "العجلات مستديرة لكي تدور بسهولة."
+    },
+    {
+      "level": 2,
+      "text": "ما شكل البيضة؟",
+      "picture": ":egg",
+      "answer": "بيضاوي",
+      "wrong1": "مربع",
+      "wrong2": "مثلث",
+      "wrong3": "نجمة",
+      "fact": "بسبب شكلها تتدحرج البيضة في دائرة صغيرة."
+    },
+    {
+      "level": 2,
+      "text": "كم زاوية للدائرة؟",
+      "picture": ":s-circle",
+      "answer": "0",
+      "wrong1": "1",
+      "wrong2": "2",
+      "wrong3": "4",
+      "fact": "الدائرة خط منحن واحد بلا زوايا."
+    },
+    {
+      "level": 2,
+      "text": "ماذا ينتج من خلط الأسود والأبيض؟",
+      "picture": "-",
+      "answer": ":c-grey",
+      "wrong1": ":c-brown",
+      "wrong2": ":c-pink",
+      "wrong3": ":c-blue",
+      "fact": "كلما زاد الأبيض أصبح الرمادي أفتح."
+    },
+    {
+      "level": 2,
+      "text": "كم ضلعًا للمستطيل؟",
+      "picture": ":s-rectangle",
+      "answer": "4",
+      "wrong1": "3",
+      "wrong2": "5",
+      "wrong3": "6",
+      "fact": "للمستطيل ضلعان طويلان وضلعان قصيران."
+    },
+    {
+      "level": 3,
+      "text": "كم ضلعًا للمسدس؟",
+      "picture": ":s-hexagon",
+      "answer": "6",
+      "wrong1": "5",
+      "wrong2": "7",
+      "wrong3": "8",
+      "fact": "خلايا قرص العسل سداسية الشكل."
+    },
+    {
+      "level": 3,
+      "text": "كم ضلعًا للمثمن؟",
+      "picture": ":s-octagon",
+      "answer": "8",
+      "wrong1": "6",
+      "wrong2": "7",
+      "wrong3": "10",
+      "fact": "عدد أضلاعه مثل عدد أذرع الأخطبوط."
+    },
+    {
+      "level": 3,
+      "text": "أي شكل هو المسدس؟",
+      "picture": "-",
+      "answer": ":s-hexagon",
+      "wrong1": ":s-pentagon",
+      "wrong2": ":s-octagon",
+      "wrong3": ":s-square",
+      "fact": "عد الأضلاع، فللمسدس ستة أضلاع."
+    },
+    {
+      "level": 3,
+      "text": "ما الشكل المجسم لكرة القدم؟",
+      "picture": ":soccer-ball",
+      "answer": "كرة",
+      "wrong1": "مكعب",
+      "wrong2": "مخروط",
+      "wrong3": "أسطوانة",
+      "fact": "الأرض أيضًا كروية تقريبًا."
+    },
+    {
+      "level": 3,
+      "text": "ما الشكل المجسم للنرد؟",
+      "picture": ":game-die",
+      "answer": "مكعب",
+      "wrong1": "كرة",
+      "wrong2": "مخروط",
+      "wrong3": "هرم",
+      "fact": "للمكعب ستة أوجه مربعة."
+    },
+    {
+      "level": 3,
+      "text": "ما الشكل المجسم لعلبة الطعام؟",
+      "picture": ":canned-food",
+      "answer": "أسطوانة",
+      "wrong1": "مكعب",
+      "wrong2": "مخروط",
+      "wrong3": "كرة",
+      "fact": "في كل طرف من الأسطوانة دائرة."
+    },
+    {
+      "level": 3,
+      "text": "ما الشكل المجسم لبسكويت المثلجات؟",
+      "picture": ":soft-ice-cream",
+      "answer": "مخروط",
+      "wrong1": "مكعب",
+      "wrong2": "كرة",
+      "wrong3": "أسطوانة",
+      "fact": "للمخروط دائرة في طرف ورأس مدبب في الطرف الآخر."
+    },
+    {
+      "level": 3,
+      "text": "كم وجهًا للمكعب؟",
+      "picture": ":game-die",
+      "answer": "6",
+      "wrong1": "4",
+      "wrong2": "8",
+      "wrong3": "12",
+      "fact": "مجموع الوجهين المتقابلين في النرد دائمًا 7."
+    },
+    {
+      "level": 3,
+      "text": "كم لونًا في قوس قزح كما يقول الناس؟",
+      "picture": ":rainbow",
+      "answer": "7",
+      "wrong1": "5",
+      "wrong2": "6",
+      "wrong3": "10",
+      "fact": "أحمر وبرتقالي وأصفر وأخضر وأزرق ونيلي وبنفسجي."
+    },
+    {
+      "level": 3,
+      "text": "ما اللون الأعلى في قوس قزح؟",
+      "picture": ":rainbow",
+      "answer": ":c-red",
+      "wrong1": ":c-blue",
+      "wrong2": ":c-green",
+      "wrong3": ":c-purple",
+      "fact": "الأحمر دائمًا على الجهة الخارجية لقوس قزح."
+    },
+    {
+      "level": 3,
+      "text": "ما ألوان الرسم الأساسية الثلاثة؟",
+      "picture": ":artist-palette",
+      "answer": "الأحمر والأصفر والأزرق",
+      "wrong1": "الأخضر والبرتقالي والبنفسجي",
+      "wrong2": "الأسود والأبيض والرمادي",
+      "wrong3": "الوردي والبني والذهبي",
+      "fact": "خلط الألوان الأساسية يعطيك ألوانًا كثيرة."
+    },
+    {
+      "level": 3,
+      "text": "أي شكل له خط منحن واحد وليس له زوايا؟",
+      "picture": "-",
+      "answer": ":s-circle",
+      "wrong1": ":s-triangle",
+      "wrong2": ":s-rectangle",
+      "wrong3": ":s-pentagon",
+      "fact": "الخط الذي يحيط بالدائرة يسمى المحيط."
+    },
+    {
+      "level": 3,
+      "text": "كم محور تماثل للمربع؟",
+      "picture": ":s-square",
+      "answer": "4",
+      "wrong1": "1",
+      "wrong2": "2",
+      "wrong3": "3",
+      "fact": "اطو ورقة مربعة بأربع طرق لتراها."
+    },
+    {
+      "level": 3,
+      "text": "ماذا نسمي المسافة عبر وسط الدائرة؟",
+      "picture": ":s-circle",
+      "answer": "القطر",
+      "wrong1": "الزاوية",
+      "wrong2": "الحافة",
+      "wrong3": "القوس",
+      "fact": "نصف القطر يصل المركز بحافة الدائرة."
+    },
+    {
+      "level": 3,
+      "text": "ماذا نسمي طول الخط حول الشكل كله؟",
+      "picture": ":s-rectangle",
+      "answer": "المحيط",
+      "wrong1": "المساحة",
+      "wrong2": "الحجم",
+      "wrong3": "الارتفاع",
+      "fact": "لإيجاد المحيط اجمع كل الأضلاع."
+    }
+  ],
+  "space": [
+    {
+      "level": 1,
+      "text": "ما الذي يضيء السماء في النهار؟",
+      "picture": "-",
+      "answer": ":sun",
+      "wrong1": ":rocket",
+      "wrong2": ":umbrella",
+      "wrong3": ":light-bulb",
+      "fact": "لا تنظر إلى الشمس مباشرة، فقد تؤذي عينيك."
+    },
+    {
+      "level": 1,
+      "text": "أي هذه الأشياء تراه في الليل؟",
+      "picture": "-",
+      "answer": ":crescent-moon",
+      "wrong1": ":rainbow",
+      "wrong2": ":sunflower",
+      "wrong3": ":sun-with-face",
+      "fact": "يبدو القمر مضيئًا لأنه يعكس ضوء الشمس."
+    },
+    {
+      "level": 1,
+      "text": "بماذا يسافر رواد الفضاء؟",
+      "picture": "-",
+      "answer": ":rocket",
+      "wrong1": ":bus",
+      "wrong2": ":sailboat",
+      "wrong3": ":bicycle",
+      "fact": "يحتاج الصاروخ إلى قوة كبيرة ليغادر الأرض."
+    },
+    {
+      "level": 1,
+      "text": "ماذا نستخدم عندما ينزل المطر؟",
+      "picture": "-",
+      "answer": ":umbrella",
+      "wrong1": ":sunglasses",
+      "wrong2": ":telescope",
+      "wrong3": ":kite",
+      "fact": "المطر ماء ينزل من الغيوم."
+    },
+    {
+      "level": 1,
+      "text": "ماذا ينزل من الغيوم؟",
+      "picture": ":cloud",
+      "answer": "المطر",
+      "wrong1": "الرمل",
+      "wrong2": "النجوم",
+      "wrong3": "الأوراق",
+      "fact": "تتكون الغيوم من قطرات ماء صغيرة جدًا."
+    },
+    {
+      "level": 1,
+      "text": "أي شيء في السماء له ألوان كثيرة؟",
+      "picture": "-",
+      "answer": ":rainbow",
+      "wrong1": ":cloud",
+      "wrong2": ":full-moon",
+      "wrong3": ":star",
+      "fact": "يظهر قوس قزح عندما تجتمع الشمس والمطر."
+    },
+    {
+      "level": 1,
+      "text": "أين نعيش؟",
+      "picture": "-",
+      "answer": ":globe-showing-asia-australia",
+      "wrong1": ":full-moon",
+      "wrong2": ":sun",
+      "wrong3": ":ringed-planet",
+      "fact": "كوكبنا اسمه الأرض."
+    },
+    {
+      "level": 1,
+      "text": "أي شيء أبيض وبارد جدًا؟",
+      "picture": "-",
+      "answer": ":snowman",
+      "wrong1": ":fire",
+      "wrong2": ":sun",
+      "wrong3": ":volcano",
+      "fact": "كل رجل ثلج يبدأ بكرة ثلج."
+    },
+    {
+      "level": 1,
+      "text": "ما الذي يساعدنا على رؤية الأشياء البعيدة في الفضاء؟",
+      "picture": "-",
+      "answer": ":telescope",
+      "wrong1": ":magnet",
+      "wrong2": ":scissors",
+      "wrong3": ":hammer",
+      "fact": "يجعل التلسكوب الأشياء البعيدة تبدو أكبر."
+    },
+    {
+      "level": 1,
+      "text": "هل الشمس حارة أم باردة؟",
+      "picture": ":sun",
+      "answer": "حارة جدًا",
+      "wrong1": "باردة جدًا",
+      "wrong2": "باردة قليلًا",
+      "wrong3": "دافئة فقط",
+      "fact": "الشمس حارة جدًا لدرجة أنها تتوهج."
+    },
+    {
+      "level": 1,
+      "text": "ما الذي يتلألأ في سماء الليل؟",
+      "picture": "-",
+      "answer": ":star",
+      "wrong1": ":cloud",
+      "wrong2": ":umbrella",
+      "wrong3": ":balloon",
+      "fact": "النجوم ضخمة، لكنها تبدو صغيرة لأنها بعيدة."
+    },
+    {
+      "level": 1,
+      "text": "ما شكل القمر عندما يكون بدرًا؟",
+      "picture": ":full-moon",
+      "answer": "مستدير",
+      "wrong1": "مربع",
+      "wrong2": "مسطح كالورقة",
+      "wrong3": "مدبب",
+      "fact": "القمر مستدير مثل الكرة."
+    },
+    {
+      "level": 1,
+      "text": "من يذهب إلى الفضاء؟",
+      "picture": "-",
+      "answer": ":astronaut",
+      "wrong1": ":cook",
+      "wrong2": ":farmer",
+      "wrong3": ":firefighter",
+      "fact": "يطفو رواد الفضاء داخل المركبة الفضائية."
+    },
+    {
+      "level": 1,
+      "text": "متى تشرق الشمس؟",
+      "picture": ":sunrise",
+      "answer": "في الصباح",
+      "wrong1": "في منتصف الليل",
+      "wrong2": "وقت النوم",
+      "wrong3": "بعد العشاء",
+      "fact": "تشرق الشمس من جهة الشرق."
+    },
+    {
+      "level": 1,
+      "text": "ما الذي يدفع الطائرة الورقية إلى السماء؟",
+      "picture": ":kite",
+      "answer": "الريح",
+      "wrong1": "القمر",
+      "wrong2": "المطر",
+      "wrong3": "النجوم",
+      "fact": "الريح هواء يتحرك."
+    },
+    {
+      "level": 2,
+      "text": "على أي كوكب نعيش؟",
+      "picture": ":globe-showing-asia-australia",
+      "answer": "الأرض",
+      "wrong1": "المريخ",
+      "wrong2": "الزهرة",
+      "wrong3": "زحل",
+      "fact": "معظم سطح الأرض مغطى بالماء."
+    },
+    {
+      "level": 2,
+      "text": "أي كوكب يسمى الكوكب الأحمر؟",
+      "picture": "-",
+      "answer": "المريخ",
+      "wrong1": "الأرض",
+      "wrong2": "نبتون",
+      "wrong3": "زحل",
+      "fact": "المريخ أحمر لأن في تربته صدأ."
+    },
+    {
+      "level": 2,
+      "text": "أي كوكب مشهور بحلقاته الكبيرة؟",
+      "picture": ":ringed-planet",
+      "answer": "زحل",
+      "wrong1": "المريخ",
+      "wrong2": "عطارد",
+      "wrong3": "الأرض",
+      "fact": "حلقات زحل من الجليد والصخور."
+    },
+    {
+      "level": 2,
+      "text": "ما هي الشمس؟",
+      "picture": ":sun",
+      "answer": "نجم",
+      "wrong1": "كوكب",
+      "wrong2": "قمر",
+      "wrong3": "غيمة",
+      "fact": "الشمس أقرب نجم إلينا."
+    },
+    {
+      "level": 2,
+      "text": "ما الذي يدور حول الأرض؟",
+      "picture": ":globe-showing-asia-australia",
+      "answer": "القمر",
+      "wrong1": "الشمس",
+      "wrong2": "المريخ",
+      "wrong3": "زحل",
+      "fact": "يدور القمر حولنا في شهر تقريبًا."
+    },
+    {
+      "level": 2,
+      "text": "كم كوكبًا في المجموعة الشمسية؟",
+      "picture": ":ringed-planet",
+      "answer": "8",
+      "wrong1": "5",
+      "wrong2": "7",
+      "wrong3": "12",
+      "fact": "عطارد والزهرة والأرض والمريخ والمشتري وزحل وأورانوس ونبتون."
+    },
+    {
+      "level": 2,
+      "text": "ماذا يلبس رواد الفضاء في الفضاء؟",
+      "picture": ":astronaut",
+      "answer": "بدلة الفضاء",
+      "wrong1": "معطف المطر",
+      "wrong2": "ملابس النوم",
+      "wrong3": "ملابس السباحة",
+      "fact": "تعطي البدلة رائد الفضاء الهواء وتحميه."
+    },
+    {
+      "level": 2,
+      "text": "ماذا نسمي الماء المتجمد؟",
+      "picture": ":ice",
+      "answer": "جليد",
+      "wrong1": "بخار",
+      "wrong2": "رمل",
+      "wrong3": "زجاج",
+      "fact": "يتجمد الماء عند 0 درجة مئوية."
+    },
+    {
+      "level": 2,
+      "text": "ما الذي يسبب الليل والنهار؟",
+      "picture": ":last-quarter-moon-face",
+      "answer": "دوران الأرض",
+      "wrong1": "انطفاء الشمس",
+      "wrong2": "دوران القمر",
+      "wrong3": "حركة الغيوم",
+      "fact": "تدور الأرض حول نفسها مرة كل يوم."
+    },
+    {
+      "level": 2,
+      "text": "ماذا نسمع غالبًا بعد البرق؟",
+      "picture": ":cloud-with-lightning",
+      "answer": "الرعد",
+      "wrong1": "الموسيقى",
+      "wrong2": "الأجراس",
+      "wrong3": "الطيور",
+      "fact": "الضوء أسرع من الصوت، لذلك نرى البرق أولًا."
+    },
+    {
+      "level": 2,
+      "text": "ما هو الإعصار القمعي؟",
+      "picture": ":tornado",
+      "answer": "ريح تدور بسرعة",
+      "wrong1": "موجة كبيرة",
+      "wrong2": "صخرة حارة",
+      "wrong3": "نوع من الثلج",
+      "fact": "يبدو مثل قمع يدور."
+    },
+    {
+      "level": 2,
+      "text": "ماذا نسمي الصخور الذائبة الحارة من البركان؟",
+      "picture": ":volcano",
+      "answer": "حمم",
+      "wrong1": "طين",
+      "wrong2": "عسل",
+      "wrong3": "رمل",
+      "fact": "تبرد الحمم وتصبح صخورًا صلبة."
+    },
+    {
+      "level": 2,
+      "text": "لماذا تسقط الأشياء عندما نتركها؟",
+      "picture": ":red-apple",
+      "answer": "بسبب الجاذبية",
+      "wrong1": "بسبب السحر",
+      "wrong2": "بسبب الريح",
+      "wrong3": "بسبب الضوء",
+      "fact": "الجاذبية تشد كل شيء نحو الأرض."
+    },
+    {
+      "level": 2,
+      "text": "أي هذه الأشياء هو الأشد حرارة؟",
+      "picture": "-",
+      "answer": ":sun",
+      "wrong1": ":globe-showing-asia-australia",
+      "wrong2": ":full-moon",
+      "wrong3": ":snowman",
+      "fact": "تدفئ الشمس كوكبنا كله."
+    },
+    {
+      "level": 2,
+      "text": "ماذا نسمي مجموعة نجوم تشكل صورة؟",
+      "picture": ":milky-way",
+      "answer": "كوكبة نجمية",
+      "wrong1": "قوس قزح",
+      "wrong2": "كوكب",
+      "wrong3": "مذنب",
+      "fact": "قديمًا استخدم البحارة النجوم ليعرفوا طريقهم."
+    },
+    {
+      "level": 3,
+      "text": "ما أكبر كوكب في المجموعة الشمسية؟",
+      "picture": "-",
+      "answer": "المشتري",
+      "wrong1": "الأرض",
+      "wrong2": "المريخ",
+      "wrong3": "زحل",
+      "fact": "يتسع المشتري لأكثر من 1000 كوكب مثل الأرض."
+    },
+    {
+      "level": 3,
+      "text": "ما أقرب كوكب إلى الشمس؟",
+      "picture": ":sun",
+      "answer": "عطارد",
+      "wrong1": "الزهرة",
+      "wrong2": "الأرض",
+      "wrong3": "المريخ",
+      "fact": "يدور عطارد حول الشمس في 88 يومًا فقط."
+    },
+    {
+      "level": 3,
+      "text": "ما أشد الكواكب حرارة؟",
+      "picture": "-",
+      "answer": "الزهرة",
+      "wrong1": "عطارد",
+      "wrong2": "المريخ",
+      "wrong3": "المشتري",
+      "fact": "تحبس الغيوم الكثيفة الحرارة على كوكب الزهرة."
+    },
+    {
+      "level": 3,
+      "text": "كم تستغرق الأرض لتدور حول الشمس؟",
+      "picture": ":globe-showing-asia-australia",
+      "answer": "سنة واحدة",
+      "wrong1": "يومًا واحدًا",
+      "wrong2": "شهرًا واحدًا",
+      "wrong3": "أسبوعًا واحدًا",
+      "fact": "في كل عيد ميلاد تكون قد درت حول الشمس مرة أخرى."
+    },
+    {
+      "level": 3,
+      "text": "ما اسم مجرتنا؟",
+      "picture": ":milky-way",
+      "answer": "درب التبانة",
+      "wrong1": "النجم الكبير",
+      "wrong2": "أندروميدا",
+      "wrong3": "المجموعة الشمسية",
+      "fact": "في درب التبانة أكثر من 100 مليار نجم."
+    },
+    {
+      "level": 3,
+      "text": "من أول إنسان مشى على القمر؟",
+      "picture": ":astronaut",
+      "answer": "نيل أرمسترونغ",
+      "wrong1": "يوري غاغارين",
+      "wrong2": "ألبرت أينشتاين",
+      "wrong3": "إسحاق نيوتن",
+      "fact": "وضع قدمه على القمر في يوليو 1969."
+    },
+    {
+      "level": 3,
+      "text": "من أول إنسان سافر إلى الفضاء؟",
+      "picture": ":rocket",
+      "answer": "يوري غاغارين",
+      "wrong1": "نيل أرمسترونغ",
+      "wrong2": "ماري كوري",
+      "wrong3": "غاليليو غاليلي",
+      "fact": "دار حول الأرض سنة 1961."
+    },
+    {
+      "level": 3,
+      "text": "مم يتكون المذنب؟",
+      "picture": ":comet",
+      "answer": "جليد وغبار وصخور",
+      "wrong1": "نار وخشب",
+      "wrong2": "معدن فقط",
+      "wrong3": "غيوم ومطر",
+      "fact": "قرب الشمس يسخن المذنب ويظهر له ذيل مضيء."
+    },
+    {
+      "level": 3,
+      "text": "ماذا نسمي العالم الذي يدرس النجوم؟",
+      "picture": ":telescope",
+      "answer": "عالم فلك",
+      "wrong1": "طبيب أسنان",
+      "wrong2": "عالم نبات",
+      "wrong3": "طباخ",
+      "fact": "يستخدم علماء الفلك تلسكوبات ضخمة فوق الجبال."
+    },
+    {
+      "level": 3,
+      "text": "لماذا لا نسمع الأصوات في الفضاء؟",
+      "picture": "-",
+      "answer": "لا يوجد هواء",
+      "wrong1": "الظلام شديد",
+      "wrong2": "البرد شديد",
+      "wrong3": "النجوم صاخبة",
+      "fact": "يحتاج الصوت إلى هواء أو ماء لينتقل."
+    },
+    {
+      "level": 3,
+      "text": "ماذا يحدث عندما يحجب القمر الشمس؟",
+      "picture": ":new-moon-face",
+      "answer": "كسوف الشمس",
+      "wrong1": "غروب الشمس",
+      "wrong2": "اكتمال القمر",
+      "wrong3": "قوس قزح",
+      "fact": "البس دائمًا نظارة خاصة لمشاهدة الكسوف."
+    },
+    {
+      "level": 3,
+      "text": "ماذا نسمي تحول الماء إلى غاز؟",
+      "picture": ":cloud",
+      "answer": "التبخر",
+      "wrong1": "التجمد",
+      "wrong2": "الذوبان",
+      "wrong3": "المطر",
+      "fact": "تختفي برك الماء لأن ماءها يتبخر."
+    },
+    {
+      "level": 3,
+      "text": "أي غاز نحتاج إلى تنفسه لنعيش؟",
+      "picture": ":lungs",
+      "answer": "الأكسجين",
+      "wrong1": "الهيليوم",
+      "wrong2": "ثاني أكسيد الكربون",
+      "wrong3": "الهيدروجين",
+      "fact": "تصنع النباتات وكائنات البحر الصغيرة الأكسجين لنا."
+    },
+    {
+      "level": 3,
+      "text": "أي كوكب يدور وهو مائل على جنبه؟",
+      "picture": "-",
+      "answer": "أورانوس",
+      "wrong1": "الأرض",
+      "wrong2": "المريخ",
+      "wrong3": "الزهرة",
+      "fact": "يظن العلماء أن شيئًا ضخمًا اصطدم بأورانوس قديمًا."
+    },
+    {
+      "level": 3,
+      "text": "كم يستغرق ضوء الشمس تقريبًا ليصل إلى الأرض؟",
+      "picture": ":sun",
+      "answer": "8 دقائق",
+      "wrong1": "ثانية واحدة",
+      "wrong2": "يومًا واحدًا",
+      "wrong3": "سنة واحدة",
+      "fact": "الضوء أسرع شيء نعرفه."
+    }
+  ],
+  "body": [
+    {
+      "level": 1,
+      "text": "بماذا ترى؟",
+      "picture": "-",
+      "answer": ":eye",
+      "wrong1": ":ear",
+      "wrong2": ":nose",
+      "wrong3": ":foot",
+      "fact": "ترمش آلاف المرات كل يوم."
+    },
+    {
+      "level": 1,
+      "text": "بماذا تسمع؟",
+      "picture": "-",
+      "answer": ":ear",
+      "wrong1": ":eye",
+      "wrong2": ":tongue",
+      "wrong3": ":hand-with-fingers-splayed",
+      "fact": "تساعدك أذناك أيضًا على التوازن."
+    },
+    {
+      "level": 1,
+      "text": "بماذا تشم؟",
+      "picture": "-",
+      "answer": ":nose",
+      "wrong1": ":ear",
+      "wrong2": ":foot",
+      "wrong3": ":eye",
+      "fact": "يساعدك أنفك على تذوق الطعام أيضًا."
+    },
+    {
+      "level": 1,
+      "text": "بماذا تتذوق؟",
+      "picture": "-",
+      "answer": ":tongue",
+      "wrong1": ":ear",
+      "wrong2": ":eye",
+      "wrong3": ":foot",
+      "fact": "على لسانك آلاف من براعم التذوق."
+    },
+    {
+      "level": 1,
+      "text": "ماذا تلبس في قدميك؟",
+      "picture": "-",
+      "answer": ":socks",
+      "wrong1": ":glasses",
+      "wrong2": ":top-hat",
+      "wrong3": ":gloves",
+      "fact": "تبقي الجوارب قدميك دافئتين وجافتين."
+    },
+    {
+      "level": 1,
+      "text": "بماذا تنظف أسنانك؟",
+      "picture": "-",
+      "answer": ":toothbrush",
+      "wrong1": ":hammer",
+      "wrong2": ":fork-and-knife",
+      "wrong3": ":pencil",
+      "fact": "نظف أسنانك مرتين في اليوم لمدة دقيقتين."
+    },
+    {
+      "level": 1,
+      "text": "بماذا تغسل يديك؟",
+      "picture": "-",
+      "answer": ":soap",
+      "wrong1": ":pencil",
+      "wrong2": ":scissors",
+      "wrong3": ":key",
+      "fact": "اغسل يديك 20 ثانية على الأقل."
+    },
+    {
+      "level": 1,
+      "text": "أين تنام؟",
+      "picture": "-",
+      "answer": ":bed",
+      "wrong1": ":bathtub",
+      "wrong2": ":chair",
+      "wrong3": ":toilet",
+      "fact": "ينمو جسمك ويقوى وأنت نائم."
+    },
+    {
+      "level": 1,
+      "text": "كم إصبعًا في اليد الواحدة؟",
+      "picture": ":hand-with-fingers-splayed",
+      "answer": "5",
+      "wrong1": "3",
+      "wrong2": "4",
+      "wrong3": "10",
+      "fact": "الإبهام واحد من الأصابع الخمسة."
+    },
+    {
+      "level": 1,
+      "text": "كم عينًا لمعظم الناس؟",
+      "picture": ":eyes",
+      "answer": "2",
+      "wrong1": "1",
+      "wrong2": "3",
+      "wrong3": "4",
+      "fact": "تساعدك العينان على معرفة بعد الأشياء."
+    },
+    {
+      "level": 1,
+      "text": "بماذا تركل الكرة؟",
+      "picture": "-",
+      "answer": ":foot",
+      "wrong1": ":ear",
+      "wrong2": ":nose",
+      "wrong3": ":hand-with-fingers-splayed",
+      "fact": "ركل الكرة رياضة مفيدة."
+    },
+    {
+      "level": 1,
+      "text": "بماذا تعض الطعام؟",
+      "picture": "-",
+      "answer": ":tooth",
+      "wrong1": ":ear",
+      "wrong2": ":foot",
+      "wrong3": ":eye",
+      "fact": "للأطفال نحو 20 سنًا لبنية."
+    },
+    {
+      "level": 1,
+      "text": "ما الذي يساعدك على الرؤية بوضوح؟",
+      "picture": "-",
+      "answer": ":glasses",
+      "wrong1": ":socks",
+      "wrong2": ":gloves",
+      "wrong3": ":crown",
+      "fact": "تساعد النظارة عينيك على الرؤية بوضوح."
+    },
+    {
+      "level": 1,
+      "text": "أي وجه سعيد؟",
+      "picture": "-",
+      "answer": ":grinning-face-with-big-eyes",
+      "wrong1": ":crying-face",
+      "wrong2": ":angry-face",
+      "wrong3": ":sleeping-face",
+      "fact": "ابتسامتك تجعل الآخرين يبتسمون."
+    },
+    {
+      "level": 1,
+      "text": "أي وجه حزين؟",
+      "picture": "-",
+      "answer": ":crying-face",
+      "wrong1": ":grinning-face-with-big-eyes",
+      "wrong2": ":face-with-tears-of-joy",
+      "wrong3": ":sleeping-face",
+      "fact": "لا بأس أن تحزن. الحديث مع شخص قريب يساعدك."
+    },
+    {
+      "level": 2,
+      "text": "ماذا يفعل القلب؟",
+      "picture": ":anatomical-heart",
+      "answer": "يضخ الدم",
+      "wrong1": "يساعدك على الرؤية",
+      "wrong2": "يهضم الطعام",
+      "wrong3": "ينبت الشعر",
+      "fact": "يدق قلبك نحو 100,000 مرة في اليوم."
+    },
+    {
+      "level": 2,
+      "text": "بماذا تتنفس؟",
+      "picture": "-",
+      "answer": ":lungs",
+      "wrong1": ":bone",
+      "wrong2": ":brain",
+      "wrong3": ":foot",
+      "fact": "عندما تأخذ نفسًا تنتفخ رئتاك مثل البالون."
+    },
+    {
+      "level": 2,
+      "text": "بماذا تفكر؟",
+      "picture": "-",
+      "answer": ":brain",
+      "wrong1": ":bone",
+      "wrong2": ":lungs",
+      "wrong3": ":tooth",
+      "fact": "يعمل دماغك حتى وأنت نائم."
+    },
+    {
+      "level": 2,
+      "text": "ما الذي يحمل جسمك؟",
+      "picture": ":bone",
+      "answer": "الهيكل العظمي",
+      "wrong1": "الشعر",
+      "wrong2": "الجلد",
+      "wrong3": "الدم",
+      "fact": "بلا عظام يصبح جسمك رخوًا مثل الهلام."
+    },
+    {
+      "level": 2,
+      "text": "كم عدد الحواس التي نتعلمها عادة؟",
+      "picture": ":ear",
+      "answer": "5",
+      "wrong1": "3",
+      "wrong2": "4",
+      "wrong3": "8",
+      "fact": "البصر والسمع والشم والتذوق واللمس."
+    },
+    {
+      "level": 2,
+      "text": "أين يذهب الطعام بعد أن تبلعه؟",
+      "picture": ":cooked-rice",
+      "answer": "إلى المعدة",
+      "wrong1": "إلى الرئتين",
+      "wrong2": "إلى الدماغ",
+      "wrong3": "إلى القلب",
+      "fact": "تخلط المعدة الطعام وتهرسه."
+    },
+    {
+      "level": 2,
+      "text": "أي جزء ينثني في وسط ساقك؟",
+      "picture": ":leg",
+      "answer": "الركبة",
+      "wrong1": "المرفق",
+      "wrong2": "المعصم",
+      "wrong3": "الرقبة",
+      "fact": "تعمل الركبة مثل مفصل الباب."
+    },
+    {
+      "level": 2,
+      "text": "أي جزء ينثني في وسط ذراعك؟",
+      "picture": ":flexed-biceps",
+      "answer": "المرفق",
+      "wrong1": "الركبة",
+      "wrong2": "الكاحل",
+      "wrong3": "الورك",
+      "fact": "معظم الناس لا يستطيعون لعق مرفقهم!"
+    },
+    {
+      "level": 2,
+      "text": "ماذا تفعل قبل أن تأكل؟",
+      "picture": ":soap",
+      "answer": "تغسل يديك",
+      "wrong1": "تنام قليلًا",
+      "wrong2": "تمشط شعرك",
+      "wrong3": "تلبس قبعة",
+      "fact": "غسل اليدين يزيل الجراثيم التي تسبب المرض."
+    },
+    {
+      "level": 2,
+      "text": "ما الذي يغطي جسمك كله من الخارج؟",
+      "picture": "-",
+      "answer": "الجلد",
+      "wrong1": "العظام",
+      "wrong2": "الأسنان",
+      "wrong3": "العضلات",
+      "fact": "الجلد أكبر عضو في الجسم."
+    },
+    {
+      "level": 2,
+      "text": "ماذا تفعل عندما تعطس؟",
+      "picture": ":sneezing-face",
+      "answer": "تغطي أنفك وفمك",
+      "wrong1": "تغلق أذنيك",
+      "wrong2": "تقفز",
+      "wrong3": "تحبس نفسك",
+      "fact": "اعطس في منديل أو في مرفقك."
+    },
+    {
+      "level": 2,
+      "text": "كم إصبعًا في القدمين لمعظم الناس؟",
+      "picture": ":foot",
+      "answer": "10",
+      "wrong1": "5",
+      "wrong2": "8",
+      "wrong3": "12",
+      "fact": "تساعدك أصابع القدمين على التوازن عند المشي."
+    },
+    {
+      "level": 2,
+      "text": "ماذا يحدث للأسنان اللبنية؟",
+      "picture": ":tooth",
+      "answer": "تسقط وتنمو أسنان جديدة",
+      "wrong1": "تصبح عظامًا",
+      "wrong2": "تبقى إلى الأبد",
+      "wrong3": "تصغر",
+      "fact": "يفقد معظم الأطفال أول سن في عمر السادسة تقريبًا."
+    },
+    {
+      "level": 2,
+      "text": "ما أفضل شراب عندما تعطش؟",
+      "picture": "-",
+      "answer": "الماء",
+      "wrong1": "المشروب الغازي",
+      "wrong2": "القهوة",
+      "wrong3": "مخفوق الحليب",
+      "fact": "أكثر من نصف جسمك ماء."
+    },
+    {
+      "level": 2,
+      "text": "ما الذي يحمي رأسك وأنت تركب الدراجة؟",
+      "picture": ":bicycle",
+      "answer": "الخوذة",
+      "wrong1": "الوشاح",
+      "wrong2": "التاج",
+      "wrong3": "الشريط",
+      "fact": "اربط حزام الخوذة دائمًا."
+    },
+    {
+      "level": 3,
+      "text": "كم عظمة تقريبًا في جسم الإنسان البالغ؟",
+      "picture": ":bone",
+      "answer": "206",
+      "wrong1": "50",
+      "wrong2": "100",
+      "wrong3": "1,000",
+      "fact": "للأطفال الرضع عظام أكثر، وبعضها يلتحم عندما يكبرون."
+    },
+    {
+      "level": 3,
+      "text": "ما أكبر عضو داخل الجسم؟",
+      "picture": "-",
+      "answer": "الكبد",
+      "wrong1": "القلب",
+      "wrong2": "المعدة",
+      "wrong3": "الدماغ",
+      "fact": "يساعد الكبد على تنظيف الدم."
+    },
+    {
+      "level": 3,
+      "text": "ما الذي ينقل الأكسجين في الجسم؟",
+      "picture": ":drop-of-blood",
+      "answer": "الدم",
+      "wrong1": "الشعر",
+      "wrong2": "العظام",
+      "wrong3": "الجلد",
+      "fact": "تأخذ خلايا الدم الحمراء الأكسجين من الرئتين."
+    },
+    {
+      "level": 3,
+      "text": "أين توجد أصغر عظمة في الجسم؟",
+      "picture": "-",
+      "answer": "في الأذن",
+      "wrong1": "في إصبع القدم",
+      "wrong2": "في إصبع اليد",
+      "wrong3": "في الأنف",
+      "fact": "اسمها عظمة الركاب، وهي أصغر من حبة الأرز."
+    },
+    {
+      "level": 3,
+      "text": "ماذا تفعل العضلات؟",
+      "picture": ":flexed-biceps",
+      "answer": "تساعدك على الحركة",
+      "wrong1": "تساعدك على السمع",
+      "wrong2": "تصنع الدم",
+      "wrong3": "تهضم الطعام",
+      "fact": "تستخدم عضلات كثيرة لمجرد أن تبتسم."
+    },
+    {
+      "level": 3,
+      "text": "ماذا نسمي العظم الذي يحيط بالدماغ؟",
+      "picture": ":brain",
+      "answer": "الجمجمة",
+      "wrong1": "الضلع",
+      "wrong2": "العمود الفقري",
+      "wrong3": "الورك",
+      "fact": "الجمجمة مثل خوذة طبيعية."
+    },
+    {
+      "level": 3,
+      "text": "أي عظام تحمي القلب والرئتين؟",
+      "picture": ":lungs",
+      "answer": "الأضلاع",
+      "wrong1": "عظام الأصابع",
+      "wrong2": "عظام الركبة",
+      "wrong3": "عظام القدم",
+      "fact": "لمعظم الناس 12 زوجًا من الأضلاع."
+    },
+    {
+      "level": 3,
+      "text": "ماذا نسمي الدائرة السوداء في العين؟",
+      "picture": ":eye",
+      "answer": "البؤبؤ",
+      "wrong1": "العدسة",
+      "wrong2": "القزحية",
+      "wrong3": "الرمش",
+      "fact": "يتسع البؤبؤ في الظلام ليدخل ضوء أكثر."
+    },
+    {
+      "level": 3,
+      "text": "ماذا نسمي الجزء الملون من العين؟",
+      "picture": ":eye",
+      "answer": "القزحية",
+      "wrong1": "البؤبؤ",
+      "wrong2": "الجفن",
+      "wrong3": "الدمعة",
+      "fact": "لكل إنسان نقش خاص في قزحيته."
+    },
+    {
+      "level": 3,
+      "text": "ماذا يفعل السكر الكثير بأسنانك؟",
+      "picture": ":candy",
+      "answer": "يسبب التسوس",
+      "wrong1": "يجعلها أطول",
+      "wrong2": "يجعلها أقوى",
+      "wrong3": "يجعلها زرقاء",
+      "fact": "السكر غذاء للبكتيريا التي تضر الأسنان."
+    },
+    {
+      "level": 3,
+      "text": "أي فيتامين يصنعه الجلد في ضوء الشمس؟",
+      "picture": ":sun",
+      "answer": "فيتامين د",
+      "wrong1": "فيتامين أ",
+      "wrong2": "فيتامين ج",
+      "wrong3": "فيتامين ك",
+      "fact": "يساعد فيتامين د على تقوية العظام."
+    },
+    {
+      "level": 3,
+      "text": "ماذا يفعل جسمك ليبرد؟",
+      "picture": ":hot-face",
+      "answer": "يتعرق",
+      "wrong1": "يرتجف",
+      "wrong2": "يعطس",
+      "wrong3": "يتثاءب",
+      "fact": "عندما يجف العرق يأخذ معه الحرارة من الجلد."
+    },
+    {
+      "level": 3,
+      "text": "ما الذي ينقل الرسائل من الدماغ إلى الجسم؟",
+      "picture": ":brain",
+      "answer": "الأعصاب",
+      "wrong1": "الأوردة",
+      "wrong2": "الأسنان",
+      "wrong3": "الأظافر",
+      "fact": "بعض رسائل الأعصاب أسرع من سيارة السباق."
+    },
+    {
+      "level": 3,
+      "text": "ماذا تصنع الكليتان؟",
+      "picture": "-",
+      "answer": "البول",
+      "wrong1": "الدم",
+      "wrong2": "الدموع",
+      "wrong3": "اللعاب",
+      "fact": "تخرج الكليتان الفضلات والماء الزائد من الدم."
+    },
+    {
+      "level": 3,
+      "text": "ما درجة حرارة الجسم الطبيعية؟",
+      "picture": ":thermometer",
+      "answer": "نحو 37 °C",
+      "wrong1": "نحو 20 °C",
+      "wrong2": "نحو 50 °C",
+      "wrong3": "نحو 100 °C",
+      "fact": "إذا ارتفعت أكثر فهي حمى."
+    }
+  ],
+  "food": [
+    {
+      "level": 1,
+      "text": "أيها فاكهة؟",
+      "picture": "-",
+      "answer": ":banana",
+      "wrong1": ":bread",
+      "wrong2": ":cheese-wedge",
+      "wrong3": ":egg",
+      "fact": "ينمو الموز في عناقيد كبيرة."
+    },
+    {
+      "level": 1,
+      "text": "أيها جزرة؟",
+      "picture": "-",
+      "answer": ":carrot",
+      "wrong1": ":tomato",
+      "wrong2": ":broccoli",
+      "wrong3": ":cucumber",
+      "fact": "الجزء الذي نأكله من الجزر ينمو تحت الأرض."
+    },
+    {
+      "level": 1,
+      "text": "أي طعام يأتي من الدجاجة؟",
+      "picture": ":chicken",
+      "answer": ":egg",
+      "wrong1": ":bread",
+      "wrong2": ":red-apple",
+      "wrong3": ":cheese-wedge",
+      "fact": "بعض الدجاج يبيض كل يوم تقريبًا."
+    },
+    {
+      "level": 1,
+      "text": "أيها بارد جدًا؟",
+      "picture": "-",
+      "answer": ":ice-cream",
+      "wrong1": ":pizza",
+      "wrong2": ":steaming-bowl",
+      "wrong3": ":hot-beverage",
+      "fact": "تذوب المثلجات عندما تسخن."
+    },
+    {
+      "level": 1,
+      "text": "أيها أصفر وحامض؟",
+      "picture": "-",
+      "answer": ":lemon",
+      "wrong1": ":grapes",
+      "wrong2": ":strawberry",
+      "wrong3": ":watermelon",
+      "fact": "الليمون يجعل وجهك مضحكًا!"
+    },
+    {
+      "level": 1,
+      "text": "ماذا يحب الأرنب أن يقضم؟",
+      "picture": ":rabbit",
+      "answer": ":leafy-green",
+      "wrong1": ":pizza",
+      "wrong2": ":doughnut",
+      "wrong3": ":cheese-wedge",
+      "fact": "يأكل الأرنب العشب والأوراق غالبًا."
+    },
+    {
+      "level": 1,
+      "text": "أيها تفاحة؟",
+      "picture": "-",
+      "answer": ":red-apple",
+      "wrong1": ":pineapple",
+      "wrong2": ":cherries",
+      "wrong3": ":grapes",
+      "fact": "يطفو التفاح على الماء."
+    },
+    {
+      "level": 1,
+      "text": "أيها أخضر مثل شجرة صغيرة؟",
+      "picture": "-",
+      "answer": ":broccoli",
+      "wrong1": ":carrot",
+      "wrong2": ":tomato",
+      "wrong3": ":banana",
+      "fact": "البروكلي في الحقيقة مجموعة من براعم الزهور."
+    },
+    {
+      "level": 1,
+      "text": "أيها نأكله بالملعقة؟",
+      "picture": "-",
+      "answer": ":bowl-with-spoon",
+      "wrong1": ":sandwich",
+      "wrong2": ":red-apple",
+      "wrong3": ":cookie",
+      "fact": "الملعقة مناسبة للطعام السائل."
+    },
+    {
+      "level": 1,
+      "text": "أيها بيتزا؟",
+      "picture": "-",
+      "answer": ":pizza",
+      "wrong1": ":hamburger",
+      "wrong2": ":taco",
+      "wrong3": ":sandwich",
+      "fact": "جاءت البيتزا من إيطاليا."
+    },
+    {
+      "level": 1,
+      "text": "أيها شراب؟",
+      "picture": "-",
+      "answer": ":glass-of-milk",
+      "wrong1": ":bread",
+      "wrong2": ":carrot",
+      "wrong3": ":cheese-wedge",
+      "fact": "الحليب مفيد للعظام والأسنان."
+    },
+    {
+      "level": 1,
+      "text": "أي فاكهة بذورها الصغيرة في الخارج؟",
+      "picture": "-",
+      "answer": ":strawberry",
+      "wrong1": ":red-apple",
+      "wrong2": ":watermelon",
+      "wrong3": ":cherries",
+      "fact": "في حبة الفراولة نحو 200 بذرة."
+    },
+    {
+      "level": 1,
+      "text": "أيها أخضر من الخارج وأحمر من الداخل؟",
+      "picture": "-",
+      "answer": ":watermelon",
+      "wrong1": ":banana",
+      "wrong2": ":carrot",
+      "wrong3": ":lemon",
+      "fact": "معظم البطيخ ماء."
+    },
+    {
+      "level": 1,
+      "text": "أيها نأكله في عيد الميلاد؟",
+      "picture": "-",
+      "answer": ":birthday-cake",
+      "wrong1": ":broccoli",
+      "wrong2": ":onion",
+      "wrong3": ":potato",
+      "fact": "يطفئ الناس الشموع ويتمنون أمنية."
+    },
+    {
+      "level": 1,
+      "text": "أي فاكهة فوقها أوراق مدببة؟",
+      "picture": "-",
+      "answer": ":pineapple",
+      "wrong1": ":red-apple",
+      "wrong2": ":grapes",
+      "wrong3": ":peach",
+      "fact": "ينمو الأناناس قرب الأرض وليس على شجرة."
+    },
+    {
+      "level": 2,
+      "text": "أين ينمو التفاح؟",
+      "picture": ":red-apple",
+      "answer": "على الأشجار",
+      "wrong1": "تحت الأرض",
+      "wrong2": "في البحر",
+      "wrong3": "على الكروم",
+      "fact": "هناك آلاف الأنواع من التفاح."
+    },
+    {
+      "level": 2,
+      "text": "أين تنمو البطاطس؟",
+      "picture": ":potato",
+      "answer": "تحت الأرض",
+      "wrong1": "على الأشجار",
+      "wrong2": "في البحر",
+      "wrong3": "على الشجيرات",
+      "fact": "تصنع البطاطس المقلية من البطاطس."
+    },
+    {
+      "level": 2,
+      "text": "مم يصنع الخبز؟",
+      "picture": ":bread",
+      "answer": "الدقيق",
+      "wrong1": "الحليب",
+      "wrong2": "الأرز",
+      "wrong3": "السكر",
+      "fact": "نحصل على الدقيق بطحن الحبوب مثل القمح."
+    },
+    {
+      "level": 2,
+      "text": "مم يصنع الجبن؟",
+      "picture": ":cheese-wedge",
+      "answer": "الحليب",
+      "wrong1": "البيض",
+      "wrong2": "الدقيق",
+      "wrong3": "العسل",
+      "fact": "يصنع الجبن من حليب الأبقار أو الماعز أو الأغنام."
+    },
+    {
+      "level": 2,
+      "text": "مم تصنع أصابع البطاطس المقلية؟",
+      "picture": ":french-fries",
+      "answer": "البطاطس",
+      "wrong1": "الجزر",
+      "wrong2": "الخبز",
+      "wrong3": "الجبن",
+      "fact": "يحبها الناس في كل أنحاء العالم."
+    },
+    {
+      "level": 2,
+      "text": "أي طعام يصنعه النحل؟",
+      "picture": ":honeybee",
+      "answer": "العسل",
+      "wrong1": "المربى",
+      "wrong2": "السكر",
+      "wrong3": "الزبدة",
+      "fact": "يزور النحل أزهارًا كثيرة ليصنع ملعقة عسل واحدة."
+    },
+    {
+      "level": 2,
+      "text": "ماذا نسمي أول وجبة في اليوم؟",
+      "picture": ":sunrise",
+      "answer": "الفطور",
+      "wrong1": "الغداء",
+      "wrong2": "العشاء",
+      "wrong3": "العصرونية",
+      "fact": "يعطيك الفطور طاقة لبداية اليوم."
+    },
+    {
+      "level": 2,
+      "text": "مم يصنع الزبيب؟",
+      "picture": ":grapes",
+      "answer": "العنب المجفف",
+      "wrong1": "البرقوق المجفف",
+      "wrong2": "التفاح المجفف",
+      "wrong3": "الكرز المجفف",
+      "fact": "يجف العنب في الشمس فيصبح زبيبًا."
+    },
+    {
+      "level": 2,
+      "text": "أي نبات يجعلك تدمع عندما تقطعه؟",
+      "picture": "-",
+      "answer": ":onion",
+      "wrong1": ":carrot",
+      "wrong2": ":potato",
+      "wrong3": ":cucumber",
+      "fact": "يطلق البصل غازًا يلسع العينين."
+    },
+    {
+      "level": 2,
+      "text": "أيها من الخضروات؟",
+      "picture": "-",
+      "answer": ":carrot",
+      "wrong1": ":strawberry",
+      "wrong2": ":banana",
+      "wrong3": ":cherries",
+      "fact": "تناول الفواكه والخضروات بألوان كثيرة مفيد لك."
+    },
+    {
+      "level": 2,
+      "text": "مم يصنع الفشار؟",
+      "picture": ":popcorn",
+      "answer": "الذرة",
+      "wrong1": "الأرز",
+      "wrong2": "البطاطس",
+      "wrong3": "الخبز",
+      "fact": "يتحول الماء داخل الحبة إلى بخار فتنفجر."
+    },
+    {
+      "level": 2,
+      "text": "مم تصنع الشوكولاتة؟",
+      "picture": ":chocolate-bar",
+      "answer": "حبوب الكاكاو",
+      "wrong1": "حبوب القهوة",
+      "wrong2": "العنب",
+      "wrong3": "الخبز الأسمر",
+      "fact": "تنمو حبوب الكاكاو داخل ثمار كبيرة على الأشجار."
+    },
+    {
+      "level": 2,
+      "text": "أي طعام مفيد لعظام قوية؟",
+      "picture": ":bone",
+      "answer": "الحليب والجبن",
+      "wrong1": "الحلوى",
+      "wrong2": "رقائق البطاطس",
+      "wrong3": "المشروبات الغازية",
+      "fact": "فيهما كالسيوم يساعد العظام على النمو."
+    },
+    {
+      "level": 2,
+      "text": "أي حبوب تستخدم لصنع السوشي؟",
+      "picture": ":sushi",
+      "answer": "الأرز",
+      "wrong1": "الذرة",
+      "wrong2": "الشوفان",
+      "wrong3": "القمح",
+      "fact": "جاء السوشي من اليابان."
+    },
+    {
+      "level": 2,
+      "text": "ماذا نسمي من يطبخ في المطعم؟",
+      "picture": ":cook",
+      "answer": "طباخ",
+      "wrong1": "طيار",
+      "wrong2": "طبيب أسنان",
+      "wrong3": "مزارع",
+      "fact": "يلبس كثير من الطباخين قبعة بيضاء طويلة."
+    },
+    {
+      "level": 3,
+      "text": "من أي بلد جاء السوشي؟",
+      "picture": ":sushi",
+      "answer": "اليابان",
+      "wrong1": "إيطاليا",
+      "wrong2": "المكسيك",
+      "wrong3": "فرنسا",
+      "fact": "يخلط أرز السوشي بقليل من الخل."
+    },
+    {
+      "level": 3,
+      "text": "من أي بلد جاءت البيتزا؟",
+      "picture": ":pizza",
+      "answer": "إيطاليا",
+      "wrong1": "الهند",
+      "wrong2": "اليابان",
+      "wrong3": "البرازيل",
+      "fact": "مدينة نابولي مشهورة بالبيتزا."
+    },
+    {
+      "level": 3,
+      "text": "من أي بلد جاء التاكو؟",
+      "picture": ":taco",
+      "answer": "المكسيك",
+      "wrong1": "الصين",
+      "wrong2": "مصر",
+      "wrong3": "إسبانيا",
+      "fact": "يصنع التاكو بخبز رقيق اسمه تورتيلا."
+    },
+    {
+      "level": 3,
+      "text": "بأي فيتامين يشتهر البرتقال؟",
+      "picture": ":tangerine",
+      "answer": "فيتامين ج",
+      "wrong1": "فيتامين د",
+      "wrong2": "فيتامين ك",
+      "wrong3": "فيتامين ب 12",
+      "fact": "يساعد فيتامين ج على شفاء الجروح."
+    },
+    {
+      "level": 3,
+      "text": "أي هذه فاكهة في علم النبات؟",
+      "picture": "-",
+      "answer": ":tomato",
+      "wrong1": ":carrot",
+      "wrong2": ":potato",
+      "wrong3": ":onion",
+      "fact": "تنمو الثمرة من زهرة وفي داخلها بذور."
+    },
+    {
+      "level": 3,
+      "text": "أي جزء من نبات الجزر نأكله عادة؟",
+      "picture": ":carrot",
+      "answer": "الجذر",
+      "wrong1": "الورقة",
+      "wrong2": "الزهرة",
+      "wrong3": "البذرة",
+      "fact": "الشمندر والفجل من الجذور أيضًا."
+    },
+    {
+      "level": 3,
+      "text": "بماذا تصنع النباتات غذاءها؟",
+      "picture": ":seedling",
+      "answer": "الضوء والماء والهواء",
+      "wrong1": "التراب فقط",
+      "wrong2": "السكر والحليب",
+      "wrong3": "ضوء القمر",
+      "fact": "تسمى هذه العملية التمثيل الضوئي."
+    },
+    {
+      "level": 3,
+      "text": "أي طعام يعطيك أكثر بروتين؟",
+      "picture": "-",
+      "answer": ":egg",
+      "wrong1": ":lemon",
+      "wrong2": ":cucumber",
+      "wrong3": ":lollipop",
+      "fact": "يساعد البروتين جسمك على النمو وإصلاح نفسه."
+    },
+    {
+      "level": 3,
+      "text": "ما الذي يجعل عجين الخبز ينتفخ؟",
+      "picture": ":bread",
+      "answer": "الخميرة",
+      "wrong1": "الملح",
+      "wrong2": "الماء",
+      "wrong3": "الزبدة",
+      "fact": "الخميرة كائن حي! تصنع فقاعات غاز صغيرة في العجين."
+    },
+    {
+      "level": 3,
+      "text": "مم يصنع التوفو؟",
+      "picture": "-",
+      "answer": "فول الصويا",
+      "wrong1": "البطاطس",
+      "wrong2": "الأرز",
+      "wrong3": "البيض",
+      "fact": "يأكل الناس في الصين التوفو منذ نحو 2000 سنة."
+    },
+    {
+      "level": 3,
+      "text": "أي طعام حار فيه مادة الكابسيسين؟",
+      "picture": "-",
+      "answer": ":hot-pepper",
+      "wrong1": ":cucumber",
+      "wrong2": ":banana",
+      "wrong3": ":grapes",
+      "fact": "لا تشعر الطيور بحرارة الفلفل."
+    },
+    {
+      "level": 3,
+      "text": "ماذا لا يأكل الشخص النباتي؟",
+      "picture": ":green-salad",
+      "answer": "اللحم",
+      "wrong1": "الفاكهة",
+      "wrong2": "الخبز",
+      "wrong3": "الأرز",
+      "fact": "كثير من النباتيين يأكلون البيض ويشربون الحليب."
+    },
+    {
+      "level": 3,
+      "text": "من أي نبات يصنع السكر؟",
+      "picture": "-",
+      "answer": "قصب السكر",
+      "wrong1": "الخيزران",
+      "wrong2": "الفلفل",
+      "wrong3": "السبانخ",
+      "fact": "يصنع السكر أيضًا من بنجر السكر."
+    },
+    {
+      "level": 3,
+      "text": "ماذا نسمي الطعام المزروع بلا مواد كيميائية صناعية؟",
+      "picture": ":leafy-green",
+      "answer": "عضوي",
+      "wrong1": "مجمد",
+      "wrong2": "سريع التحضير",
+      "wrong3": "معلب",
+      "fact": "يستخدم المزارع العضوي طرقًا طبيعية لتغذية التربة."
+    },
+    {
+      "level": 3,
+      "text": "لماذا نحفظ الحليب في الثلاجة؟",
+      "picture": ":glass-of-milk",
+      "answer": "البرد يبطئ الجراثيم",
+      "wrong1": "يصبح أحلى",
+      "wrong2": "يصبح أثخن",
+      "wrong3": "يصبح جبنًا",
+      "fact": "تتكاثر الجراثيم بسرعة في الطعام الدافئ."
+    }
+  ]
+}

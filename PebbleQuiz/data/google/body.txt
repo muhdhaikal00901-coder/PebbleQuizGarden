@@ -1,0 +1,45 @@
+1|What do you see with?|-|:eye|:ear|:nose|:foot|You blink thousands of times every day.
+1|What do you hear with?|-|:ear|:eye|:tongue|:hand-with-fingers-splayed|Your ears also help you to balance.
+1|What do you smell with?|-|:nose|:ear|:foot|:eye|Your nose helps you to taste food too.
+1|What do you taste with?|-|:tongue|:ear|:eye|:foot|Your tongue has thousands of taste buds.
+1|What do you wear on your feet?|-|:socks|:glasses|:top-hat|:gloves|Socks keep your feet warm and dry.
+1|What do you use to clean your teeth?|-|:toothbrush|:hammer|:fork-and-knife|:pencil|Brush your teeth twice a day, for two minutes.
+1|What do you use to wash your hands?|-|:soap|:pencil|:scissors|:key|Wash for as long as it takes to sing "Happy Birthday" twice.
+1|Where do you sleep?|-|:bed|:bathtub|:chair|:toilet|Your body grows and gets stronger when you sleep.
+1|How many fingers are on one hand?|:hand-with-fingers-splayed|5|3|4|10|We count the thumb as one of the five.
+1|How many eyes do most people have?|:eyes|2|1|3|4|Two eyes help you to tell how far away things are.
+1|What do you use to kick a ball?|-|:foot|:ear|:nose|:hand-with-fingers-splayed|Kicking a ball is good exercise.
+1|What do you use to bite food?|-|:tooth|:ear|:foot|:eye|Children have about 20 baby teeth.
+1|What helps you to see better?|-|:glasses|:socks|:gloves|:crown|Glasses help your eyes to see clearly.
+1|Which face is happy?|-|:grinning-face-with-big-eyes|:crying-face|:angry-face|:sleeping-face|Smiling can make other people smile too.
+1|Which face is sad?|-|:crying-face|:grinning-face-with-big-eyes|:face-with-tears-of-joy|:sleeping-face|It is okay to feel sad. Telling someone can help.
+2|What does your heart do?|:anatomical-heart|Pumps blood|Helps you see|Digests food|Grows hair|Your heart beats about 100,000 times a day.
+2|What do you use to breathe?|-|:lungs|:bone|:brain|:foot|When you breathe in, your lungs fill up like balloons.
+2|What do you use to think?|-|:brain|:bone|:lungs|:tooth|Your brain keeps working even when you are asleep.
+2|What holds your body up?|:bone|Your skeleton|Your hair|Your skin|Your blood|Without bones you would be floppy, like jelly.
+2|How many senses do we usually learn about?|:ear|5|3|4|8|Sight, hearing, smell, taste and touch.
+2|Where does food go after you swallow it?|:cooked-rice|Your stomach|Your lungs|Your brain|Your heart|Your stomach mixes and mashes your food.
+2|Which part of your leg bends in the middle?|:leg|Knee|Elbow|Wrist|Neck|Your knee works like the hinge on a door.
+2|Which part of your arm bends in the middle?|:flexed-biceps|Elbow|Knee|Ankle|Hip|You cannot lick your own elbow. Well, most people can't!
+2|What should you do before you eat?|:soap|Wash your hands|Take a nap|Brush your hair|Put on a hat|Washing gets rid of germs that can make you ill.
+2|What covers the whole outside of your body?|-|Skin|Bones|Teeth|Muscles|Skin is the largest organ of your body.
+2|What should you do when you sneeze?|:sneezing-face|Cover your nose and mouth|Close your ears|Jump up and down|Hold your breath|Sneeze into a tissue or your elbow.
+2|How many toes do most people have?|:foot|10|5|8|12|Your toes help you to balance when you walk.
+2|What happens to your baby teeth?|:tooth|They fall out and new ones grow|They turn into bones|They stay forever|They shrink|Most children lose their first tooth when they are about six.
+2|Which is the best drink when you are thirsty?|-|Water|Fizzy drink|Coffee|Milkshake|More than half of your body is water.
+2|What protects your head when you ride a bike?|:bicycle|A helmet|A scarf|A crown|A ribbon|Always do up the strap on your helmet.
+3|About how many bones does a grown-up have?|:bone|206|50|100|1,000|Babies are born with more bones. Some join together as they grow.
+3|What is the largest organ inside your body?|-|Liver|Heart|Stomach|Brain|Your liver helps to clean your blood.
+3|What carries oxygen around your body?|:drop-of-blood|Blood|Hair|Bones|Skin|Red blood cells pick up oxygen in your lungs.
+3|Where is the smallest bone in your body?|-|In your ear|In your toe|In your finger|In your nose|It is called the stirrup, and it is smaller than a grain of rice.
+3|What do your muscles do?|:flexed-biceps|Help you to move|Help you to hear|Make your blood|Digest your food|You use lots of muscles just to smile.
+3|What is the bone around your brain called?|:brain|Skull|Rib|Spine|Hip|Your skull is like a built-in helmet.
+3|Which bones protect your heart and lungs?|:lungs|Ribs|Fingers|Knees|Toes|Most people have 12 pairs of ribs.
+3|What do we call the black circle in your eye?|:eye|Pupil|Lens|Iris|Eyelash|Your pupils get bigger in the dark to let in more light.
+3|What is the coloured part of your eye called?|:eye|Iris|Pupil|Eyelid|Tear|Every person's iris has its own pattern.
+3|What can too much sugar do to your teeth?|:candy|Make holes in them|Make them grow|Make them stronger|Turn them blue|The holes are called cavities.
+3|Which vitamin does your skin make in sunshine?|:sun|Vitamin D|Vitamin A|Vitamin C|Vitamin K|Vitamin D helps to make your bones strong.
+3|What does your body do to cool down?|:hot-face|Sweats|Shivers|Sneezes|Yawns|When sweat dries, it takes heat away from your skin.
+3|What sends messages from your brain to your body?|:brain|Nerves|Veins|Teeth|Nails|Some nerve messages go faster than a racing car.
+3|What do your kidneys make?|-|Urine (wee)|Blood|Tears|Spit|Kidneys take waste and extra water out of your blood.
+3|What is the normal body temperature?|:thermometer|About 37 °C|About 20 °C|About 50 °C|About 100 °C|A higher temperature is called a fever.
